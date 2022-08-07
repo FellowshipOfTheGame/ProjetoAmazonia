@@ -12,8 +12,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2260633f474a1a44a19e04b80401c69, type: 3}
   m_Name: LivingBeings
   m_EditorClassIdentifier: 
-  animais:
+  animals:
   - {fileID: 11400000, guid: 183e5d36e1bc54349be6fbbfed7eb82c, type: 2}
+  - {fileID: 11400000, guid: 1271752a3a07ca247897d43c6a82db2d, type: 2}
+  - {fileID: 11400000, guid: 05a68fa5da9e686459ae6e6a6eb08e87, type: 2}
+  - {fileID: 11400000, guid: 9b65fa1208108934ba7707d80d197611, type: 2}
+  - {fileID: 11400000, guid: 58c0f40ae5b11d0419b2eb57e999714a, type: 2}
+  - {fileID: 11400000, guid: 49e1bab6ce25c2f40800a7feb47f5379, type: 2}
   - {fileID: 11400000, guid: e47171d0ddb3d8946b20ca2709342965, type: 2}
-  plantas:
-  - {fileID: 11400000, guid: 2d8f76a40cf1f65439529d24f0d4144b, type: 2}
+  - {fileID: 11400000, guid: 6107892f52b639b45a1193f828aa0624, type: 2}
+  - {fileID: 11400000, guid: f6649a1d872654543a380777dc3507f2, type: 2}
+  - {fileID: 11400000, guid: fa215ed97af05cf4d9f58cb8d397e359, type: 2}
+  - {fileID: 11400000, guid: d06b44002cce94848a33cfd6706ad808, type: 2}
+  - {fileID: 11400000, guid: c4521e9f8a48dc44ca718866249aa2e4, type: 2}
+  - {fileID: 11400000, guid: 3005a4534b7cac34ea64115ab7fb3da7, type: 2}
+  - {fileID: 11400000, guid: 51a4087afe709bb42868534fe812212d, type: 2}
+  - {fileID: 11400000, guid: c660abdd6619ebf43936fd9f396a2403, type: 2}
+  - {fileID: 11400000, guid: 6ccfdaa2042907f4890008ff23ccb075, type: 2}
+  - {fileID: 11400000, guid: 8da7abe611f4e7c4290355b1984ebfe4, type: 2}
+  - {fileID: 11400000, guid: 7b0306922cd21b047a8e3fff6a1b5fe1, type: 2}
+  - {fileID: 11400000, guid: 89d03f67b207c424d8f2962ccfeeaeb1, type: 2}
+  - {fileID: 11400000, guid: af97ee9faff6e3a4db1577b8bff390ff, type: 2}
+  - {fileID: 11400000, guid: af6eace3b51ba6841a4dc2feeb47c543, type: 2}
+  - {fileID: 11400000, guid: 40bbdc64a6a2e334894a082b12177e65, type: 2}
+  - {fileID: 11400000, guid: aaaecfeea390bde41a2d8aea71c49c9f, type: 2}
+  - {fileID: 11400000, guid: 3ebc39d10407d414b83780aeee267df8, type: 2}
+  - {fileID: 11400000, guid: 454cb14640e946a4497ca340584f894c, type: 2}
+  - {fileID: 11400000, guid: 5173910c92a847646a21ff45f0629876, type: 2}
+  plants:
+  - {fileID: 11400000, guid: 8e28e22805b273c4e9e0cb1f017d3b4b, type: 2}
+  - {fileID: 11400000, guid: 5e5013904528cd04eac8603e6e5cf9da, type: 2}
+  - {fileID: 11400000, guid: 32d313fcfe87c58429d10ef43896dbe8, type: 2}
+  - {fileID: 11400000, guid: a5a568803c0a488439ff5fcc383351d7, type: 2}
+  - {fileID: 11400000, guid: 6cbe8372143037b46891c08ed9b44e08, type: 2}
+  - {fileID: 11400000, guid: 1441b5db6f8e6204db37ab32d36de3a5, type: 2}
+  - {fileID: 11400000, guid: 975235cfb6eb4d9409cc8ff73a080535, type: 2}
+  - {fileID: 11400000, guid: 230f292a524f0ce43897663fd259e338, type: 2}
+  - {fileID: 11400000, guid: 1c29a1c3fc78a3249b080cbaa52373b2, type: 2}
+  - {fileID: 11400000, guid: cd82c8265e61cde4294e01de890b2976, type: 2}
+  - {fileID: 11400000, guid: d81d0fb72ed1448469111d2e9dac7919, type: 2}
+  - {fileID: 11400000, guid: 1dd7171cb0dc4484b9146947a455cd81, type: 2}
+  - {fileID: 11400000, guid: feda82ac9e6ff5247b24d1c320a23f98, type: 2}
+  - {fileID: 11400000, guid: 2588d2c613a12474ab712ab45bcd8248, type: 2}
+  livingBeingsDataFolderPath: Assets/ScriptableObjects/LivingBeings

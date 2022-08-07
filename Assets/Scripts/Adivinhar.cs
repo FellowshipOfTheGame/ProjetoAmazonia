@@ -6,14 +6,13 @@ using Random = UnityEngine.Random;
 
 public class Adivinhar : MonoBehaviour
 {
-    [SerializeField] private AdivinharAnimalPlantaScriptableObject[] adivinharAnimalPlantaScriptableObjects;
+    [SerializeField] Adivinhacao adivinhacaoMinigame;
     [SerializeField] private Image animalPlantaImage;
     [SerializeField] private TMP_Text playerTurnText;
     
     private Button[] _buttons;
     private TMP_Text[] _textButtons;
     
-    private AdivinharAnimalPlantaScriptableObject _adivinharAnimalPlantaSorteadoScriptableObject;
     private RectTransform _animalPlantaRectTransform;
     private Resultados _resultados;
     private Dado _dado;
@@ -42,6 +41,7 @@ public class Adivinhar : MonoBehaviour
         
         _textButtons = new TMP_Text[_buttons.Length];
 
+        // ?: Instantiate buttons according to the number of alternatives
         for (int i = 0; i < _buttons.Length; i++)
         {
             _textButtons[i] = _buttons[i].GetComponentInChildren<TMP_Text>();
@@ -51,10 +51,12 @@ public class Adivinhar : MonoBehaviour
     private void OnEnable()
     {
         _numeroDeCasasAndar = 0;
-        _randomNumber = Random.Range(0, adivinharAnimalPlantaScriptableObjects.Length);
-        _adivinharAnimalPlantaSorteadoScriptableObject = adivinharAnimalPlantaScriptableObjects[_randomNumber];
-        animalPlantaImage.sprite = _adivinharAnimalPlantaSorteadoScriptableObject.spriteAnimalPlanta;
+
         _animalPlantaRectTransform.sizeDelta *= 128;
+
+        adivinhacaoMinigame.GenerateGame();
+        animalPlantaImage.sprite = adivinhacaoMinigame.question.photo;
+
         _player = _dado ? _dado.jogador : 0;
         playerTurnText.text = $"Vez do jogador {(_player + 1).ToString()}";
 
@@ -83,9 +85,9 @@ public class Adivinhar : MonoBehaviour
 
         for (int i = 0; i < _buttons.Length; i++)
         {
-            _textButtons[i].text = adivinharAnimalPlantaScriptableObjects[_randomNumber].respostas[i];
+            _textButtons[i].text = adivinhacaoMinigame.alternatives[i].name;
 
-            if (i == adivinharAnimalPlantaScriptableObjects[_randomNumber].respostaCorreta)
+            if (i == adivinhacaoMinigame.answerIndex)
             {
                 _buttons[i].onClick.AddListener(RespostaCorreta);
             }
@@ -111,6 +113,7 @@ public class Adivinhar : MonoBehaviour
         }
     }
 
+    // TODO: Add living being name to results text
     private void RespostaCorreta()
     {
         print($"O jogador {_player.ToString()} acertou");
@@ -118,10 +121,11 @@ public class Adivinhar : MonoBehaviour
         _numeroDeCasasAndar = Random.Range(1, 3);
         _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
                                           $"{_numeroDeCasasAndar.ToString()} {(_numeroDeCasasAndar == 1 ? "casa" : "casas")}", true);
-        _resultados.SetImage(_adivinharAnimalPlantaSorteadoScriptableObject.spriteAnimalPlanta);
-        AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+        _resultados.SetImage(adivinhacaoMinigame.question.photo);
+        AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
     }
 
+    // TODO: Add correct answer living being name and photo so that the player can learn  
     private void RespostaErrada(Button button)
     {
         button.interactable = false;
@@ -136,7 +140,7 @@ public class Adivinhar : MonoBehaviour
         }
         
         playerTurnText.text = $"Vez do jogador {(_player + 1).ToString()}";
-        AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+        AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
     }
 
     private void FisherYatesShuffle(int[] array)

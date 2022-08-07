@@ -13,6 +13,7 @@ public class Adivinhacao : ScriptableObject
     [Space(5)]
     [Header("Generated Game")]
     public LivingBeing question;
+    public int answerIndex;
     public List<LivingBeing> alternatives;
     public bool usingAnimals;
 
@@ -35,7 +36,7 @@ public class Adivinhacao : ScriptableObject
                 alternatives.Add(plant as LivingBeing);
         }
 
-        int rand = Random.Range(0, alternatives.Count);
-        question = alternatives[rand];
+        answerIndex = Random.Range(0, alternatives.Count);
+        question = alternatives[answerIndex];
     }
 }

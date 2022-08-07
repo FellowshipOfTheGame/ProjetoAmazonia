@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f54985b2cb16c004c8d09c6fa9eece9c, type: 3}
   m_Name: Adivinhacao
   m_EditorClassIdentifier: 
-  seresVivos: {fileID: 0}
+  livingBeings: {fileID: 11400000, guid: 43f779480e14e884689a0fbc11d8afd2, type: 2}
   numberOfAlternatives: 8
   question: {fileID: 0}
+  answerIndex: 0
   alternatives: []
-  usingAnimals: 0
+  usingAnimals: 1
