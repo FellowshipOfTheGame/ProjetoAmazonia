@@ -229,6 +229,7 @@ MonoBehaviour:
   adivinhacaoMinigame: {fileID: 11400000, guid: 221b6dada29b21b4394d64b0ee1e35ce, type: 2}
   animalPlantaImage: {fileID: 308277955378800885}
   playerTurnText: {fileID: 2685219337113973009}
+  minigameTitleText: {fileID: 308277955528168310}
   somRespostaCorreta: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
   somRespostaErrada: {fileID: 8300000, guid: 186c65beb995cea4abee192e85d4069c, type: 3}
   volumeSomResposta: 1

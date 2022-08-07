@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: MacacoPregoDaCaraBranca
   m_EditorClassIdentifier: 
-  name: Macaco Prego da Cara Branca
+  name: "Macaco\u2011prego\u2011da\u2011cara\u2011branca"
   photo: {fileID: 21300000, guid: 8151a539479e8144ca5f8b9def458bf4, type: 3}

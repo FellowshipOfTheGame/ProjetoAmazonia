@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: OncaPintada
   m_EditorClassIdentifier: 
-  name: "On\xE7a Pintada"
+  name: "On\xE7a\u2011pintada"
   photo: {fileID: 21300000, guid: 83bedcd29cb48324db33b017ee3f408e, type: 3}

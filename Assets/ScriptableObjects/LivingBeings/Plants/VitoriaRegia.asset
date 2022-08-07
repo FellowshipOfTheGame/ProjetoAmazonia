@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed6dc235b74d7f64b944f41dd08a1bda, type: 3}
   m_Name: VitoriaRegia
   m_EditorClassIdentifier: 
-  name: "Vit\xF3ria R\xE9gia"
+  name: "Vit\xF3ria\u2011r\xE9gia"
   photo: {fileID: 21300000, guid: 32a56e495ddd62f4eab6c1d679341c31, type: 3}

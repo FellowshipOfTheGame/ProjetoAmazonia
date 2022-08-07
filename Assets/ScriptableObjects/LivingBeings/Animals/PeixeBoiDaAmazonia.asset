@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: PeixeBoiDaAmazonia
   m_EditorClassIdentifier: 
-  name: "Peixe Boi da Amaz\xF4nia"
+  name: "Peixe\u2011boi\u2011da\u2011amaz\xF4nia"
   photo: {fileID: 21300000, guid: 0db43d0393eff574db72b24a524c08fc, type: 3}

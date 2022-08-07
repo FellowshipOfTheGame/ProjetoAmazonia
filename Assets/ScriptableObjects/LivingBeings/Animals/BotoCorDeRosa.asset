@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: BotoCorDeRosa
   m_EditorClassIdentifier: 
-  name: Boto-cor-de-rosa
+  name: "Boto\u2011cor\u2011de\u2011rosa"
   photo: {fileID: 21300000, guid: fecba7229c9e12a4d9ab6c6542ba6493, type: 3}

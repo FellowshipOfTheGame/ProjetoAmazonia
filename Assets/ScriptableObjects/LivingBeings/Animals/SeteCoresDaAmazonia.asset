@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: SeteCoresDaAmazonia
   m_EditorClassIdentifier: 
-  name: "Sete-cores-da-amaz\xF4nia"
+  name: "Sete\u2011cores\u2011da\u2011amaz\xF4nia"
   photo: {fileID: 21300000, guid: 34c12a9eadd27c047aa35956ab146d4b, type: 3}

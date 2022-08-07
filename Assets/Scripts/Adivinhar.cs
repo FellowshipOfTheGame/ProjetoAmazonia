@@ -9,6 +9,7 @@ public class Adivinhar : MonoBehaviour
     [SerializeField] Adivinhacao adivinhacaoMinigame;
     [SerializeField] private Image animalPlantaImage;
     [SerializeField] private TMP_Text playerTurnText;
+    [SerializeField] private TMP_Text minigameTitleText;
     
     private Button[] _buttons;
     private TMP_Text[] _textButtons;
@@ -56,6 +57,7 @@ public class Adivinhar : MonoBehaviour
 
         adivinhacaoMinigame.GenerateGame();
         animalPlantaImage.sprite = adivinhacaoMinigame.question.photo;
+        minigameTitleText.text = $"Qual é o {(adivinhacaoMinigame.usingAnimals ? "animal" : "planta")}?";
 
         _player = _dado ? _dado.jogador : 0;
         playerTurnText.text = $"Vez do jogador {(_player + 1).ToString()}";

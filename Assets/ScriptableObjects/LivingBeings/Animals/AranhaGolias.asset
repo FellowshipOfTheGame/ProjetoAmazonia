@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: AranhaGolias
   m_EditorClassIdentifier: 
-  name: Aranha Golias
+  name: "Aranha\u2011golias"
   photo: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}
