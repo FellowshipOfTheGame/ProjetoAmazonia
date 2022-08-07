@@ -12,6 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
   m_Name: P_PovosIndigenasBrasileiros
   m_EditorClassIdentifier: 
-  pergunta: 
-  respostas: []
+  pergunta: "Quem s\xE3o os povos ind\xEDgenas brasileiros?\r"
+  respostas:
+  - "S\xE3o os povos nativos, que viviam no Brasil antes mesmo de sua coloniza\xE7\xE3o"
+  - "S\xE3o os povos estrangeiros que chegaram ao Brasil"
+  - "S\xE3o os povos que invadiram e colonizaram o Brasil"
   respostaCorreta: 0

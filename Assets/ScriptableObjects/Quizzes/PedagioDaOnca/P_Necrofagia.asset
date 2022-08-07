@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_Necrofagia
+  m_EditorClassIdentifier: 
+  pergunta: "Alguns dos animais que vivem na Floresta Amaz\xF4nica realizam a necrofagia,
+    ou seja, se alimentam da carca\xE7a de animais mortos. Qual das vantagens a seguir
+    voc\xEA acha que esse tipo de comportamento N\xC3O oferece ao bioma como um todo?"
+  respostas:
+  - "Esse comportamento evita a prolifera\xE7\xE3o exagerada de bact\xE9rias, impedindo
+    desequil\xEDbrios e contamina\xE7\xF5es s\xE9rias no ambiente"
+  - "Esse comportamento ajuda na reciclagem da mat\xE9ria das carca\xE7as, uma vez
+    que ela ser\xE1 eliminada nas fezes e se tornar\xE1 dispon\xEDvel para plantas
+    e microrganismos"
+  - "Esse comportamento faz com que animais necr\xF3fagos se distraiam e fiquem longe
+    dos outros animais, o que \xE9 bom, pois animais necr\xF3fagos s\xE3o sujos e
+    perigosos"
+  respostaCorreta: 2

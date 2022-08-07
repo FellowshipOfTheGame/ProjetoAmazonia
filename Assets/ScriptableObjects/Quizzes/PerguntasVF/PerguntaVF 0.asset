@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 0
   m_EditorClassIdentifier: 
-  pergunta: As Piranhas possuem poucos dentes e se alimentam apenas de vegetais.
+  pergunta: As piranhas possuem poucos dentes e se alimentam apenas de vegetais.
   respostaCorreta: 0

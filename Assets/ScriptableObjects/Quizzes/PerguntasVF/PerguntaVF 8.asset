@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 8
   m_EditorClassIdentifier: 
-  pergunta: "A Aranha Golias \xE9 t\xE3o grande e pesada que emite sons ao andar
+  pergunta: "A aranha-golias \xE9 t\xE3o grande e pesada que emite sons ao andar
     parecidos com casco de cavalo."
   respostaCorreta: 1

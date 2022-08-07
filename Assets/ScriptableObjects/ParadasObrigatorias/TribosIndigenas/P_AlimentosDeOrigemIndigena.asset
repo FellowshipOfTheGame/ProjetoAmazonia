@@ -12,6 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
   m_Name: P_AlimentosDeOrigemIndigena
   m_EditorClassIdentifier: 
-  pergunta: 
-  respostas: []
-  respostaCorreta: 0
+  pergunta: "Quais dos seguintes alimentos e nomes s\xE3o de origem ind\xEDgena?\r"
+  respostas:
+  - Leite e Renata
+  - "Tapioca e Jaci\r"
+  - Banana e Valentina
+  respostaCorreta: 1

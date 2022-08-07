@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 5
   m_EditorClassIdentifier: 
-  pergunta: "O macaco prego de cabe\xE7a branca n\xE3o consegue mudar de galho ou
+  pergunta: "O macaco-prego-de-cabe\xE7a-branca n\xE3o consegue mudar de galho ou
     se pendurar pela calda."
   respostaCorreta: 0

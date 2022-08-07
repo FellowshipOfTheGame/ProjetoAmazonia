@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 2
   m_EditorClassIdentifier: 
-  pergunta: "Capivaras s\xE3o roedores, igual o rato e o hamster."
+  pergunta: "Capivaras s\xE3o roedores, igual ao rato e ao hamster."
   respostaCorreta: 1

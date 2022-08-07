@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_CriarAnimaisSilvestres
+  m_EditorClassIdentifier: 
+  pergunta: "Por que n\xE3o devemos comprar e criar animais silvestres em casa?"
+  respostas:
+  - "N\xE3o tem problema criar animais silvestres desde que sejam bem cuidados. A
+    compra e a venda desses animais ajuda na propaga\xE7\xE3o das esp\xE9cies"
+  - "Porque os animais podem perder sua identidade, sofrer de solid\xE3o, n\xE3o
+    se reproduzir, comer alimentos inapropriados e pegar doen\xE7as comuns em seres
+    humanos, como a gripe. A compra de animais silvestres incentiva o tr\xE1fico
+    desses animais"
+  - "N\xE3o tem problema criar animais silvestres em casa. Mas \xE9 ilegal a compra.
+    O ideal \xE9 capturar aqueles que vivem perto de sua casa"
+  respostaCorreta: 1

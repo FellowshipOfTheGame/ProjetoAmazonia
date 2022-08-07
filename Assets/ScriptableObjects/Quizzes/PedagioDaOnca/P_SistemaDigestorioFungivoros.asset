@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_SistemaDigestorioFungivoros
+  m_EditorClassIdentifier: 
+  pergunta: "\xC9 muito comum que o sistema digest\xF3rio de animais frug\xEDvoros,
+    ou seja, que se alimentam de frutos, n\xE3o seja capaz de digerir as sementes,
+    que acabam sendo eliminadas intactas nas fezes. Com isso, ocorre a dispers\xE3o.
+    Em outras palavras, estas sementes s\xE3o deixadas em locais distantes da planta
+    m\xE3e. Voc\xEA diria que isso \xE9 vantajoso para a flora?"
+  respostas:
+  - "N\xE3o, pois as novas plantas precisam estar perto da \u201Cm\xE3e\u201D para
+    crescerem bem"
+  - "N\xE3o, pois faz diferen\xE7a se as plantas que v\xE3o germinar est\xE3o perto
+    ou longe da \u201Cm\xE3e\u201D"
+  - "Sim, pois isso permite melhor distribui\xE7\xE3o espacial e coloniza\xE7\xE3o
+    de novos habitats favor\xE1veis \xE0 sobreviv\xEAncia"
+  respostaCorreta: 2

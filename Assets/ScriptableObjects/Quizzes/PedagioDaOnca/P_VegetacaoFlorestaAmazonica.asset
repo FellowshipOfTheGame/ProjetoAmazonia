@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
-  m_Name: Pergunta 2
+  m_Name: P_VegetacaoFlorestaAmazonica
   m_EditorClassIdentifier: 
-  pergunta: Pergunta 2
+  pergunta: "A vegeta\xE7\xE3o da floresta amaz\xF4nica tem sua maior caracter\xEDstica
+    dada por:"
   respostas:
-  - Resposta 1
-  - Resposta 2
-  - Resposta 3
-  - Resposta 4
-  respostaCorreta: 0
+  - "Apresentar uma baixa diversidade nas esp\xE9cies end\xEAmicas"
+  - "Ter uma ampla biodiversidade em esp\xE9cies nativas"
+  - "Produzir a maior quantidade de oxig\xEAnio do planeta"
+  respostaCorreta: 1

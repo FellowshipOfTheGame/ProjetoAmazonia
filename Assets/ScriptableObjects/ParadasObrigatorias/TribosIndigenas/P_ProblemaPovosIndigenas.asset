@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
   m_Name: P_ProblemaPovosIndigenas
   m_EditorClassIdentifier: 
-  pergunta: 
-  respostas: []
+  pergunta: "Qual \xE9 um dos problemas que os povos ind\xEDgenas v\xEAm enfrentando
+    atualmente?"
+  respostas:
+  - "Invas\xF5es e degrada\xE7\xF5es territoriais e ambientais"
+  - Falta de comida
+  - "Problemas de sa\xFAde"
   respostaCorreta: 0

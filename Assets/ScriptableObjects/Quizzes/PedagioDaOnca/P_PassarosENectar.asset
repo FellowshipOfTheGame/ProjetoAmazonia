@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_PassarosENectar
+  m_EditorClassIdentifier: 
+  pergunta: "Diversas esp\xE9cies de p\xE1ssaros se alimentam de n\xE9ctar. Ao mesmo
+    tempo, diversas esp\xE9cies de plantas apresentam caracter\xEDsticas que atraem
+    os p\xE1ssaros, como flores com cores vivas e n\xE9ctar abundante.  Com isso,
+    podemos concluir que a presen\xE7a dos p\xE1ssaros \xE9 ben\xE9fica de alguma
+    forma para as plantas com flores. Voc\xEA consegue adivinhar como?"
+  respostas:
+  - "Os p\xE1ssaros protegem as plantas de predadores, como formigas e veados"
+  - "O p\xF3len das flores acaba grudando nas penas dos p\xE1ssaros quando eles se
+    alimentam do n\xE9ctar e assim eles ajudam na poliniza\xE7\xE3o"
+  - "Na verdade, a presen\xE7a dos p\xE1ssaros n\xE3o faz diferen\xE7a para as plantas"
+  respostaCorreta: 1

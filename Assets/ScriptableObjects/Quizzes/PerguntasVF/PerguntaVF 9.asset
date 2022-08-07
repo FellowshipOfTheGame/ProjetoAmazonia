@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 9
   m_EditorClassIdentifier: 
-  pergunta: "A Pregui\xE7a dorme cerca de 20 horas por dia."
+  pergunta: "A pregui\xE7a dorme cerca de 20 horas por dia."
   respostaCorreta: 1

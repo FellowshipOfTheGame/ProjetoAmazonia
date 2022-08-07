@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 11
   m_EditorClassIdentifier: 
-  pergunta: "Sucuri j\xE1 estrelou alguns filmes, chamados \u201Canaconda\u201D."
+  pergunta: "Sucuri j\xE1 estrelou alguns filmes, chamados \u201CAnaconda\u201D."
   respostaCorreta: 1

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_PovosIndigenasENatureza
+  m_EditorClassIdentifier: 
+  pergunta: "Sobre a rela\xE7\xE3o das tribos ind\xEDgenas com a natureza, \xE9 correto
+    afirmar que:"
+  respostas:
+  - "As tribos ind\xEDgenas n\xE3o t\xEAm nenhuma rela\xE7\xE3o com a natureza"
+  - "Tribos ind\xEDgenas usam a natureza para se alimentar, construir suas casas
+    e utens\xEDlios do dia a dia"
+  - "As tribos ind\xEDgenas usam a natureza apenas para se alimentar"
+  respostaCorreta: 1

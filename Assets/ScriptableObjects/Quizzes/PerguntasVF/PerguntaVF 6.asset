@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 6
   m_EditorClassIdentifier: 
-  pergunta: "On\xE7a pintada possui mordida mais forte que o tigre e o le\xE3o."
+  pergunta: "On\xE7a-pintada possui mordida mais forte que o tigre e o le\xE3o."
   respostaCorreta: 1

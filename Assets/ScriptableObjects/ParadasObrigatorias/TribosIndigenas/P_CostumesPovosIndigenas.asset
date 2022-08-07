@@ -12,6 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
   m_Name: P_CostumesPovosIndigenas
   m_EditorClassIdentifier: 
-  pergunta: 
-  respostas: []
+  pergunta: "Quais das op\xE7\xF5es s\xE3o costumes herdados dos povos ind\xEDgenas?"
+  respostas:
+  - Uso da rede de dormir
+  - Uso de celulares
+  - "Uso de cal\xE7ados"
   respostaCorreta: 0
