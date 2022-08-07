@@ -4,4 +4,5 @@ using UnityEngine;
 public class CuriosidadeScriptableObject : ScriptableObject
 {
     [TextArea] public string curiosidade;
+    public Sprite imagem;
 }
