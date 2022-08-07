@@ -20,6 +20,12 @@ public class LivingBeings : ScriptableObject
     public string livingBeingsDataFolderPath = "Assets/ScriptableObjects/LivingBeings";
 #endif
 
+    public LivingBeing GetRandomLivingBeing()
+    {
+        int rand = Random.Range(0, animals.Count + plants.Count);
+        return rand < animals.Count ? animals[rand] as LivingBeing : plants[rand - animals.Count] as LivingBeing;
+    }
+
     public Animal GetRandomAnimal()
     {
         return animals[Random.Range(0, animals.Count)];

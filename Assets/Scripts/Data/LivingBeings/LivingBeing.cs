@@ -6,4 +6,5 @@ public class LivingBeing : ScriptableObject
 {
     public new string name;
     public Sprite photo;
+    public Sprite[] puzzlePhotoPieces;
 }

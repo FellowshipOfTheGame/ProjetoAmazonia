@@ -7,10 +7,9 @@ using Random = UnityEngine.Random;
 
 public class QuebraCabeca : MonoBehaviour
 {
+    [SerializeField] QuebraCabecaMinigame quebraCabecaMinigame;
     [SerializeField] private TMP_Text timerText;
     [SerializeField] private TMP_Text playerTurnText;
-    [SerializeField] private QuebraCabecaScriptableObject[] quebraCabecaScriptableObjects;
-    [SerializeField] private float tempoEmSegundosParaCronometro = 10;
     
     [SerializeField] private AudioClip somMoverPeca;
     [SerializeField] private float volumeMoverPeca = 1.0f;
@@ -27,7 +26,6 @@ public class QuebraCabeca : MonoBehaviour
     private Image[] _pecasImages;
     private RectTransform[] _pecasRectTransforms;
     
-    private QuebraCabecaScriptableObject _quebraCabecaSorteadoScriptableObject;
     private Resultados _resultados;
     private Dado _dado;
     private GameManager _gameManager;
@@ -68,8 +66,9 @@ public class QuebraCabeca : MonoBehaviour
     {
         
         _numeroDeCasasAndar = 0;
-        int randomNumber = Random.Range(0, quebraCabecaScriptableObjects.Length);
-        _quebraCabecaSorteadoScriptableObject = quebraCabecaScriptableObjects[randomNumber];
+
+        quebraCabecaMinigame.GenerateGame();
+
         Ganhou = false;
         _pecasCorretas  = 0;
         
@@ -79,10 +78,10 @@ public class QuebraCabeca : MonoBehaviour
 
         for (int i = 0 ; i < _pecas.Length; i++)
         {
-            _pecasImages[i].sprite = _quebraCabecaSorteadoScriptableObject.sprites[_pecas.Length - i - 1];
+            _pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[_pecas.Length - i -1];
         }
         
-        _tempoRestante = tempoEmSegundosParaCronometro;
+        _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
         FisherYatesShuffle(_pecasGameObjects);
     }
 
@@ -99,11 +98,12 @@ public class QuebraCabeca : MonoBehaviour
         {
             Debug.Log("Player perdeu", this);
             _resultados.gameObject.SetActive(true);
-            _resultados.SetText($"Player { (_player + 1).ToString() } perdeu!\nE o animal era " +
-                                $"{_quebraCabecaSorteadoScriptableObject.animal}", true);
-            _resultados.SetImage(_quebraCabecaSorteadoScriptableObject.spriteFull);
+            string livingBeingClass = quebraCabecaMinigame.selectedLivingBeing is Animal ? "animal" : "planta";
+            _resultados.SetText($"Player { (_player + 1).ToString() } perdeu!\nE o {livingBeingClass} era " +
+                                $"{quebraCabecaMinigame.selectedLivingBeing.name}", true);
+            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
             gameObject.SetActive(false);
-            AudioManager.Instance.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
+            AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
         } 
     }
 
@@ -163,9 +163,9 @@ public class QuebraCabeca : MonoBehaviour
         _resultados.gameObject.SetActive(true);
         _resultados.SetText($"Player { (_player + 1).ToString() } ganhou e anda " +
                                           $"{_numeroDeCasasAndar.ToString()} casas!", true);
-        _resultados.SetImage(_quebraCabecaSorteadoScriptableObject.spriteFull);
+        _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
 
-         AudioManager.Instance.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
+         AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
     }
 
     private void MostrarTempo(float tempoParaMostrar)
@@ -223,7 +223,7 @@ public class QuebraCabeca : MonoBehaviour
         VerificarAcerto(pecaA);
         VerificarAcerto(pecaB);
 
-        AudioManager.Instance.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
+        AudioManager.Instance?.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
     }
 
     private int VerifyPieceOverMouseDrag(Vector3 pecaPosition)

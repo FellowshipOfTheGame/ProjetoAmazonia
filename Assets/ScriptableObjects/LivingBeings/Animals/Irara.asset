@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Irara
   photo: {fileID: 21300000, guid: ee81e2633bce28341a9cd385d9c5acea, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -1981949998619819331, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: 2693131936817023498, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: 9004141137905980315, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: -5231492925592956590, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: 1846222515605449622, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: 1551373931756414302, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: -7569630624790980238, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: -1254540535738711617, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  - {fileID: -2794146196018680488, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
