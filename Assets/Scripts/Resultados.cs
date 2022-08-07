@@ -34,7 +34,8 @@ public class Resultados : MonoBehaviour
     
     public void SetText(string text, bool hasImage = false)
     {
-        _resultadosTextRectTransform.anchoredPosition = hasImage ? _textPositionWithImage : Vector3.zero;
+        // TODO: Fix this. The text is going outside the screen. An easy fix is to use two different texts already set in the correct positions
+        _resultadosTextRectTransform.anchoredPosition = hasImage ? _textPositionWithImage : Vector3.zero; 
         resultadosText.text = text;
     }
 
