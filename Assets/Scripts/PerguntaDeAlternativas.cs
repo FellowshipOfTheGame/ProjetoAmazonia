@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "Pergunta", menuName = "ScriptableObjects/Pergunta")]
-public class PerguntasScriptableObject : ScriptableObject
+public class PerguntaDeAlternativas : ScriptableObject
 {
     [TextArea] public string pergunta;
     [TextArea] public string[] respostas;

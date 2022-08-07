@@ -5,7 +5,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "ListaDePerguntas", menuName = "ScriptableObjects/ListaDePerguntas")]
 public class ListaDePerguntas : ScriptableObject
 {
-    public List<PerguntasScriptableObject> perguntasAlternativas;
+    public List<PerguntaDeAlternativas> perguntasAlternativas;
     public List<PerguntaVF> perguntasVF;
 
 }
