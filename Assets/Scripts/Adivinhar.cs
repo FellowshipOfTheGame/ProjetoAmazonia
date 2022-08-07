@@ -6,7 +6,7 @@ using Random = UnityEngine.Random;
 
 public class Adivinhar : MonoBehaviour
 {
-    [SerializeField] Adivinhacao adivinhacaoMinigame;
+    [SerializeField] AdivinhacaoMinigame adivinhacaoMinigame;
     [SerializeField] private Image animalPlantaImage;
     [SerializeField] private TMP_Text playerTurnText;
     [SerializeField] private TMP_Text minigameTitleText;

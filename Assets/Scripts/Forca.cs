@@ -9,10 +9,10 @@ using Random = UnityEngine.Random;
 
 public class Forca : MonoBehaviour
 {
+    [SerializeField] ForcaMinigame forcaMinigame;
     [SerializeField] private GameObject letraPrefab;
     [SerializeField] private TMP_Text palavraAleatoriaText;
     [SerializeField] private TMP_Text playerTurnText;
-    [SerializeField] private ForcaScriptableObject[] forcaScriptableObjects;
 
     [SerializeField] private AudioClip somRespostaCorreta;
     [SerializeField] private AudioClip somRespostaErrada;
@@ -20,7 +20,6 @@ public class Forca : MonoBehaviour
 
     private Button[] _letrasButton;
     
-    private ForcaScriptableObject _forcaSorteadoScriptableObject;
     private GridLayoutGroup _gridLayoutGroup;
     private Resultados _resultados;
     private Dado _dado;
@@ -60,12 +59,12 @@ public class Forca : MonoBehaviour
 
     private void OnEnable()
     {
-        
         _numeroDeCasasAndar = 0;
-        int randomNumber = Random.Range(0, forcaScriptableObjects.Length);
-        _forcaSorteadoScriptableObject = forcaScriptableObjects[randomNumber];
-        _palavra = new char[_forcaSorteadoScriptableObject.animal.Length];
-        _palavraComAcento = _forcaSorteadoScriptableObject.animal;
+        
+        forcaMinigame.GenerateGame();
+        
+        _palavra = new char[forcaMinigame.capitalizedWord.Length];
+        _palavraComAcento = forcaMinigame.capitalizedWord;
         _charArray = RemoveAccents(_palavraComAcento).ToCharArray();
 
         Debug.Log(new string(_charArray));
@@ -74,7 +73,8 @@ public class Forca : MonoBehaviour
         {
             _palavra[i] = _palavraComAcento[i] switch
             {
-                '-' => '-',
+                '‑' => '‑', // non-breaking hyphen to non-breaking hyphen
+                '-' => '‑', // default hyphen to non-breaking hyphen
                 ' ' => ' ',
                 _ => '_'
             };
@@ -146,7 +146,7 @@ public class Forca : MonoBehaviour
         {
             string palavra = new string(_palavra);
             Debug.Log("Acertou");
-            AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+            AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
             palavraAleatoriaText.text = Substituir(palavra, _palavraComAcento);
             
@@ -159,13 +159,13 @@ public class Forca : MonoBehaviour
                                                   $"jogador {(_jogador + 1).ToString()} acertou e anda " +
                                                   $"{_numeroDeCasasAndar.ToString()} " +
                                                   $"{(_numeroDeCasasAndar == 1 ? "casa" : "casas")}", true);
-                _resultados.SetImage(_forcaSorteadoScriptableObject.animalSprite);
+                _resultados.SetImage(forcaMinigame.animal.photo);
             }
         }
         else
         {
             Debug.Log("Errou");
-            AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+            AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
             _erros++;
             // trocar a imagem da forca
 
@@ -174,7 +174,7 @@ public class Forca : MonoBehaviour
                 Debug.Log("Todos perdem");
                 _resultados.gameObject.SetActive(true);
                 _resultados.SetText("Todos perdem", true);
-                _resultados.SetImage(_forcaSorteadoScriptableObject.animalSprite);
+                _resultados.SetImage(forcaMinigame.animal.photo);
 
                 return;
             }

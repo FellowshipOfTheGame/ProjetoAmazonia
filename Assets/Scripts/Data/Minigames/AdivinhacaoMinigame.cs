@@ -2,11 +2,11 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "Adivinhacao", menuName = "ScriptableObjects/Minigames/Adivinhacao")]
-public class Adivinhacao : ScriptableObject
+[CreateAssetMenu(fileName = "AdivinhacaoMinigame", menuName = "ScriptableObjects/Minigames/AdivinhacaoMinigame")]
+public class AdivinhacaoMinigame : ScriptableObject
 {
     [Header("Settings")]
-    public LivingBeings livingBeings;
+    [SerializeField] LivingBeings livingBeings;
     public int numberOfAlternatives = 8;
 
 
@@ -17,7 +17,6 @@ public class Adivinhacao : ScriptableObject
     public List<LivingBeing> alternatives;
     public bool usingAnimals;
 
-    [ContextMenu("Generate Game")]
     public void GenerateGame()
     {
         usingAnimals = Random.Range(0, 2) == 1;
