@@ -26,7 +26,7 @@ public class ParadaObrigatoria : MonoBehaviour
     private void OnEnable()
     {
         _jogador = _dado? _dado.jogador : 1;
-        AudioManager.Instance.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
+        AudioManager.Instance?.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
     }
 
     private void OnDestroy()

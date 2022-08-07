@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   livingBeings: {fileID: 11400000, guid: 43f779480e14e884689a0fbc11d8afd2, type: 2}
   timeLimitInSeconds: 40
+  stepsToAdvance: 2
   selectedLivingBeing: {fileID: 11400000, guid: f6649a1d872654543a380777dc3507f2, type: 2}

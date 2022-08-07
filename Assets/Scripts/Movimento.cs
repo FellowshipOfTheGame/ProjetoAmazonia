@@ -65,7 +65,7 @@ public class Movimento : MonoBehaviour
 
             if(Vector2.Distance(transform.position, proximaCasa) < 0.0001f){
 
-                AudioManager.Instance.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
+                AudioManager.Instance?.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
 
                 if(casaAtual.tipoDaCasa == EstadoMinigame.ParadaObrigatoria && lastMinigame != EstadoMinigame.ParadaObrigatoria){
 
@@ -193,7 +193,7 @@ public class Movimento : MonoBehaviour
 
             if(Vector2.Distance(transform.position, proximaCasa) < 0.0001f){
 
-                AudioManager.Instance.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
+                AudioManager.Instance?.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
 
                 if(paraFrente == true){
                     if(casaAtual.proxima != null){

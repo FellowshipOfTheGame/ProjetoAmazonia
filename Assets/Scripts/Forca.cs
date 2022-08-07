@@ -158,7 +158,7 @@ public class Forca : MonoBehaviour
                 _resultados.SetText($"A palavra era {_palavraComAcento.ToLower()} e o " +
                                                   $"jogador {(_jogador + 1).ToString()} acertou e anda " +
                                                   $"{_numeroDeCasasAndar.ToString()} " +
-                                                  $"{(_numeroDeCasasAndar == 1 ? "casa" : "casas")}", true);
+                                                  $"{(_numeroDeCasasAndar == 1 ? "casa" : "casas")}");
                 _resultados.SetImage(forcaMinigame.animal.photo);
             }
         }
@@ -173,7 +173,7 @@ public class Forca : MonoBehaviour
             {
                 Debug.Log("Todos perdem");
                 _resultados.gameObject.SetActive(true);
-                _resultados.SetText("Todos perdem", true);
+                _resultados.SetText("Todos perdem");
                 _resultados.SetImage(forcaMinigame.animal.photo);
 
                 return;

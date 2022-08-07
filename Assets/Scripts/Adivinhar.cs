@@ -122,7 +122,7 @@ public class Adivinhar : MonoBehaviour
         _resultados.gameObject.SetActive(true);
         _numeroDeCasasAndar = Random.Range(1, 3);
         _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
-                                          $"{_numeroDeCasasAndar.ToString()} {(_numeroDeCasasAndar == 1 ? "casa" : "casas")}", true);
+                                          $"{_numeroDeCasasAndar.ToString()} {(_numeroDeCasasAndar == 1 ? "casa" : "casas")}");
         _resultados.SetImage(adivinhacaoMinigame.question.photo);
         AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
     }

@@ -226,7 +226,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b375ff59238078446986270b384b5248, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  adivinhacaoMinigame: {fileID: 11400000, guid: 221b6dada29b21b4394d64b0ee1e35ce, type: 2}
+  adivinhacaoMinigame: {fileID: 11400000, guid: b1be8e0f882354f41a32911e1c7b0111, type: 2}
   animalPlantaImage: {fileID: 308277955378800885}
   playerTurnText: {fileID: 2685219337113973009}
   minigameTitleText: {fileID: 308277955528168310}

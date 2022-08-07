@@ -18,17 +18,17 @@ public class Options : MonoBehaviour
 
     public void OnMasterSliderChange(float value)
     {
-        AudioManager.Instance.SetMasterVolume(value);
+        AudioManager.Instance?.SetMasterVolume(value);
     }
 
     public void OnMusicSliderChange(float value)
     {
-        AudioManager.Instance.SetMusicVolume(value);
+        AudioManager.Instance?.SetMusicVolume(value);
     }
     
     public void OnSoundEffectsSliderChange(float value)
     {
-        AudioManager.Instance.SetSoundEffectsVolume(value);
+        AudioManager.Instance?.SetSoundEffectsVolume(value);
     }
     
     public void CloseOptions()

@@ -19,7 +19,7 @@ public class PerdaTurno : MonoBehaviour
     private void OnEnable(){
         player = GameManager.player;
         Debug.Log(player);
-        AudioManager.Instance.PlaySoundEffect(somPerdaTurno, volumePerdaTurno);
+        AudioManager.Instance?.PlaySoundEffect(somPerdaTurno, volumePerdaTurno);
     }
 
     public void FecharMensagem(){

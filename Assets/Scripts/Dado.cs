@@ -28,7 +28,7 @@ public class Dado : MonoBehaviour
 
     private IEnumerator JogarDado(){
         
-        AudioManager.Instance.PlaySoundEffect(somDado, volumeDado);
+        AudioManager.Instance?.PlaySoundEffect(somDado, volumeDado);
 
         coroutineAllowed = false;
         int faceDado = 0;

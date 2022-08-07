@@ -226,8 +226,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6e59cde1733b324689b6e0fbb21b16b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  resultadosText: {fileID: 8468817684549900777}
-  animalImage: {fileID: 766754681722593399}
+  results: {fileID: 8468817684549900777}
+  image: {fileID: 766754681722593399}
   backButton: {fileID: 8468817684165125075}
 --- !u!1 &8468817683602259949
 GameObject:
@@ -518,8 +518,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 12, y: -193}
-  m_SizeDelta: {x: 600, y: 176.19}
+  m_AnchoredPosition: {x: 439, y: -238.71997}
+  m_SizeDelta: {x: 600, y: 568.47}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &8468817684549900782
 CanvasRenderer:
@@ -549,7 +549,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Colocar os resultados
+  m_text: "Parab\xE9ns, voc\xEA acertou! O animal \xE9 a abelha uru\xE7u!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
   m_sharedMaterial: {fileID: -8506692868060091269, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
@@ -650,11 +650,11 @@ RectTransform:
   m_Father: {fileID: 8468817683407068939}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 12.000004, y: -36.47502}
-  m_SizeDelta: {x: 809.68, y: 471.15}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 316, y: 39.14}
+  m_SizeDelta: {x: 809.68, y: 580.86}
+  m_Pivot: {x: 0, y: 0.5}
 --- !u!222 &967520897830997068
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -683,9 +683,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 58110cb93068e9e44bce59a917caa302, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1

@@ -31,7 +31,7 @@ public class SorteReves : MonoBehaviour
         textoSorteado.text = $"Player {(_player + 1).ToString()} teve " +
                              $"{sorteRevesScriptableObjects[numSorteado].texto.ToLower()}" +
                              $" e anda {_numeroDeCasasAndar.ToString()}";
-        AudioManager.Instance.PlaySoundEffect(_numeroDeCasasAndar > 0 ? somSorte : somReves, volumeSom);
+        AudioManager.Instance?.PlaySoundEffect(_numeroDeCasasAndar > 0 ? somSorte : somReves, volumeSom);
     }
     
     private void OnDisable()

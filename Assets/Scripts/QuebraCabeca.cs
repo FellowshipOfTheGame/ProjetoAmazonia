@@ -46,6 +46,8 @@ public class QuebraCabeca : MonoBehaviour
         _pecasRectTransforms = new RectTransform[pecasLength];
         _pecasImages = new Image[pecasLength];
         _resultados = FindObjectOfType<Resultados>(true);
+        _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
+
 
         for (int i = 0; i < pecasLength; i++)
         {
@@ -64,9 +66,6 @@ public class QuebraCabeca : MonoBehaviour
 
     private void OnEnable()
     {
-        
-        _numeroDeCasasAndar = 0;
-
         quebraCabecaMinigame.GenerateGame();
 
         Ganhou = false;
@@ -95,23 +94,37 @@ public class QuebraCabeca : MonoBehaviour
             MostrarTempo(_tempoRestante);
         }
         else
+            ShowResults(win: false);
+    }
+
+    private void ShowResults(bool win)
+    {
+        if (win)
+        {
+            Debug.Log($"Player { _player.ToString() } ganhou!", this);
+            
+            _resultados.gameObject.SetActive(true);
+            _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
+            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
+
+            AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
+        }
+        else
         {
             Debug.Log("Player perdeu", this);
             _resultados.gameObject.SetActive(true);
             string livingBeingClass = quebraCabecaMinigame.selectedLivingBeing is Animal ? "animal" : "planta";
-            _resultados.SetText($"Player { (_player + 1).ToString() } perdeu!\nE o {livingBeingClass} era " +
-                                $"{quebraCabecaMinigame.selectedLivingBeing.name}", true);
+            _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
             _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
-            gameObject.SetActive(false);
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
-        } 
+        }
     }
 
     private void OnDisable()
     {
         if (_gameManager)
         {
-            _gameManager.BonusMinigame(_player, _numeroDeCasasAndar);
+            _gameManager.BonusMinigame(_player, quebraCabecaMinigame.stepsToAdvance);
         }
     }
 
@@ -157,15 +170,7 @@ public class QuebraCabeca : MonoBehaviour
         _pararTempo = true;
         Ganhou = true;
         
-        Debug.Log($"Player { _player.ToString() } ganhou!", this);
-        _numeroDeCasasAndar = Random.Range(1, 3);
-        
-        _resultados.gameObject.SetActive(true);
-        _resultados.SetText($"Player { (_player + 1).ToString() } ganhou e anda " +
-                                          $"{_numeroDeCasasAndar.ToString()} casas!", true);
-        _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
-
-         AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
+        ShowResults(win: true);
     }
 
     private void MostrarTempo(float tempoParaMostrar)

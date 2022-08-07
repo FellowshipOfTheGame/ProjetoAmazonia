@@ -151,7 +151,7 @@ public class Quiz : MonoBehaviour
             _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
                                             $"{_numeroDeCasasAndar.ToString()} casas");   
         }
-        AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+        AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
     }
 
     private void RespostaErrada()
@@ -168,6 +168,6 @@ public class Quiz : MonoBehaviour
             _resultados.SetText($"O jogador {(_player + 1).ToString()} errou");
         }
 
-        AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+        AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
     }
 }
