@@ -1,4 +1,4 @@
-using System.Collections;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,6 +8,11 @@ public class AdivinhacaoMinigame : ScriptableObject
     [Header("Settings")]
     [SerializeField] LivingBeings livingBeings;
     public int numberOfAlternatives = 8;
+    public int stepsToAdvance = 2;
+    public float[] zoomSteps;
+    private int currentZoomStep;
+    private string winMessage = "Parabéns, jogador {0}, você acertou! Esta é a foto de {1}!! Avance {2} casas.";
+    private string loseMessage = "Que pena, você errou! Esta é a foto de {0}. Mais sorte da próxima vez!";
 
 
     [Space(5)]
@@ -19,8 +24,9 @@ public class AdivinhacaoMinigame : ScriptableObject
 
     public void GenerateGame()
     {
-        usingAnimals = Random.Range(0, 2) == 1;
+        usingAnimals = UnityEngine.Random.Range(0, 2) == 1;
         alternatives.Clear();
+        currentZoomStep = 0;
 
         if (usingAnimals) 
         {
@@ -35,7 +41,28 @@ public class AdivinhacaoMinigame : ScriptableObject
                 alternatives.Add(plant as LivingBeing);
         }
 
-        answerIndex = Random.Range(0, alternatives.Count);
+        answerIndex = UnityEngine.Random.Range(0, alternatives.Count);
         question = alternatives[answerIndex];
     }
+
+    
+    public string GetWinMessage(int playerNumber)
+    {
+        return String.Format(winMessage, playerNumber.ToString(), question.name, stepsToAdvance.ToString());
+    }
+
+    public string GetLoseMessage()
+    {
+        return String.Format(loseMessage, question.name);
+    }
+
+    public float GetNextZoomStep()
+    {
+        Debug.Log(zoomSteps[currentZoomStep]);
+        if (currentZoomStep >= zoomSteps.Length)
+            return 1;
+        return zoomSteps[currentZoomStep++];
+    }
 }
+
+

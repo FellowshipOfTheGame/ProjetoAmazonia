@@ -24,6 +24,7 @@ public class Adivinhar : MonoBehaviour
     private int _randomNumber;
     private int _player;
     private int _numeroDeCasasAndar;
+    private Vector2 _defaultSizeDelta;
 
     [SerializeField] private AudioClip somRespostaCorreta;
     [SerializeField] private AudioClip somRespostaErrada;
@@ -40,7 +41,9 @@ public class Adivinhar : MonoBehaviour
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
         
+        _defaultSizeDelta = _animalPlantaRectTransform.sizeDelta;
         _textButtons = new TMP_Text[_buttons.Length];
+
 
         // ?: Instantiate buttons according to the number of alternatives
         for (int i = 0; i < _buttons.Length; i++)
@@ -53,9 +56,10 @@ public class Adivinhar : MonoBehaviour
     {
         _numeroDeCasasAndar = 0;
 
-        _animalPlantaRectTransform.sizeDelta *= 128;
-
         adivinhacaoMinigame.GenerateGame();
+        _animalPlantaRectTransform.sizeDelta = _defaultSizeDelta * adivinhacaoMinigame.GetNextZoomStep();
+        
+
         animalPlantaImage.sprite = adivinhacaoMinigame.question.photo;
         minigameTitleText.text = $"Qual é o {(adivinhacaoMinigame.usingAnimals ? "animal" : "planta")}?";
 
@@ -115,24 +119,23 @@ public class Adivinhar : MonoBehaviour
         }
     }
 
-    // TODO: Add living being name to results text
     private void RespostaCorreta()
     {
         print($"O jogador {_player.ToString()} acertou");
         _resultados.gameObject.SetActive(true);
-        _numeroDeCasasAndar = Random.Range(1, 3);
-        _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
-                                          $"{_numeroDeCasasAndar.ToString()} {(_numeroDeCasasAndar == 1 ? "casa" : "casas")}");
-        _resultados.SetImage(adivinhacaoMinigame.question.photo);
+        _numeroDeCasasAndar = adivinhacaoMinigame.stepsToAdvance;
+        _resultados.SetText(adivinhacaoMinigame.GetWinMessage(_player + 1));
+        _resultados.SetImage(adivinhacaoMinigame.question.photo, adivinhacaoMinigame.question.name);
+
         AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
     }
 
-    // TODO: Add correct answer living being name and photo so that the player can learn  
     private void RespostaErrada(Button button)
     {
         button.interactable = false;
         Debug.Log("Resposta errada");
-        _animalPlantaRectTransform.sizeDelta /= 2;
+        _animalPlantaRectTransform.sizeDelta = _defaultSizeDelta * adivinhacaoMinigame.GetNextZoomStep();
+        print(_animalPlantaRectTransform.sizeDelta);
         
         for (int i = 0; i < _ordemJogada.Length; i++)
         {

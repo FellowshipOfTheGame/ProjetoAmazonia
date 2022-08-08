@@ -14,15 +14,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdivinhacaoMingame
   livingBeings: {fileID: 11400000, guid: 43f779480e14e884689a0fbc11d8afd2, type: 2}
   numberOfAlternatives: 8
-  question: {fileID: 11400000, guid: 7b0306922cd21b047a8e3fff6a1b5fe1, type: 2}
-  answerIndex: 1
+  stepsToAdvance: 2
+  zoomSteps:
+  - 15
+  - 10
+  - 6.6
+  - 4.4
+  - 3
+  - 2
+  - 1.5
+  - 1
+  question: {fileID: 11400000, guid: 6ccfdaa2042907f4890008ff23ccb075, type: 2}
+  answerIndex: 0
   alternatives:
-  - {fileID: 11400000, guid: c4521e9f8a48dc44ca718866249aa2e4, type: 2}
+  - {fileID: 11400000, guid: 6ccfdaa2042907f4890008ff23ccb075, type: 2}
+  - {fileID: 11400000, guid: fa215ed97af05cf4d9f58cb8d397e359, type: 2}
   - {fileID: 11400000, guid: 7b0306922cd21b047a8e3fff6a1b5fe1, type: 2}
+  - {fileID: 11400000, guid: 8da7abe611f4e7c4290355b1984ebfe4, type: 2}
+  - {fileID: 11400000, guid: 3005a4534b7cac34ea64115ab7fb3da7, type: 2}
   - {fileID: 11400000, guid: 5173910c92a847646a21ff45f0629876, type: 2}
-  - {fileID: 11400000, guid: 1271752a3a07ca247897d43c6a82db2d, type: 2}
-  - {fileID: 11400000, guid: aaaecfeea390bde41a2d8aea71c49c9f, type: 2}
-  - {fileID: 11400000, guid: 05a68fa5da9e686459ae6e6a6eb08e87, type: 2}
-  - {fileID: 11400000, guid: 51a4087afe709bb42868534fe812212d, type: 2}
-  - {fileID: 11400000, guid: af6eace3b51ba6841a4dc2feeb47c543, type: 2}
+  - {fileID: 11400000, guid: e47171d0ddb3d8946b20ca2709342965, type: 2}
+  - {fileID: 11400000, guid: 183e5d36e1bc54349be6fbbfed7eb82c, type: 2}
   usingAnimals: 1

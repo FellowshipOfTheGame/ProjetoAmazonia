@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class Resultados : MonoBehaviour
 {
     [SerializeField] private TMP_Text results;
+    [SerializeField] private TMP_Text imageTitle;
     [SerializeField] private Image image;
     
     public Button backButton;
@@ -34,8 +35,9 @@ public class Resultados : MonoBehaviour
         results.SetText(text);
     }
 
-    public void SetImage(Sprite sprite)
+    public void SetImage(Sprite sprite, string title = "")
     {
+        imageTitle.SetText(title);
         image.sprite = sprite;
         image.color = visibleImageColor;
     }

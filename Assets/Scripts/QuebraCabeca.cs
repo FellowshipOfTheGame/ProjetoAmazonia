@@ -68,6 +68,7 @@ public class QuebraCabeca : MonoBehaviour
     {
         quebraCabecaMinigame.GenerateGame();
 
+        _numeroDeCasasAndar = 0;
         Ganhou = false;
         _pecasCorretas  = 0;
         
@@ -105,7 +106,7 @@ public class QuebraCabeca : MonoBehaviour
             
             _resultados.gameObject.SetActive(true);
             _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
-            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
+            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo, quebraCabecaMinigame.selectedLivingBeing.name);
 
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
         }
@@ -124,7 +125,7 @@ public class QuebraCabeca : MonoBehaviour
     {
         if (_gameManager)
         {
-            _gameManager.BonusMinigame(_player, quebraCabecaMinigame.stepsToAdvance);
+            _gameManager.BonusMinigame(_player, _numeroDeCasasAndar);
         }
     }
 
