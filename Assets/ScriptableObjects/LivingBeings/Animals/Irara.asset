@@ -24,3 +24,5 @@ MonoBehaviour:
   - {fileID: -7569630624790980238, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
   - {fileID: -1254540535738711617, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
   - {fileID: -2794146196018680488, guid: f61f115602e2b0842be808d7087cbe1f, type: 3}
+  cardWithImage: {fileID: 21300000, guid: 0e4392a945d675344bb7ac70193df41a, type: 3}
+  cardWithName: {fileID: 21300000, guid: 18e021d4d7a28514887ede3ec1a33adc, type: 3}

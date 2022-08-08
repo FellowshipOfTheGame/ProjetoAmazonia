@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Sete\u2011cores\u2011da\u2011amaz\xF4nia"
   photo: {fileID: 21300000, guid: 34c12a9eadd27c047aa35956ab146d4b, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: 936b2d6a5b8b95a47a8a9f919e1ca65e, type: 3}
+  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}

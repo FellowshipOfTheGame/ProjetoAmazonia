@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Pirarucu
   photo: {fileID: 21300000, guid: d4e2a67e29cfcd14880f8d137153374f, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: bcd94236cc03740469a48da1fa98c086, type: 3}
+  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}

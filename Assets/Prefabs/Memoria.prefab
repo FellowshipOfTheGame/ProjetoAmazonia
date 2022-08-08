@@ -420,6 +420,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2504d87d62b3c8845ab051ca4bc8b6fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  memoriaMinigame: {fileID: 11400000, guid: d0f2f9ffa2c9aca44933fc42d40a4f2d, type: 2}
   playerTurnText: {fileID: 4660900013859472922}
   cartaPrefab: {fileID: 6673927720837252204, guid: fe1fec7443df9e547809e02c29ea9636, type: 3}
   gridLayoutGroup: {fileID: 8465714174122987796}

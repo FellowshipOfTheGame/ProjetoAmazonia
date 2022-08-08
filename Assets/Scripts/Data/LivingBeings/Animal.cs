@@ -5,4 +5,6 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Animal", menuName = "ScriptableObjects/LivingBeings/Animal")]
 public class Animal : LivingBeing
 {
+    public Sprite cardWithImage;
+    public Sprite cardWithName;
 }

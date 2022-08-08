@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -7,6 +8,7 @@ using TMPro;
 
 public class Memoria : MonoBehaviour
 {
+    [SerializeField] private MemoriaMinigame memoriaMinigame;
     [SerializeField] private TMP_Text playerTurnText;
     [SerializeField] private GameObject cartaPrefab;
     [SerializeField] private GameObject gridLayoutGroup;
@@ -61,6 +63,28 @@ public class Memoria : MonoBehaviour
 
     private void OnEnable()
     {
+        int playersCount;
+        try
+        {
+            playersCount = PlayersData.instance.players.Count;
+        }
+        catch (NullReferenceException)
+        {
+            playersCount = 1;
+        }
+
+        memoriaMinigame.GenerateGame(playersCount);
+
+        if (_ordemJogada == null)
+        {
+            _ordemJogada = new int[playersCount];
+        
+            for (int i = 0; i < playersCount; i++)
+            {
+                _ordemJogada[i] = i;
+            }
+        }
+
         _numeroDeCasasAndar = 0;
         
         for(int i = 0; i < _quantidadeCartas; i++)
@@ -69,26 +93,6 @@ public class Memoria : MonoBehaviour
             _botoesImage[i].sprite = cartasScriptableObjects[i].verso;
         }
         
-        if (_ordemJogada == null)
-        {
-            int playersCount;
-            
-            try
-            {
-                playersCount = PlayersData.instance.players.Count;
-            }
-            catch (NullReferenceException)
-            {
-                playersCount = 1;
-            }
-            
-            _ordemJogada = new int[playersCount];
-        
-            for (int i = 0; i < playersCount; i++)
-            {
-                _ordemJogada[i] = i;
-            }
-        }
         
         FisherYatesShuffle(_cartasGameObjects);
         
@@ -110,7 +114,11 @@ public class Memoria : MonoBehaviour
     {
         if (_gameManager)
         {
-            _gameManager.BonusMinigame(_jogador, _numeroDeCasasAndar);
+            List<int> winners = memoriaMinigame.GetWinners();
+            foreach (int player in winners)
+            {
+                _gameManager.BonusMinigame(player, _numeroDeCasasAndar); 
+            }
         }
     }
 
@@ -148,10 +156,10 @@ public class Memoria : MonoBehaviour
             //se acabaram as cartas, mostrar resultados
             if (_botoesCartas.All(botaoCarta => !botaoCarta.interactable)) //copilot lindo
             {
-                _numeroDeCasasAndar = Random.Range(1, 3);
+                _numeroDeCasasAndar = memoriaMinigame.stepsToAdvance; 
                 _resultados.gameObject.SetActive(true);
-                _resultados.SetText($"Jogador {(_jogador + 1).ToString()} avançou " +
-                                                  $"{_numeroDeCasasAndar.ToString()} casas");
+                _resultados.SetText(memoriaMinigame.GetWinMessage());
+                _resultados.SetImage(memoriaMinigame.animals[0].photo, memoriaMinigame.animals[0].name);
             }
 
             AudioManager.Instance?.PlaySoundEffect(somCartaCorreta, volumeCartaFinal);

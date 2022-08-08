@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Boto\u2011cor\u2011de\u2011rosa"
   photo: {fileID: 21300000, guid: fecba7229c9e12a4d9ab6c6542ba6493, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: 9ac38f1e3ca549a4696c24795a803d58, type: 3}
+  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}

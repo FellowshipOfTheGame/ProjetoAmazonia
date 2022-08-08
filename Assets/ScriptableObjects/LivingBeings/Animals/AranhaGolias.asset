@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Aranha\u2011golias"
   photo: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: 7c4b7159bd3500148bef59a5cdf5fe70, type: 3}
+  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}

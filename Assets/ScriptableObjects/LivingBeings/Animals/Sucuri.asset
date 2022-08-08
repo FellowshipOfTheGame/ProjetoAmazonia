@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Sucuri
   photo: {fileID: 21300000, guid: 1ef2b8f9c1cfc304f84dcacc263c0fc6, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: 135a241485ae2fb4fb71ade4abd9e59f, type: 3}
+  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}

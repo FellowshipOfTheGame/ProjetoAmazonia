@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Ararajuba
   photo: {fileID: 21300000, guid: 0099eb9e19be3074b87953b14670a29d, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: fb869424348fcba4f9ec1706c99fa8d4, type: 3}
+  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}

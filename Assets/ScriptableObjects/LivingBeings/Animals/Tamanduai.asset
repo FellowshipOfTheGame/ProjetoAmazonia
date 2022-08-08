@@ -14,3 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Tamandua\xED"
   photo: {fileID: 21300000, guid: cedde9babd92f3049bdee0679fa0a915, type: 3}
+  puzzlePhotoPieces: []
+  cardWithImage: {fileID: 21300000, guid: 37710b40af999ec4d9eecc852f234574, type: 3}
+  cardWithName: {fileID: 21300000, guid: 18e021d4d7a28514887ede3ec1a33adc, type: 3}
