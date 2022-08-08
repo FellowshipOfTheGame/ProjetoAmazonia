@@ -10,8 +10,8 @@ public class QuebraCabecaMinigame : ScriptableObject
     [SerializeField] LivingBeings livingBeings;
     public float timeLimitInSeconds = 30;
     public int stepsToAdvance = 2;
-    private string winMessage = "Parabéns, jogador {0}, você montou o quebra-cabeça de {1}!! Avance {2} casas.";
-    private string loseMessage = "Que pena, você não conseguiu montar o quebra-cabeça de {0}. Mais sorte da próxima vez!";
+    [TextArea][SerializeField] string winMessage = "Parabéns, jogador {0}, você montou o quebra-cabeça de {1}!! Avance {2} casas.";
+    [TextArea][SerializeField] string loseMessage = "Que pena, você não conseguiu montar o quebra-cabeça de {0}. Mais sorte da próxima vez!";
 
     [Space(5)]
     [Header("Generated Game")]
@@ -28,11 +28,11 @@ public class QuebraCabecaMinigame : ScriptableObject
 
     public string GetWinMessage(int playerNumber)
     {
-        return String.Format(winMessage, playerNumber.ToString(), selectedLivingBeing.name, stepsToAdvance.ToString());
+        return String.Format(winMessage, playerNumber.ToString(), selectedLivingBeing.name.ToLower(), stepsToAdvance.ToString());
     }
 
     public string GetLoseMessage()
     {
-        return String.Format(loseMessage, selectedLivingBeing.name);
+        return String.Format(loseMessage, selectedLivingBeing.name.ToLower());
     }
 }

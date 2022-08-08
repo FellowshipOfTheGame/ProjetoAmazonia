@@ -11,9 +11,7 @@ public class AdivinhacaoMinigame : ScriptableObject
     public int stepsToAdvance = 2;
     public float[] zoomSteps;
     private int currentZoomStep;
-    private string winMessage = "Parabéns, jogador {0}, você acertou! Esta é a foto de {1}!! Avance {2} casas.";
-    private string loseMessage = "Que pena, você errou! Esta é a foto de {0}. Mais sorte da próxima vez!";
-
+    [TextArea][SerializeField] string winMessage = "Parabéns, jogador {0}, você acertou! Esta é a foto de {1}!! Avance {2} casas.";
 
     [Space(5)]
     [Header("Generated Game")]
@@ -48,17 +46,11 @@ public class AdivinhacaoMinigame : ScriptableObject
     
     public string GetWinMessage(int playerNumber)
     {
-        return String.Format(winMessage, playerNumber.ToString(), question.name, stepsToAdvance.ToString());
-    }
-
-    public string GetLoseMessage()
-    {
-        return String.Format(loseMessage, question.name);
+        return String.Format(winMessage, playerNumber.ToString(), question.name.ToLower(), stepsToAdvance.ToString());
     }
 
     public float GetNextZoomStep()
     {
-        Debug.Log(zoomSteps[currentZoomStep]);
         if (currentZoomStep >= zoomSteps.Length)
             return 1;
         return zoomSteps[currentZoomStep++];

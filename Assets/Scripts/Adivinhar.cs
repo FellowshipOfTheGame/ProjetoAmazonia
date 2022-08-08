@@ -135,7 +135,6 @@ public class Adivinhar : MonoBehaviour
         button.interactable = false;
         Debug.Log("Resposta errada");
         _animalPlantaRectTransform.sizeDelta = _defaultSizeDelta * adivinhacaoMinigame.GetNextZoomStep();
-        print(_animalPlantaRectTransform.sizeDelta);
         
         for (int i = 0; i < _ordemJogada.Length; i++)
         {

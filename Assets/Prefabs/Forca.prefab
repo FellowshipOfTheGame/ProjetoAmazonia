@@ -178,6 +178,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   forcaMinigame: {fileID: 11400000, guid: 78418acfb57fd014c966ec58c42b4c49, type: 2}
   letraPrefab: {fileID: 7545766767463565950, guid: 18c95f996c849d442ad37ab469cc950a, type: 3}
+  decoration: {fileID: 2127910767}
   palavraAleatoriaText: {fileID: 2964674058481369692}
   playerTurnText: {fileID: 4727145694313270478}
   somRespostaCorreta: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
@@ -411,7 +412,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 19.23, y: -33.31}
+  m_AnchoredPosition: {x: 19.23, y: -33.309998}
   m_SizeDelta: {x: 436.91, y: 131.12}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &924727536608139572

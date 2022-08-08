@@ -24,6 +24,8 @@ MonoBehaviour:
   - 2
   - 1.5
   - 1
+  winMessage: "Parab\xE9ns, jogador {0}, voc\xEA acertou! Esta \xE9 a foto de {1}!!
+    Avance {2} casas."
   question: {fileID: 11400000, guid: 6ccfdaa2042907f4890008ff23ccb075, type: 2}
   answerIndex: 0
   alternatives:

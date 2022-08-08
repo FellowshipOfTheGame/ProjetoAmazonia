@@ -11,6 +11,7 @@ public class Forca : MonoBehaviour
 {
     [SerializeField] ForcaMinigame forcaMinigame;
     [SerializeField] private GameObject letraPrefab;
+    [SerializeField] GameObject decoration;
     [SerializeField] private TMP_Text palavraAleatoriaText;
     [SerializeField] private TMP_Text playerTurnText;
 
@@ -33,7 +34,6 @@ public class Forca : MonoBehaviour
 
     private string _palavraComAcento;
     private int _numeroDeCasasAndar;
-    private int _errosMax = 6;
     private int _jogador;
     private int _erros;
     private bool _acertou;
@@ -59,6 +59,7 @@ public class Forca : MonoBehaviour
 
     private void OnEnable()
     {
+        decoration.SetActive(true);
         _numeroDeCasasAndar = 0;
         
         forcaMinigame.GenerateGame();
@@ -152,14 +153,7 @@ public class Forca : MonoBehaviour
             
             if (!_palavra.Contains('_'))
             {
-                Debug.Log($"O jogador {_jogador.ToString()} acertou");
-                _resultados.gameObject.SetActive(true);
-                _numeroDeCasasAndar = Random.Range(1, 3);
-                _resultados.SetText($"A palavra era {_palavraComAcento.ToLower()} e o " +
-                                                  $"jogador {(_jogador + 1).ToString()} acertou e anda " +
-                                                  $"{_numeroDeCasasAndar.ToString()} " +
-                                                  $"{(_numeroDeCasasAndar == 1 ? "casa" : "casas")}");
-                _resultados.SetImage(forcaMinigame.animal.photo);
+                ShowResults(win: true);
             }
         }
         else
@@ -169,13 +163,9 @@ public class Forca : MonoBehaviour
             _erros++;
             // trocar a imagem da forca
 
-            if (_erros >= _errosMax)
+            if (_erros >= forcaMinigame.maxErrors)
             {
-                Debug.Log("Todos perdem");
-                _resultados.gameObject.SetActive(true);
-                _resultados.SetText("Todos perdem");
-                _resultados.SetImage(forcaMinigame.animal.photo);
-
+                ShowResults(win: false);
                 return;
             }
 
@@ -190,6 +180,26 @@ public class Forca : MonoBehaviour
         }
 
         _letrasButton[indice].interactable = false;
+    }
+
+    private void ShowResults(bool win)
+    {
+        if (win)
+        {
+            Debug.Log($"O jogador {_jogador.ToString()} acertou");
+            _numeroDeCasasAndar = forcaMinigame.stepsToAdvance;
+            _resultados.SetText(forcaMinigame.GetWinMessage(_jogador + 1));
+        }
+        else
+        {
+            Debug.Log("Todos perdem");
+            _resultados.gameObject.SetActive(true);
+            _resultados.SetText(forcaMinigame.GetLoseMessage());
+        }
+
+        _resultados.SetImage(forcaMinigame.animal.photo, forcaMinigame.animal.name);
+        _resultados.gameObject.SetActive(true);
+        decoration.SetActive(false);
     }
 
     private static void FisherYatesShuffle(int[] array)

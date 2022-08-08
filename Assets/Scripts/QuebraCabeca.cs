@@ -103,22 +103,18 @@ public class QuebraCabeca : MonoBehaviour
         if (win)
         {
             Debug.Log($"Player { _player.ToString() } ganhou!", this);
-            
-            _resultados.gameObject.SetActive(true);
             _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
-            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo, quebraCabecaMinigame.selectedLivingBeing.name);
-
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
         }
         else
         {
             Debug.Log("Player perdeu", this);
-            _resultados.gameObject.SetActive(true);
-            string livingBeingClass = quebraCabecaMinigame.selectedLivingBeing is Animal ? "animal" : "planta";
             _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
-            _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo);
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
         }
+
+        _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo, quebraCabecaMinigame.selectedLivingBeing.name);
+        _resultados.gameObject.SetActive(true);
     }
 
     private void OnDisable()
