@@ -184,6 +184,9 @@ public class Forca : MonoBehaviour
 
     private void ShowResults(bool win)
     {
+        decoration.SetActive(false);
+        _resultados.gameObject.SetActive(true);
+        
         if (win)
         {
             Debug.Log($"O jogador {_jogador.ToString()} acertou");
@@ -198,8 +201,6 @@ public class Forca : MonoBehaviour
         }
 
         _resultados.SetImage(forcaMinigame.animal.photo, forcaMinigame.animal.name);
-        _resultados.gameObject.SetActive(true);
-        decoration.SetActive(false);
     }
 
     private static void FisherYatesShuffle(int[] array)

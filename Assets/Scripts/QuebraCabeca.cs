@@ -94,12 +94,14 @@ public class QuebraCabeca : MonoBehaviour
             _tempoRestante -= Time.fixedDeltaTime;
             MostrarTempo(_tempoRestante);
         }
-        else
+        else if (!_resultados.gameObject.activeInHierarchy)
             ShowResults(win: false);
     }
 
     private void ShowResults(bool win)
     {
+        _resultados.gameObject.SetActive(true);
+        
         if (win)
         {
             Debug.Log($"Player { _player.ToString() } ganhou!", this);
@@ -109,12 +111,12 @@ public class QuebraCabeca : MonoBehaviour
         else
         {
             Debug.Log("Player perdeu", this);
+            Debug.Log(quebraCabecaMinigame.GetLoseMessage());
             _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
         }
 
         _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo, quebraCabecaMinigame.selectedLivingBeing.name);
-        _resultados.gameObject.SetActive(true);
     }
 
     private void OnDisable()
@@ -161,7 +163,7 @@ public class QuebraCabeca : MonoBehaviour
         }
 
         //print(_pecasCorretas.ToString());
-        
+        print(_pecasCorretas);
         if (_pecasCorretas != _pecas.Length) return;
 
         _pararTempo = true;
