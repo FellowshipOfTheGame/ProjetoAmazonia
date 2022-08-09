@@ -310,7 +310,7 @@ RectTransform:
   - {fileID: 1268940522}
   - {fileID: 617437387}
   m_Father: {fileID: 1922636652}
-  m_RootOrder: 15
+  m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -389,7 +389,8 @@ MonoBehaviour:
   p2Cam: {fileID: 683373859}
   p3Cam: {fileID: 1117749320}
   mapCam: {fileID: 1517928028}
-  dice: {fileID: 2013011211}
+  telaDado: {fileID: 132220302}
+  dado: {fileID: 1551042548}
 --- !u!4 &152928947
 Transform:
   m_ObjectHideFlags: 0
@@ -2227,7 +2228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8536745095452780383, guid: 3a74bde4b3b440b45a451e9641bcc8d9, type: 3}
       propertyPath: m_RootOrder
-      value: 17
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 8536745095452780383, guid: 3a74bde4b3b440b45a451e9641bcc8d9, type: 3}
       propertyPath: m_AnchorMax.x
@@ -3473,7 +3474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 664518859887206587, guid: 0707eba1ef79e3740879ed9cb4ce2213, type: 3}
       propertyPath: m_RootOrder
-      value: 18
+      value: 17
       objectReference: {fileID: 0}
     - target: {fileID: 664518859887206587, guid: 0707eba1ef79e3740879ed9cb4ce2213, type: 3}
       propertyPath: m_AnchorMax.x
@@ -4272,7 +4273,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1922636652}
-  m_RootOrder: 12
+  m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
@@ -5756,7 +5757,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1551042549
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5806,7 +5807,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 1.28, y: 1.28}
+  m_Size: {x: 3.2, y: 3.3}
   m_EdgeRadius: 0
 --- !u!212 &1551042551
 SpriteRenderer:
@@ -6455,7 +6456,7 @@ RectTransform:
   - {fileID: 187086934}
   - {fileID: 381336581}
   m_Father: {fileID: 1922636652}
-  m_RootOrder: 14
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -6749,13 +6750,13 @@ RectTransform:
   - {fileID: 703585967}
   - {fileID: 1027107711}
   - {fileID: 2013011210}
-  - {fileID: 1235375815}
   - {fileID: 1069251121}
   - {fileID: 1894652681}
   - {fileID: 132220303}
   - {fileID: 2037634768}
   - {fileID: 708185452}
   - {fileID: 1048783062}
+  - {fileID: 1235375815}
   m_Father: {fileID: 0}
   m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -7217,7 +7218,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 1922636652}
-  m_RootOrder: 16
+  m_RootOrder: 15
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
@@ -7435,7 +7436,8 @@ MonoBehaviour:
   p2Cam: {fileID: 0}
   p3Cam: {fileID: 0}
   mapCam: {fileID: 0}
-  dice: {fileID: 0}
+  telaDado: {fileID: 0}
+  dado: {fileID: 0}
 --- !u!95 &2081992740
 Animator:
   serializedVersion: 3
@@ -7784,7 +7786,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8666823243622990372, guid: e833e9519e35add4f99df0653b40e920, type: 3}
       propertyPath: m_RootOrder
-      value: 13
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 8666823243622990372, guid: e833e9519e35add4f99df0653b40e920, type: 3}
       propertyPath: m_AnchorMax.x
