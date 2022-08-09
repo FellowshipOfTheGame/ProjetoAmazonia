@@ -5,30 +5,20 @@ using Cinemachine;
 public class CameraMove : MonoBehaviour
 {
 
-    [SerializeField]
-    public CinemachineVirtualCamera p1Cam;
-    [SerializeField]
-    public CinemachineVirtualCamera p2Cam;
-    [SerializeField]
-    public CinemachineVirtualCamera p3Cam;
-    [SerializeField]
-    private CinemachineVirtualCamera mapCam;
-    [SerializeField]
-    private Button dice;
+    [SerializeField] public CinemachineVirtualCamera p1Cam;
+    [SerializeField] public CinemachineVirtualCamera p2Cam;
+    [SerializeField] public CinemachineVirtualCamera p3Cam;
+    [SerializeField] private CinemachineVirtualCamera mapCam;
+    [SerializeField] private GameObject telaDado;
+    [SerializeField] private GameObject dado;
 
-    private static GameObject canvas;
     private int jogadorDaVez = 0;
     private bool visualizarMapa;
-
-    private void Awake()
-    {
-        canvas = GameObject.Find("Canvas");
-    }
 
     // Start is called before the first frame update
     void Start()
     {
-        jogadorDaVez = canvas.GetComponent<Dado>().jogador;
+        jogadorDaVez = dado.GetComponent<Dado>().jogador;
         visualizarMapa = false;
     }
 
@@ -69,8 +59,9 @@ public class CameraMove : MonoBehaviour
     public void ControlMapCamera()
     {
         visualizarMapa = !visualizarMapa;
-        dice.interactable = !dice.interactable;
-        SwitchCamera(canvas.GetComponent<Dado>().jogador);
+        telaDado.SetActive(!visualizarMapa);
+        dado.SetActive(!visualizarMapa);
+        SwitchCamera(dado.GetComponent<Dado>().jogador);
     }
 
 }

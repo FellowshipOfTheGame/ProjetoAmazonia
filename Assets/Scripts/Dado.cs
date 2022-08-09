@@ -23,7 +23,9 @@ public class Dado : MonoBehaviour
     }
 
     private void OnMouseDown() {
-        StartCoroutine("JogarDado");
+        if(coroutineAllowed){
+            StartCoroutine("JogarDado");
+        }
     }
 
     private IEnumerator JogarDado(){
@@ -32,6 +34,7 @@ public class Dado : MonoBehaviour
 
         coroutineAllowed = false;
         int faceDado = 0;
+            
         for(int i = 0; i <= 20; i++){
             faceDado = Random.Range(0,6);
             rend.sprite = dado[faceDado];
@@ -42,6 +45,7 @@ public class Dado : MonoBehaviour
         yield return new WaitForSeconds(2f);
         telaJogadorVez.SetActive(false);
         gameObject.SetActive(false);
+        coroutineAllowed = true;
 
         // Desabilitar botões
         map.interactable = false;
