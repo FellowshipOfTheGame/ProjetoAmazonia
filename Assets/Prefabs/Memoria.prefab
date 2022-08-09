@@ -333,8 +333,8 @@ MonoBehaviour:
   m_ChildAlignment: 4
   m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 100, y: 150}
-  m_Spacing: {x: 10, y: 20}
+  m_CellSize: {x: 200, y: 300}
+  m_Spacing: {x: 0, y: 0}
   m_Constraint: 0
   m_ConstraintCount: 2
 --- !u!1 &8465714174141137959
@@ -424,11 +424,6 @@ MonoBehaviour:
   playerTurnText: {fileID: 4660900013859472922}
   cartaPrefab: {fileID: 6673927720837252204, guid: fe1fec7443df9e547809e02c29ea9636, type: 3}
   gridLayoutGroup: {fileID: 8465714174122987796}
-  cartasScriptableObjects:
-  - {fileID: 11400000, guid: c574e4a0692898e4e9ff8617df908ba2, type: 2}
-  - {fileID: 11400000, guid: c574e4a0692898e4e9ff8617df908ba2, type: 2}
-  - {fileID: 11400000, guid: 016ee234226714140b0bad9ef9783935, type: 2}
-  - {fileID: 11400000, guid: 016ee234226714140b0bad9ef9783935, type: 2}
   somVirarCarta: {fileID: 8300000, guid: 27de544fc659e7e4d951338df76e43c6, type: 3}
   volumeVirarCarta: 1
   somCartaCorreta: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}

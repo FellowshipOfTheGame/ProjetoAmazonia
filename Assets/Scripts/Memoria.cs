@@ -13,8 +13,6 @@ public class Memoria : MonoBehaviour
     [SerializeField] private GameObject cartaPrefab;
     [SerializeField] private GameObject gridLayoutGroup;
     
-    public CartasScriptableObject[] cartasScriptableObjects;
-
     [SerializeField] private AudioClip somVirarCarta;
     [SerializeField] private float volumeVirarCarta = 1.0f;
     
@@ -22,9 +20,8 @@ public class Memoria : MonoBehaviour
     [SerializeField] private AudioClip somCartaErrada;
     [SerializeField] private float volumeCartaFinal = 1.0f;
 
-    private GameObject[] _cartasGameObjects;
+    private MemoryGameCard[] _cards;
     private Button[] _botoesCartas;
-    private Image[] _botoesImage;
     
     private Resultados _resultados;
     private Dado _dado;
@@ -39,22 +36,19 @@ public class Memoria : MonoBehaviour
 
     private void Awake()
     {
-        _quantidadeCartas = cartasScriptableObjects.Length;
+        _quantidadeCartas = memoriaMinigame.pairs * 2;
         _dado = FindObjectOfType<Dado>();
         _gameManager = FindObjectOfType<GameManager>();
-        _cartasGameObjects = new GameObject[_quantidadeCartas];
+        _cards = new MemoryGameCard[_quantidadeCartas];
         _botoesCartas = new Button[_quantidadeCartas];
-        _botoesImage = new Image[_quantidadeCartas];
-        
         _resultados = FindObjectOfType<Resultados>(true);
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
 
         for (int i = 0; i < _quantidadeCartas; i++)
         {
-            _cartasGameObjects[i] = Instantiate(cartaPrefab, gridLayoutGroup.transform, false);
-            _botoesCartas[i] = _cartasGameObjects[i].GetComponent<Button>();
-            _botoesImage[i] = _cartasGameObjects[i].GetComponent<Image>();
+            _cards[i] = Instantiate(memoriaMinigame.card, gridLayoutGroup.transform, false).GetComponent<MemoryGameCard>();
+            _botoesCartas[i] = _cards[i].GetComponent<Button>();
 
             int wtf = i;
             _botoesCartas[i].onClick.AddListener(delegate { ClickCarta(wtf); }); // ?????????????
@@ -90,11 +84,13 @@ public class Memoria : MonoBehaviour
         for(int i = 0; i < _quantidadeCartas; i++)
         {
             _botoesCartas[i].interactable = true;
-            _botoesImage[i].sprite = cartasScriptableObjects[i].verso;
+            int animalIndex = i / 2;
+            CardType cardType = i % 2 == 0 ? CardType.Photo : CardType.Name;
+            _cards[i].Initialize(memoriaMinigame.animals[animalIndex], cardType, memoriaMinigame.cardBack);
         }
         
         
-        FisherYatesShuffle(_cartasGameObjects);
+        FisherYatesShuffle(_cards);
         
         _jogador = _dado ? _dado.jogador : 0;
         
@@ -124,8 +120,8 @@ public class Memoria : MonoBehaviour
 
     private void DesvirarCartas(int i, int j)
     {
-        _botoesImage[i].sprite = cartasScriptableObjects[i].verso;
-        _botoesImage[j].sprite = cartasScriptableObjects[j].verso;
+        _cards[i].Hide();
+        _cards[j].Hide();
         _botoesCartas[i].interactable = true;
         _botoesCartas[j].interactable = true;
         _indicePrimeiraCartaAberta = -1;
@@ -133,7 +129,7 @@ public class Memoria : MonoBehaviour
 
     private void AbrirCarta(int indice)
     {
-        _botoesImage[indice].sprite = cartasScriptableObjects[indice].frente;
+        _cards[indice].Show();
         _botoesCartas[indice].interactable = false;
     }
 
@@ -148,7 +144,7 @@ public class Memoria : MonoBehaviour
 
             AudioManager.Instance?.PlaySoundEffect(somVirarCarta, volumeCartaFinal);
         }
-        else if (cartasScriptableObjects[_indicePrimeiraCartaAberta].indice == cartasScriptableObjects[indice].indice)
+        else if (_cards[_indicePrimeiraCartaAberta].animal == _cards[indice].animal)
         {
             print("deu bom");
             _indicePrimeiraCartaAberta = -1;
@@ -183,6 +179,21 @@ public class Memoria : MonoBehaviour
     }
 
     private void FisherYatesShuffle(GameObject[] array)
+    {
+        int tamanho = array.Length;
+
+        for (int i = 0; i < tamanho - 1; i++)
+        {
+            int r = i + Random.Range(0, tamanho - i);
+
+            Transform transformI = array[i].transform;
+            
+            array[r].transform.SetSiblingIndex(i);
+            transformI.SetSiblingIndex(r);
+        }
+    }
+
+    private void FisherYatesShuffle(MemoryGameCard[] array)
     {
         int tamanho = array.Length;
 
