@@ -12,19 +12,13 @@ public class CameraMove : MonoBehaviour
     [SerializeField] private GameObject telaDado;
     [SerializeField] private GameObject dado;
 
-    private static GameObject canvas;
     private int jogadorDaVez = 0;
     private bool visualizarMapa;
-
-    private void Awake()
-    {
-        canvas = GameObject.Find("Canvas");
-    }
 
     // Start is called before the first frame update
     void Start()
     {
-        jogadorDaVez = canvas.GetComponent<Dado>().jogador;
+        jogadorDaVez = dado.GetComponent<Dado>().jogador;
         visualizarMapa = false;
     }
 
