@@ -12,7 +12,6 @@ public class Dado : MonoBehaviour
     private bool coroutineAllowed = true;
     [SerializeField] private Button map;
     public GameObject telaJogadorVez;
-    public TMP_Text mensagemTurno;
 
     [SerializeField] private AudioClip somDado;
     [SerializeField] private float volumeDado = 1.0f;

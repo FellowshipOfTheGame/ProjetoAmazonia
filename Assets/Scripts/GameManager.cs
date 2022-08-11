@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
 
     public static int dado, player;
 
-    private int rank;
+    public int rank;
 
     private int[] ordemChegada, personagensEscolhidos;
 
@@ -29,6 +29,7 @@ public class GameManager : MonoBehaviour
     public TMP_Text mensagemTurno;
 
     [SerializeField] private GameObject dadoNovo;
+    public int qtdPlayers;
 
     void Awake(){
         
@@ -55,7 +56,7 @@ public class GameManager : MonoBehaviour
    
     private void DefinirPersonagens(){
         
-        int qtdPlayers = thePD.players.Count;
+        qtdPlayers = thePD.players.Count;
         ordemChegada = new int[qtdPlayers];
         personagensEscolhidos = new int[qtdPlayers];
         jogadores = new Movimento[qtdPlayers];
@@ -232,7 +233,7 @@ public class GameManager : MonoBehaviour
         ordemChegada[rank] = player + 1;
         rank = rank + 1;
 
-        if(rank == thePD.players.Count){
+        if(rank == qtdPlayers){
             FimDeJogo(ordemChegada);
         }
 
