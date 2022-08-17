@@ -8,7 +8,7 @@ public enum EstadoMinigame
 
 public class MinigameManager : MonoBehaviour
 {
-    public EstadoMinigame _estadoMinigame = EstadoMinigame.Nenhum;
+    public EstadoMinigame estadoMinigame = EstadoMinigame.Nenhum;
     [SerializeField] Quiz _quiz;
     private Memoria _memoria;
     private SorteReves _sorteReves;
@@ -19,7 +19,7 @@ public class MinigameManager : MonoBehaviour
     private PedagioOnca _pedagioOnca;
     private PerdaTurno _perdaTurno;
     private Curiosidades _curiosidades;
-    private int[] _posicaoPlayers = new int[4];
+    private Instructions _instructions;
 
     private void Awake()
     {
@@ -33,65 +33,72 @@ public class MinigameManager : MonoBehaviour
         _pedagioOnca = FindObjectOfType<PedagioOnca>(true);
         _perdaTurno = FindObjectOfType<PerdaTurno>(true);
         _curiosidades = FindObjectOfType<Curiosidades>(true);
+        _instructions = FindObjectOfType<Instructions>(true);
     }
 
     public void ComecarQuizMinigame(bool VF)
     {
         _quiz.isVF = VF;
-        _estadoMinigame = VF ? EstadoMinigame.Quiz : EstadoMinigame.QuizVF;
+        estadoMinigame = VF ? EstadoMinigame.Quiz : EstadoMinigame.QuizVF;
+        _instructions.gameObject.SetActive(true);
         _quiz.gameObject.SetActive(true);
     }
 
     public void ComecarForcaMinigame()
     {
-        _estadoMinigame = EstadoMinigame.Forca;
+        estadoMinigame = EstadoMinigame.Forca;
+        _instructions.gameObject.SetActive(true);
         _forca.gameObject.SetActive(true);
     }
 
     public void ComecarMemoriaMinigame()
     {
-        _estadoMinigame = EstadoMinigame.Memoria;
+        estadoMinigame = EstadoMinigame.Memoria;
+        _instructions.gameObject.SetActive(true);
         _memoria.gameObject.SetActive(true);
     }
 
     public void ComecarQuebraCabecaMinigame()
     {
-        _estadoMinigame = EstadoMinigame.QuebraCabeca;
+        estadoMinigame = EstadoMinigame.QuebraCabeca;
+        _instructions.gameObject.SetActive(true);
         _quebraCabeca.gameObject.SetActive(true);
     }
 
     public void ComecarQualAnimalMinigame()
     {
-        _estadoMinigame = EstadoMinigame.QualAnimal;
+        estadoMinigame = EstadoMinigame.QualAnimal;
+        _instructions.gameObject.SetActive(true);
         _adivinharAnimalPlanta.gameObject.SetActive(true);
     }
 
     public void ComecarSorteRevesMinigame()
     {
-        _estadoMinigame = EstadoMinigame.SorteReves;
+        estadoMinigame = EstadoMinigame.SorteReves;
+        _instructions.gameObject.SetActive(true);
         _sorteReves.gameObject.SetActive(true);
     }
     public void ComecarParadaObrigatoria()
     {
-        // verificacao se esta e a primeira vez que esta funcao e chamada deve ser feita no script que chama esta funcao
-        _estadoMinigame = EstadoMinigame.ParadaObrigatoria;
+        estadoMinigame = EstadoMinigame.ParadaObrigatoria;
+        _instructions.gameObject.SetActive(true);
         _paradaObrigatoria.gameObject.SetActive(true);
     }
 
     public void ComecarPedagioOnca()
     {
-        // verificacao se esta e a primeira vez que esta funcao e chamada deve ser feita no script que chama esta funcao
-        _estadoMinigame = EstadoMinigame.PedagioOnca;
+        estadoMinigame = EstadoMinigame.PedagioOnca;
+        _instructions.gameObject.SetActive(true);
         _pedagioOnca.gameObject.SetActive(true);
     }
 
     public void ComecarPerdaTurno(){
-        _estadoMinigame = EstadoMinigame.PerdaTurno;
+        estadoMinigame = EstadoMinigame.PerdaTurno;
         _perdaTurno.gameObject.SetActive(true);
     }
     
     public void ComecarCuriosidades(){
-        _estadoMinigame = EstadoMinigame.Curiosidades;
+        estadoMinigame = EstadoMinigame.Curiosidades;
         _curiosidades.gameObject.SetActive(true);
     }
 }
