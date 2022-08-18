@@ -133,14 +133,14 @@ public class Quiz : MonoBehaviour
         _resultados.gameObject.SetActive(true);
 
 
-        if (_minigameManager._estadoMinigame == EstadoMinigame.PedagioOnca)
+        if (_minigameManager.estadoMinigame == EstadoMinigame.PedagioOnca)
         {
             _useShortcut = true;
             _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
                                             $"{_numeroDeCasasAndar.ToString()} casas pelo atalho!");   
 
         }
-        else if (_minigameManager._estadoMinigame == EstadoMinigame.ParadaObrigatoria)
+        else if (_minigameManager.estadoMinigame == EstadoMinigame.ParadaObrigatoria)
         {
             _resultados.SetText($"Todos acertaram e andam " +
                                             $"{_numeroDeCasasAndar.ToString()} casas");
@@ -159,7 +159,7 @@ public class Quiz : MonoBehaviour
         // pessoa x nao anda
         Debug.Log("Resposta Errada");
         _resultados.gameObject.SetActive(true);
-        if (_minigameManager._estadoMinigame == EstadoMinigame.ParadaObrigatoria)
+        if (_minigameManager.estadoMinigame == EstadoMinigame.ParadaObrigatoria)
         {
             _resultados.SetText($"Todos erraram");
         }   
