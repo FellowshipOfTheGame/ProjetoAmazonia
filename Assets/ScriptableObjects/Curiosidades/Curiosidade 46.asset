@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Voc\xEA sabia que a bacia hidrogr\xE1fica amaz\xF4nica \xE9 considerada
     a maior do mundo?"
+  imagem: {fileID: 21300000, guid: 4a9a6fd78b08cab4fbc19b73f02be5c3, type: 3}

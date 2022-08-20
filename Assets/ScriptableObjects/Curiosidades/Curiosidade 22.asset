@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "A cauda do macaco-aranha \xE9 pre\xEAnsil e musculosa, o que o ajuda
     a se movimentar pelos galhos das \xE1rvores."
+  imagem: {fileID: 21300000, guid: cb5882f443d025247b99ece5fa2f11b2, type: 3}

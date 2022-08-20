@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "A araruta \xE9 uma planta cujo nome tem origem tupi. Seu significado
     \xE9 no m\xEDnimo interessante: \"farinha de farinha\"."
+  imagem: {fileID: 21300000, guid: f0757ec71191e554cad982ceca49d867, type: 3}

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Voc\xEA sabia que as folhas da emba\xFAba s\xE3o o alimento favorito
     das pregui\xE7as? Por esse motivo a planta tamb\xE9m recebe o nome de \"\xE1rvore-da-pregui\xE7a\"."
+  imagem: {fileID: 21300000, guid: 47085520642ab5e4e982cb40329dfcca, type: 3}

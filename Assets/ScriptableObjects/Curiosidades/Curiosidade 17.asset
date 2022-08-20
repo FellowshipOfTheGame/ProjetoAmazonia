@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "As ariranhas se dividem em grupos que podem variar de 2 a 16 indiv\xEDduos.
     Dentro do grupo, sempre h\xE1 um casal dominante. Sabia dessa?"
+  imagem: {fileID: 21300000, guid: 20281377faad5e341bafbcf598d02f2d, type: 3}

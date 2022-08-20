@@ -15,3 +15,4 @@ MonoBehaviour:
   curiosidade: "Voc\xEA sabia que o macaco-aranha \xE9 praticamente desprovido de
     polegar? Para se segurar nas \xE1rvores, utilza seus 4 dedos, que s\xE3o bastante
     longos e fortes."
+  imagem: {fileID: 21300000, guid: cb5882f443d025247b99ece5fa2f11b2, type: 3}

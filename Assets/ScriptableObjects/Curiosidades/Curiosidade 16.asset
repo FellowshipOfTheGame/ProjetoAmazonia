@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Sabia que as araras-canind\xE9 costumam ingerir pedrinhas para ajudar
     a triturar as sementes de palmeiras que elas consomem? "
+  imagem: {fileID: 21300000, guid: 334486d948fb3e14495deccedab9123d, type: 3}

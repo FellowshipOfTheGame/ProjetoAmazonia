@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "A Amaz\xF4nia perde todo ano milh\xF5es de animais para o tr\xE1fico
     ilegal."
+  imagem: {fileID: 21300000, guid: cd63c2bd5fd08434fb9e76a7d85d58ff, type: 3}

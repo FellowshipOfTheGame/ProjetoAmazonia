@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Voc\xEA sabia que o rio Amazonas despeja cerca de 175 milh\xF5es
     de litros de \xE1gua no mar por segundo?"
+  imagem: {fileID: 21300000, guid: 4a9a6fd78b08cab4fbc19b73f02be5c3, type: 3}

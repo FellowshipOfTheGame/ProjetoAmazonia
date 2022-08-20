@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "A \xE1rea de Floresta Amaz\xF4nica ocupada no Brasil \xE9 cerca de
     5 milh\xF5es de quil\xF4metros quadrados!"
+  imagem: {fileID: 21300000, guid: 20473893f79f9644ab1c6685c152b85c, type: 3}

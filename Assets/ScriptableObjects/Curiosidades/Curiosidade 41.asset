@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Voc\xEA sabia que a \xE1rea de reserva da Amaz\xF4nia corresponde
     a 5.015.067,749 quil\xF4metros quadrados?"
+  imagem: {fileID: 21300000, guid: 20473893f79f9644ab1c6685c152b85c, type: 3}

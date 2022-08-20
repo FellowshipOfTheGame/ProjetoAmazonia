@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "O cupua\xE7u \xE9 muito utilizado na produ\xE7\xE3o de doces, sorvetes,
     vitaminas e sucos. Voc\xEA j\xE1 provou alguma coisa de cupua\xE7u?"
+  imagem: {fileID: 21300000, guid: 1eeea241b2db9b749830c83f8574184c, type: 3}
