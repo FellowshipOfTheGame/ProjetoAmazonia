@@ -16,4 +16,4 @@ MonoBehaviour:
   photo: {fileID: 21300000, guid: cb5882f443d025247b99ece5fa2f11b2, type: 3}
   puzzlePhotoPieces: []
   cardWithImage: {fileID: 21300000, guid: 70438f4ae677c4a4f92c46d3ce976f77, type: 3}
-  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}
+  cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}

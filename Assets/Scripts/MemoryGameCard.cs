@@ -14,7 +14,7 @@ public class MemoryGameCard : MonoBehaviour
     [SerializeField] Image image;
     [SerializeField] Button button;
     public Animal animal;
-    private CardType type;
+    public CardType type;
     private Sprite back;
     
 
@@ -46,5 +46,11 @@ public class MemoryGameCard : MonoBehaviour
     {
         text.gameObject.SetActive(false);
         image.sprite = back;                                                                                                                                    
+    }
+
+    public void ShowCompleteCard()
+    {
+        text.gameObject.SetActive(true);
+        image.sprite = animal.cardWithImage;
     }
 }

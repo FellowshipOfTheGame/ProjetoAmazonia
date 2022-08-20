@@ -10,6 +10,7 @@ public class Memoria : MonoBehaviour
 {
     [SerializeField] private MemoriaMinigame memoriaMinigame;
     [SerializeField] private TMP_Text playerTurnText;
+    [SerializeField] private TMP_Text animalNameText;
     [SerializeField] private GameObject cartaPrefab;
     [SerializeField] private GameObject gridLayoutGroup;
     
@@ -28,6 +29,7 @@ public class Memoria : MonoBehaviour
     private GameManager _gameManager;
     
     private int[] _ordemJogada;
+    private bool _actionEnabled;
     
     private int _quantidadeCartas;
     private int _indicePrimeiraCartaAberta = -1;
@@ -57,6 +59,8 @@ public class Memoria : MonoBehaviour
 
     private void OnEnable()
     {
+        animalNameText.SetText("");
+        _actionEnabled = true;
         int playersCount;
         try
         {
@@ -131,51 +135,84 @@ public class Memoria : MonoBehaviour
     {
         _cards[indice].Show();
         _botoesCartas[indice].interactable = false;
+
+        if (_cards[indice].type == CardType.Name)
+            animalNameText.SetText(_cards[indice].animal.name);
+        else
+            animalNameText.SetText("");
     }
 
     private void ClickCarta(int indice)
     {
+        if (!_actionEnabled) 
+            return;
+        
         AbrirCarta(indice);
+
 
         if (_indicePrimeiraCartaAberta == -1)
         {
             print($"setando indice primeira carta {indice.ToString()}");
             _indicePrimeiraCartaAberta = indice;
 
+
             AudioManager.Instance?.PlaySoundEffect(somVirarCarta, volumeCartaFinal);
         }
         else if (_cards[_indicePrimeiraCartaAberta].animal == _cards[indice].animal)
         {
-            print("deu bom");
-            _indicePrimeiraCartaAberta = -1;
-            
-            //se acabaram as cartas, mostrar resultados
-            if (_botoesCartas.All(botaoCarta => !botaoCarta.interactable)) //copilot lindo
-            {
-                _numeroDeCasasAndar = memoriaMinigame.stepsToAdvance; 
-                _resultados.gameObject.SetActive(true);
-                _resultados.SetText(memoriaMinigame.GetWinMessage());
-                _resultados.SetImage(memoriaMinigame.animals[0].photo, memoriaMinigame.animals[0].name);
-            }
-
-            AudioManager.Instance?.PlaySoundEffect(somCartaCorreta, volumeCartaFinal);
+            StartCoroutine(FlippedCorretCard(indice));
         }
         else
         {
-            DesvirarCartas(_indicePrimeiraCartaAberta, indice);
-            print("desvirando cartas");
-            
-            for (int i = 0; i < _ordemJogada.Length; i++)
-            {
-                if (_ordemJogada[i] != _jogador) continue;
-                _jogador = _ordemJogada[(i + 1) % _ordemJogada.Length];
-                break;
-            }
-            
-            playerTurnText.text = $"Vez do jogador {(_jogador + 1).ToString()}";
-
-            AudioManager.Instance?.PlaySoundEffect(somCartaErrada, volumeCartaFinal);
+            _actionEnabled = false;
+            StartCoroutine(FlippedWrongCard(indice));
         }
+    }
+
+    private IEnumerator<WaitForSeconds> FlippedCorretCard(int secondCardIndex)
+    {
+        print("deu bom");
+        yield return new WaitForSeconds(memoriaMinigame.timeToFlipCorrectCards);
+
+        animalNameText.SetText(_cards[secondCardIndex].animal.name);
+        _cards[_indicePrimeiraCartaAberta].ShowCompleteCard();
+        _cards[secondCardIndex].ShowCompleteCard();
+
+        _indicePrimeiraCartaAberta = -1;
+        
+        //se acabaram as cartas, mostrar resultados
+        if (_botoesCartas.All(botaoCarta => !botaoCarta.interactable)) //copilot lindo
+        {
+            _numeroDeCasasAndar = memoriaMinigame.stepsToAdvance; 
+            _resultados.gameObject.SetActive(true);
+            _resultados.SetText(memoriaMinigame.GetWinMessage());
+            _resultados.SetImage(memoriaMinigame.animals[0].photo, memoriaMinigame.animals[0].name);
+        }
+
+        AudioManager.Instance?.PlaySoundEffect(somCartaCorreta, volumeCartaFinal);
+    }
+
+
+    private IEnumerator<WaitForSeconds> FlippedWrongCard(int secondCardIndex)
+    {
+        yield return new WaitForSeconds(memoriaMinigame.timeToFlipWrongCards);
+
+        DesvirarCartas(_indicePrimeiraCartaAberta, secondCardIndex);
+        print("desvirando cartas");
+        
+        for (int i = 0; i < _ordemJogada.Length; i++)
+        {
+            if (_ordemJogada[i] != _jogador) continue;
+            _jogador = _ordemJogada[(i + 1) % _ordemJogada.Length];
+            break;
+        }
+        
+        playerTurnText.text = $"Vez do jogador {(_jogador + 1).ToString()}";
+        animalNameText.SetText("");
+
+        AudioManager.Instance?.PlaySoundEffect(somCartaErrada, volumeCartaFinal);
+        _actionEnabled = true;
+
     }
 
     private void FisherYatesShuffle(GameObject[] array)

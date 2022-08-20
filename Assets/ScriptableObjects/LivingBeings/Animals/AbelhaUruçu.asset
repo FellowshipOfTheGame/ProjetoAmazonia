@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
   m_Name: "AbelhaUru\xE7u"
   m_EditorClassIdentifier: 
-  name: "Ableha Uru\xE7u"
+  name: "Abelha Uru\xE7u"
   photo: {fileID: 21300000, guid: 58110cb93068e9e44bce59a917caa302, type: 3}
   puzzlePhotoPieces: []
   cardWithImage: {fileID: 21300000, guid: 5dd43204068d4eb49aac7220dcb73b7b, type: 3}
-  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}
+  cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}
