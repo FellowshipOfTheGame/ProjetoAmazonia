@@ -5,15 +5,15 @@ using UnityEngine.UI;
 
 public class Curiosidades : MonoBehaviour
 {
-    [SerializeField] private List<CuriosidadeScriptableObject> curiosidades;
+    [SerializeField] CuriosidadesContent curiosidadesContent;
     [SerializeField] private TMP_Text curiosidadeText;
     [SerializeField] private Image curiosidadeImage;
 
     private void OnEnable()
     {
-        var range = Random.Range(0, curiosidades.Count);
-        curiosidadeText.text = curiosidades[range].curiosidade;
-        curiosidadeImage.sprite = curiosidades[range].imagem;
+        CuriosidadeScriptableObject selectedCuriosity = curiosidadesContent.GetRandomCuriosity();
+        curiosidadeText.text = selectedCuriosity.curiosidade;
+        curiosidadeImage.sprite = selectedCuriosity.imagem;
     }
     
     public void BackButton()
