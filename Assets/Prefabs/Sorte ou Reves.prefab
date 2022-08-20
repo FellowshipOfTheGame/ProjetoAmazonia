@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 9016738082143351893}
   - component: {fileID: 6908502157753330192}
   m_Layer: 5
-  m_Name: Resultado Text (TMP) (1)
+  m_Name: SorteRevesNeutro
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34,7 +34,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -28.34}
+  m_AnchoredPosition: {x: 0, y: -28.339996}
   m_SizeDelta: {x: 219.8, y: 52.4}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &9016738082143351893
@@ -146,7 +146,7 @@ GameObject:
   - component: {fileID: 6367744317940539796}
   - component: {fileID: 6367744317940539787}
   m_Layer: 5
-  m_Name: Resultado Text (TMP)
+  m_Name: Result
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -493,12 +493,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67508774f7b8a56429d5ef6eb25dd051, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  textoSorteado: {fileID: 6367744317940539787}
-  sorteRevesScriptableObjects:
-  - {fileID: 11400000, guid: f54df08cd2c0f3d4397438492f961884, type: 2}
-  - {fileID: 11400000, guid: 6d22adc985c99c24fb2619f0f7258bb7, type: 2}
-  - {fileID: 11400000, guid: 042d29d646b5793469581411e172ee7c, type: 2}
-  - {fileID: 11400000, guid: a53a4d38d5a5ca14798760a15597aa2d, type: 2}
+  sorteRevesContent: {fileID: 11400000, guid: 187016980f7a52144b6d9e94008b79b4, type: 2}
+  resultText: {fileID: 6367744317940539787}
+  sorteRevesNeutroText: {fileID: 6908502157753330192}
+  eventText: {fileID: 7077042486143525685}
   somSorte: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
   somReves: {fileID: 8300000, guid: 186c65beb995cea4abee192e85d4069c, type: 3}
   volumeSom: 1
@@ -782,7 +780,7 @@ GameObject:
   - component: {fileID: 4611425692895684947}
   - component: {fileID: 7077042486143525685}
   m_Layer: 5
-  m_Name: Resultado Text (TMP) (2)
+  m_Name: EventText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
