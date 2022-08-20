@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
-  m_Name: S_SeteCores
+  m_Name: R_SeteCores
   m_EditorClassIdentifier: 
-  texto: "Essa n\xE3o, voc\xEA confundiu o som do Sete-cores-da-amaz\xF4nia com um
+  texto: "Essa n\xE3o, voc\xEA confundiu o som do sete-cores-da-amaz\xF4nia com um
     sagui! Preste mais aten\xE7\xE3o na pr\xF3xima."
-  casasAndadas: 1
+  casasAndadas: -1

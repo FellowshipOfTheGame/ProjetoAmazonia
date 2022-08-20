@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: S_Geografia
   m_EditorClassIdentifier: 
-  texto: "Na Aula de Geografia, seu professor comentou em sala que a bacia hidrogr\xE1fica
+  texto: "Na aula de Geografia, seu professor comentou em sala que a bacia hidrogr\xE1fica
     amaz\xF4nica \xE9 considerada a maior do planeta, e em casa, empolgado, voc\xEA
     descobriu que ela \xE9 rica em vida e biodiversidade! "
   casasAndadas: 1

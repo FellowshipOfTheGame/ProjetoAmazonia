@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: S_Pesquisa
   m_EditorClassIdentifier: 
   texto: "Em uma pesquisa para a aula de Geografia, voc\xEA descobriu que as reservas
-    s\xE3o regulamentadas no Estatuto do \xCDndio e de responsabilidade federal.
-    E ficou empolgado para contar para os seus amigos."
+    s\xE3o regulamentadas no Estatuto do \xCDndio e \xE9 de responsabilidade federal,
+    e ficou empolgado para contar para os seus amigos."
   casasAndadas: 1

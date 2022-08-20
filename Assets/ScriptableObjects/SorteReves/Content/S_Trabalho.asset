@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: S_Trabalho
   m_EditorClassIdentifier: 
-  texto: "Para um trabalho de Geografia, Voc\xEA se empenhou em montar uma maquete
-    dos rios que desaguam no rio amazonas."
+  texto: "Para um trabalho de Geografia, voc\xEA se empenhou em montar uma maquete
+    dos rios que desaguam no rio Amazonas."
   casasAndadas: 1

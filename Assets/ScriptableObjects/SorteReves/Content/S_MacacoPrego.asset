@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: S_MacacoPrego
   m_EditorClassIdentifier: 
-  texto: "Que sorte! Voc\xEA conseguiu fotografar um macaco-prego da cara branca
+  texto: "Que sorte! Voc\xEA conseguiu fotografar um macaco-prego-da-cara-branca
     auxiliando na propaga\xE7\xE3o de plantas, dispersando sementes."
   casasAndadas: 1

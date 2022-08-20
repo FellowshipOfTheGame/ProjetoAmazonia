@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: S_Rainha
   m_EditorClassIdentifier: 
   texto: "Uau, uma sama\xFAma, a \u201CRainha da Amaz\xF4nia\u201D que pode chegar
-    at\xE9 50 metros. R\xE1pido, ande 1 casa e aproveite para tirar uma foto de recorda\xE7\xE3o
-    dessa planta grandiosa."
+    at\xE9 50 metros. Voc\xEA aproveita para tirar uma foto de recorda\xE7\xE3o dessa
+    planta grandiosa."
   casasAndadas: 1

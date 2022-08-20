@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: R_PessimaIdeia
   m_EditorClassIdentifier: 
-  texto: "P\xE9ssima ideia! mesmo sabendo da import\xE2ncia das reservas para o indigenas,
-    Voc\xEA ainda apoiou um protesto a favor do uso dessas terras para cultivo de
-    monoculturas."
+  texto: "P\xE9ssima ideia! mesmo sabendo da import\xE2ncia das reservas para os
+    ind\xEDgenas, voc\xEA ainda apoiou um protesto a favor do uso dessas terras para
+    cultivo de monoculturas."
   casasAndadas: -2

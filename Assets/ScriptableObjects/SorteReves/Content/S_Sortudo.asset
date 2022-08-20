@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: S_Sortudo
   m_EditorClassIdentifier: 
-  texto: "Sortudo! Voc\xEA viajou para todos os estados(Acre, Amap\xE1, Amazonas,
-    Par\xE1, Rond\xF4nia, Roraima, Tocantins, Mato Grosso e Maranh\xE3o) que a floresta
-    amaz\xF4nica ocupa no Brasil! Uma \xE1rea Pr\xF3xima de 49,29% do territ\xF3rio
-    nacional. "
+  texto: "Sortudo! Voc\xEA viajou para todos os estados que a floresta amaz\xF4nica
+    ocupa no Brasil! S\xE3o eles Acre, Amap\xE1, Amazonas, Par\xE1, Rond\xF4nia,
+    Roraima, Tocantins, Mato Grosso e Maranh\xE3o, e representam uma \xE1rea Pr\xF3xima
+    de 49,29% do territ\xF3rio nacional. "
   casasAndadas: 1

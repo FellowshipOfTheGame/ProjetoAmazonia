@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: R_Visitar
   m_EditorClassIdentifier: 
   texto: "Que azar. Voc\xEA planejou visitar todos os pa\xEDses que a floresta amaz\xF4nica
-    est\xE1 presente. Col\xF4mbia, Peru, Bol\xEDvia, Equador, Suriname, Guiana Francesa
+    est\xE1 presente, Col\xF4mbia, Peru, Bol\xEDvia, Equador, Suriname, Guiana Francesa
     e Venezuela, mas voc\xEA se confundiu e deixou de ir nos pa\xEDses: Bol\xEDvia,
     Equador, Suriname."
   casasAndadas: -2

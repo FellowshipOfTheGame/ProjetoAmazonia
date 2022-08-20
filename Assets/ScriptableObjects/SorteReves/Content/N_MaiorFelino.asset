@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
   m_Name: N_MaiorFelino
   m_EditorClassIdentifier: 
-  texto: "Parab\xE9ns! Voc\xEA avistou uma on\xE7a pintada, o maior felino das Am\xE9ricas."
+  texto: "Parab\xE9ns! Voc\xEA avistou uma on\xE7a-pintada, o maior felino das Am\xE9ricas."
   casasAndadas: 0
