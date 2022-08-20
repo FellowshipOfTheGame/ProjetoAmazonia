@@ -10,7 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
-  m_Name: SorteOuReves 2
+  m_Name: R_Importancia
   m_EditorClassIdentifier: 
-  texto: SORTE
-  casasAndadas: 2
+  texto: "Mesmo sabendo da import\xE2ncia de uma arvore para o bioma amaz\xF4nico,
+    voc\xEA ainda fez a extra\xE7\xE3o ilegal dela o que ajudou no  lan\xE7amento
+    na atmosfera de g\xE1s carb\xF4nico, aumentando o efeito estufa."
+  casasAndadas: -2

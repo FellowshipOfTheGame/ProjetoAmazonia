@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
+  m_Name: S_Acai
+  m_EditorClassIdentifier: 
+  texto: "Parab\xE9ns! Voc\xEA passou por uma \xE1rea cheia de A\xE7a\xED e ajudou
+    as fam\xEDlias ribeirinhas na extra\xE7\xE3o do fruto, uma atividade de um fruto
+    muito importante para essas fam\xEDlias"
+  casasAndadas: 2

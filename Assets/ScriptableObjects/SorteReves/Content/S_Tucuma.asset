@@ -10,7 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
-  m_Name: SorteOuReves 1
+  m_Name: S_Tucuma
   m_EditorClassIdentifier: 
-  texto: SORTE
+  texto: "Uau! Voc\xEA achou o Tucum\xE3 e descobriu com os povos nativos que \xE9
+    um fruto que possui diversas utilidades no ramo da culin\xE1ria, cosm\xE9tico
+    e ind\xFAstria."
   casasAndadas: 1

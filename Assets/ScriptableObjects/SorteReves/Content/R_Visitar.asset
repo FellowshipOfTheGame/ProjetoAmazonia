@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
+  m_Name: R_Visitar
+  m_EditorClassIdentifier: 
+  texto: "Que azar. Voc\xEA planejou visitar todos os pa\xEDses que a floresta amaz\xF4nica
+    est\xE1 presente. Col\xF4mbia, Peru, Bol\xEDvia, Equador, Suriname, Guiana Francesa
+    e Venezuela, mas voc\xEA se confundiu e deixou de ir nos pa\xEDses: Bol\xEDvia,
+    Equador, Suriname."
+  casasAndadas: -2

@@ -10,7 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
-  m_Name: SorteOuReves 3
+  m_Name: S_Golias
   m_EditorClassIdentifier: 
-  texto: AZAR
-  casasAndadas: -3
+  texto: "Voc\xEA recebeu uma aranha de presente, mas ap\xF3s v\xEA-la, identificou
+    que era uma Aranha Golias. Voc\xEA sabe que ela est\xE1 amea\xE7ada de extin\xE7\xE3o
+    por conta do desmatamento e tr\xE1fico e resolveu devolv\xEA-la ao seu habitat."
+  casasAndadas: 1

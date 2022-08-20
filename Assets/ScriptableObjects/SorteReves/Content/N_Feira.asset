@@ -10,7 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
-  m_Name: SorteOuReves 4
+  m_Name: N_Feira
   m_EditorClassIdentifier: 
-  texto: AZAR
-  casasAndadas: -2
+  texto: "Passeando na feira, voc\xEA viu um vendedor oferecendo um peixe muito grande,
+    quando se aproximou era um Tucunar\xE9, que pode chegar a ter at\xE9 10 kg. A
+    natureza precisa ser preservada."
+  casasAndadas: 0

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
+  m_Name: S_Sagui
+  m_EditorClassIdentifier: 
+  texto: "Parab\xE9ns! Voc\xEA acaba de avistar um sagui-de-m\xE3os-amarelas! Por
+    meio de uma leitura voc\xEA descobriu que existe uma lenda Tupi Guarani, no qual
+    o animal j\xE1 foi homem, mas foi castigado pelo Deus Tup\xE3 ao tentar tocar
+    o sol."
+  casasAndadas: 1
