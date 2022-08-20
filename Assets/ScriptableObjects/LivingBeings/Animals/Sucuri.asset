@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Sucuri
   photo: {fileID: 21300000, guid: 1ef2b8f9c1cfc304f84dcacc263c0fc6, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -2443930140883955347, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: -7758484706761342179, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: -4100547585884677931, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: 7366757657309036241, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: 3776028127697263745, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: 7103921368227264199, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: 5451018211902928757, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: 1857502111239610050, guid: e03008f60424add488d466e613e82522, type: 3}
+  - {fileID: -5934303038730551153, guid: e03008f60424add488d466e613e82522, type: 3}
   cardWithImage: {fileID: 21300000, guid: 135a241485ae2fb4fb71ade4abd9e59f, type: 3}
   cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}

@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Tartaruga da Amaz\xF4nia"
   photo: {fileID: 21300000, guid: b58863b0a7cb6dc4cb2d957e0d097a3a, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -9222468114620654908, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: -1465233003017873255, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: 1350878790494752059, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: 7762643665234727228, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: -4538101744660491568, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: -7858209838588117224, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: -7667282103579278603, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: 5977804775192233095, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
+  - {fileID: -9013827140364943267, guid: 7c84e4a193895da45bb10c2a668f2d80, type: 3}
   cardWithImage: {fileID: 21300000, guid: bc0563f460665034db33f775cf9f83d7, type: 3}
   cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}

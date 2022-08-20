@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Sanha\xE7u da Amaz\xF4nia"
   photo: {fileID: 21300000, guid: 92b65602792714246b01b90ecd660456, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 3839806994089694151, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: 5045999398986658760, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: 4523153978521671753, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: 7933729917711589194, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: 1985962021777904662, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: -154475695165421381, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: -8846936141286649842, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: -3052558442167909086, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
+  - {fileID: -3775884283576893467, guid: 6284f29cdd7df1a41a97420760b630a1, type: 3}
   cardWithImage: {fileID: 21300000, guid: d98a74ecb33802d4187ecb072eec2ee4, type: 3}
   cardWithName: {fileID: 21300000, guid: 671b3a6dea4ec0345814af35a852a4cd, type: 3}
