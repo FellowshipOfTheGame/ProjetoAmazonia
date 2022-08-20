@@ -15,3 +15,4 @@ MonoBehaviour:
   curiosidade: "Voc\xEA sabia que as piranhas conseguem detectar uma gota de sangue
     dilu\xEDda em 200 litros de \xE1gua? Tamb\xE9m conseguem detectar as vibra\xE7\xF5es
     quando um animal se movimenta dentro d'\xE1gua."
+  imagem: {fileID: 21300000, guid: 3b208e28ce4884d488d0297ffe47e7d7, type: 3}

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "O ch\xE1 da casca da sama\xFAba \xE9 usado na cura da mal\xE1ria
     e sua seiva ajuda na conjutivite!"
+  imagem: {fileID: 21300000, guid: 97c9d5e2c52d44c49a0179e478d04a80, type: 3}

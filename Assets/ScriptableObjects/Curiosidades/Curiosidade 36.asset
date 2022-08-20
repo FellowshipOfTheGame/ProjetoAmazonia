@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Povos ind\xEDgenas utilizam muito as folhas do tucum\xE3 para confeccionar
     cordas de aco e flecha, redes de pesca e redes de dormir."
+  imagem: {fileID: 21300000, guid: d52944446562c50418e464a004e80af4, type: 3}

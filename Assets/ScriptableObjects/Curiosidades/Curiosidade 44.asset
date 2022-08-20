@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "As queimadas s\xE3o consequ\xEAncia direta do clima, cada vez mais
     seco. A baixa umidade do ar propicia a propaga\xE7\xE3o do fogo e das fagulhas."
+  imagem: {fileID: 21300000, guid: 119025868fb45a549921732990e9495a, type: 3}

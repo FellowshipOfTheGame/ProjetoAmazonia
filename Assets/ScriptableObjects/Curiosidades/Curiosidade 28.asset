@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Na mitologia Inca, o cacau \xE9 s\xEDmbolo de reencontro e harmonia
     com a natureza."
+  imagem: {fileID: 21300000, guid: 04a988efb02c49945801d89bf6432e3f, type: 3}

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "O mogno brasileiro \xE9 uma \xE1rvore que consegue alcan\xE7ar at\xE9
     50 metros de altura! Muita coisa n\xE3o \xE9?"
+  imagem: {fileID: 21300000, guid: d64d8b79df3d1df4ebea1aad7a2291e2, type: 3}

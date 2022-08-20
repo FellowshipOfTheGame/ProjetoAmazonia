@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "O tamandua\xED raramente desce das \xE1rvores, pois \xE9 nelas que
     ele se sente seguro e encontra sua guloseima favorita: formigas!"
+  imagem: {fileID: 21300000, guid: cedde9babd92f3049bdee0679fa0a915, type: 3}

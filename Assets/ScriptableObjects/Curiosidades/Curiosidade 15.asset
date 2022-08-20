@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "A aranha golias pode chegar a 28 cm! Com todo esse tamanho, ela \xE9
     capaz de devorar p\xE1ssaros, r\xE9pteis, anf\xEDbios e pequenos roedores."
+  imagem: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}

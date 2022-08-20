@@ -15,3 +15,4 @@ MonoBehaviour:
   curiosidade: "O melanismo \xE9 uma caracter\xEDstica gen\xE9tica que resulta em
     animais inteiramente pretos. Voc\xEA sabe qual nome popular \xE9 dado a uma on\xE7a
     com melanismo? Isso mesmo, pantera negra!"
+  imagem: {fileID: 21300000, guid: 83bedcd29cb48324db33b017ee3f408e, type: 3}

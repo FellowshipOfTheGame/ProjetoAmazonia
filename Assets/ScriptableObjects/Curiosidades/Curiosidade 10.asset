@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Ap\xF3s o acasalamento, existem casos em que o macho de sucuri \xE9
     comido pela f\xEAmea!"
+  imagem: {fileID: 21300000, guid: 1ef2b8f9c1cfc304f84dcacc263c0fc6, type: 3}

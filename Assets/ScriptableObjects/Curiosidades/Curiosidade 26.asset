@@ -15,3 +15,4 @@ MonoBehaviour:
   curiosidade: "O \xF3leo extra\xEDdo da semente da andiroba \xE9 usado para a produ\xE7\xE3o
     de repelente contra insetos, cicatrizantes e anti-inflamat\xF3rios. Al\xE9m disso,
     possui diversas propriedades medicinais."
+  imagem: {fileID: 21300000, guid: 9916492258df0dd4e9e8d478b76f8417, type: 3}

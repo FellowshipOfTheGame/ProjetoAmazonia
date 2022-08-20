@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   curiosidade: "Chegando a pesar 26 quilos, as ariranhas s\xE3o consideradas as maiores
     lontras do mundo!"
+  imagem: {fileID: 21300000, guid: 20281377faad5e341bafbcf598d02f2d, type: 3}
