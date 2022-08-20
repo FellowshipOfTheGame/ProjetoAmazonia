@@ -29,7 +29,7 @@ public class SorteOuRevesContent : ScriptableObject
         do
         {
             rand = Random.Range(0, content.Count);
-        } while (content[rand].casasAndadas < 0);
+        } while (content[rand].casasAndadas >= 0);
 
         return content[rand];
     }

@@ -1,13 +1,10 @@
 using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 
 public class PerdaTurno : MonoBehaviour
 {   
-
-    private string[] mensagens = {"Depois de comer seu lanche, você não recolheu seu lixo, poluindo a floresta...\nVamos parar um pouquinho para refletir sobre essa atitude!!",
-                                    "Calma lá, explorador!!!\n Vamos parar um poquinho para apreciar a natureza!!"};
-    public Text texto;
-    private Dado dado;
+    [SerializeField] SorteOuRevesContent sorteOuRevesContent;
+    public TextMeshProUGUI texto;
     private GameManager theGM;
     int player;
 
@@ -16,12 +13,12 @@ public class PerdaTurno : MonoBehaviour
 
     private void Awake()
     {
-        dado = FindObjectOfType<Dado>();
         theGM = FindObjectOfType<GameManager>();
     }
 
     private void OnEnable(){
-        texto.text = mensagens[Random.Range(0,2)];
+        SorteRevesScriptableObject reves = sorteOuRevesContent.GetRandomReves();
+        texto.text = reves.texto;
         player = GameManager.player;
         Debug.Log(player);
         AudioManager.Instance?.PlaySoundEffect(somPerdaTurno, volumePerdaTurno);
