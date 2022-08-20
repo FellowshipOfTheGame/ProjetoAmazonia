@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Aranha\u2011golias"
   photo: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -7920662800267257430, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: 2324427351415294897, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: -7701281701722100462, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: 8370606822593143198, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: -8261170358297806223, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: 5047599602857101087, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: -2247196017161122390, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: -3848349512713395937, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
+  - {fileID: 2560324693904460949, guid: c334d0fa190d3054487751ba329a0ea9, type: 3}
   cardWithImage: {fileID: 21300000, guid: 7c4b7159bd3500148bef59a5cdf5fe70, type: 3}
   cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}

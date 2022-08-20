@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Pirarucu
   photo: {fileID: 21300000, guid: d4e2a67e29cfcd14880f8d137153374f, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -7180880549333175989, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: 6724086582790966973, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: 8356339820089198499, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: -3350049161355184346, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: 4594061587321166486, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: -2887916402459210343, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: -3208733893793857224, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: 2741028268895856717, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
+  - {fileID: -8085306344002761236, guid: 1af038b5005a232409051cd7e66331fa, type: 3}
   cardWithImage: {fileID: 21300000, guid: bcd94236cc03740469a48da1fa98c086, type: 3}
   cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}

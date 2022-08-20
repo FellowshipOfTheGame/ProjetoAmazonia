@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Macaco\u2011aranha"
   photo: {fileID: 21300000, guid: cb5882f443d025247b99ece5fa2f11b2, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -7627492807380924952, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: 9021787811161678524, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: -5429795453917285622, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: -4867617329273773828, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: 3921800107998027880, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: 6556454192165700430, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: -1595977905119353744, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: 3470342329431134019, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
+  - {fileID: -6027283331882368635, guid: 2b1379850f47350468c8acf15bacf067, type: 3}
   cardWithImage: {fileID: 21300000, guid: 70438f4ae677c4a4f92c46d3ce976f77, type: 3}
   cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}

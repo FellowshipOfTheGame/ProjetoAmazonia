@@ -9,8 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ed6dc235b74d7f64b944f41dd08a1bda, type: 3}
-  m_Name: Pupunha
+  m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
+  m_Name: SorteOuReves 1
   m_EditorClassIdentifier: 
-  name: Pupunha
-  photo: {fileID: 21300000, guid: d060da7ba9a443748af08c51f40827ae, type: 3}
+  texto: SORTE
+  casasAndadas: 1

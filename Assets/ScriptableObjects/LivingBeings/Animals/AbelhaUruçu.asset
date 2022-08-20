@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Abelha Uru\xE7u"
   photo: {fileID: 21300000, guid: 58110cb93068e9e44bce59a917caa302, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 6654087260980965081, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: -7186294573951121724, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: -2223931794245375151, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: 6164067619687926441, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: 3265805993272082220, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: 601080311180823509, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: 3548164628093558762, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: -3319697657199882201, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
+  - {fileID: 6883703531583522588, guid: af4e3efce875141408b3dd17b1f36a0d, type: 3}
   cardWithImage: {fileID: 21300000, guid: 5dd43204068d4eb49aac7220dcb73b7b, type: 3}
   cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}
