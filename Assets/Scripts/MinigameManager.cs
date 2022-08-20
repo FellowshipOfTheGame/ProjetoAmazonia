@@ -2,8 +2,8 @@ using UnityEngine;
 
 public enum EstadoMinigame
 {
-    Nenhum = 0, QuebraCabeca = 1, Forca = 2, Quiz = 3, Memoria = 4, QualAnimal = 5, 
-    SorteReves = 6, ParadaObrigatoria = 7, PedagioOnca = 8, PerdaTurno = 9, QuizVF = 10, Curiosidades = 11,
+    Nenhum, QuebraCabeca, Forca, Memoria, QualAnimal, 
+    SorteReves, ParadaObrigatoria, PedagioOnca, PerdaTurno, QuizVF, Curiosidades
 }
 
 public class MinigameManager : MonoBehaviour
@@ -42,10 +42,9 @@ public class MinigameManager : MonoBehaviour
         _curiosidades = FindObjectOfType<Curiosidades>(true);
     }
 
-    public void ComecarQuizMinigame(bool VF)
+    public void ComecarQuizVFMinigame()
     {
-        quiz.isVF = VF;
-        estadoMinigame = VF ? EstadoMinigame.Quiz : EstadoMinigame.QuizVF;
+        estadoMinigame = EstadoMinigame.QuizVF;
         quizInstructions.SetActive(true);
         quiz.gameObject.SetActive(true);
     }

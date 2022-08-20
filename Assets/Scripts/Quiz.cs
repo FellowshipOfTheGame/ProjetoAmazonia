@@ -24,7 +24,9 @@ public class Quiz : MonoBehaviour
 
     [SerializeField] private AudioClip somRespostaCorreta;
     [SerializeField] private AudioClip somRespostaErrada;
+    [SerializeField] private AudioClip somPedagioOnca;
     [SerializeField] private float volumeSomResposta = 1.0f;
+    [SerializeField] private float volumePedagioOnca = 1.0f;
 
     private void Awake()
     {
@@ -39,7 +41,14 @@ public class Quiz : MonoBehaviour
 
         for (int i = 0; i < botoes.Length; i++)
         {
-            _textoBotoes[i] = botoes[i].GetComponentInChildren<TMP_Text>();
+            if (isVF)
+            {
+                _textoBotoes[i] = botoes[i].GetComponentInChildren<TMP_Text>();   
+            }
+            else
+            {
+                _textoBotoes[i] = botoes[i].transform.parent.GetComponentInChildren<TMP_Text>();
+            }
         }
     }
 
@@ -87,6 +96,8 @@ public class Quiz : MonoBehaviour
         }
         else
         {
+            AudioManager.Instance?.PlaySoundEffect(somPedagioOnca, volumePedagioOnca);
+            
             for (int i = 0; i < botoes.Length; i++)
             {
                 if (i <= listaDePerguntas.perguntasAlternativas[perguntaAleatoria].respostas.Length)
