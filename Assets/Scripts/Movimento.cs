@@ -147,14 +147,9 @@ public class Movimento : MonoBehaviour
                 minigameManager.ComecarQuebraCabecaMinigame();
                 lastMinigame = EstadoMinigame.QuebraCabeca;
                 break;
-            case EstadoMinigame.Quiz:
-                Debug.Log("Quiz!");
-                minigameManager.ComecarQuizMinigame(false);
-                lastMinigame = EstadoMinigame.Quiz;
-                break;
             case EstadoMinigame.QuizVF:
                 Debug.Log("QuizVF!");
-                minigameManager.ComecarQuizMinigame(true);
+                minigameManager.ComecarQuizVFMinigame();
                 lastMinigame = EstadoMinigame.QuizVF;
                 break;
             case EstadoMinigame.SorteReves:

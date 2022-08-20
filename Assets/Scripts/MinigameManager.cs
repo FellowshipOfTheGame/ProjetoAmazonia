@@ -2,13 +2,14 @@ using UnityEngine;
 
 public enum EstadoMinigame
 {
-    Nenhum = 0, QuebraCabeca = 1, Forca = 2, Quiz = 3, Memoria = 4, QualAnimal = 5, 
-    SorteReves = 6, ParadaObrigatoria = 7, PedagioOnca = 8, PerdaTurno = 9, QuizVF = 10, Curiosidades = 11,
+    Nenhum, QuebraCabeca, Forca, Memoria, QualAnimal, 
+    SorteReves, ParadaObrigatoria, PedagioOnca, PerdaTurno, QuizVF, Curiosidades
 }
 
 public class MinigameManager : MonoBehaviour
 {
-    [SerializeField] private Quiz quiz;
+    [SerializeField] private GameObject quizVF;
+    [SerializeField] private GameObject pedagioOnca;
     [SerializeField] private GameObject memoriaInstructions;
     [SerializeField] private GameObject sorteRevesInstructions;
     [SerializeField] private GameObject quebraCabecaInstructions;
@@ -24,30 +25,26 @@ public class MinigameManager : MonoBehaviour
     private Forca _forca;
     private Adivinhar _adivinharAnimalPlanta;
     private ParadaObrigatoria _paradaObrigatoria;
-    private PedagioOnca _pedagioOnca;
     private PerdaTurno _perdaTurno;
     private Curiosidades _curiosidades;
 
     private void Awake()
     {
-        // _quiz = FindObjectOfType<Quiz>(true); // Passado no inspector
         _memoria = FindObjectOfType<Memoria>(true);
         _sorteReves = FindObjectOfType<SorteReves>(true);
         _quebraCabeca = FindObjectOfType<QuebraCabeca>(true);
         _forca = FindObjectOfType<Forca>(true);
         _adivinharAnimalPlanta = FindObjectOfType<Adivinhar>(true);
         _paradaObrigatoria = FindObjectOfType<ParadaObrigatoria>(true);
-        _pedagioOnca = FindObjectOfType<PedagioOnca>(true);
         _perdaTurno = FindObjectOfType<PerdaTurno>(true);
         _curiosidades = FindObjectOfType<Curiosidades>(true);
     }
 
-    public void ComecarQuizMinigame(bool VF)
+    public void ComecarQuizVFMinigame()
     {
-        quiz.isVF = VF;
-        estadoMinigame = VF ? EstadoMinigame.Quiz : EstadoMinigame.QuizVF;
+        estadoMinigame = EstadoMinigame.QuizVF;
         quizInstructions.SetActive(true);
-        quiz.gameObject.SetActive(true);
+        quizVF.SetActive(true);
     }
 
     public void ComecarForcaMinigame()
@@ -93,7 +90,7 @@ public class MinigameManager : MonoBehaviour
     public void ComecarPedagioOnca()
     {
         estadoMinigame = EstadoMinigame.PedagioOnca;
-        _pedagioOnca.gameObject.SetActive(true);
+        pedagioOnca.SetActive(true);
     }
 
     public void ComecarPerdaTurno(){
