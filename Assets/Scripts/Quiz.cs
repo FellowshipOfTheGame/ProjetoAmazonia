@@ -99,12 +99,13 @@ public class Quiz : MonoBehaviour
                     _textoBotoes[i].text = "Falso";
 
                     if (listaDePerguntas.perguntasVF[_perguntaAleatoria].respostaCorreta)
+                        botoes[i].onClick.AddListener(delegate { RespostaErrada(index); });
+
+                    else
                     {
                         botoes[i].onClick.AddListener(delegate { RespostaCorreta(index); });
                         _indiceRespostaCorreta = i;
                     }
-                    else
-                        botoes[i].onClick.AddListener(delegate { RespostaErrada(index); });
                 }
                 else
                 {

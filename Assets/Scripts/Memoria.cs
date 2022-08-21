@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -169,7 +170,7 @@ public class Memoria : MonoBehaviour
         }
     }
 
-    private IEnumerator<WaitForSeconds> FlippedCorretCard(int secondCardIndex)
+    private IEnumerator FlippedCorretCard(int secondCardIndex)
     {
         print("deu bom");
         yield return new WaitForSeconds(memoriaMinigame.timeToFlipCorrectCards);
@@ -193,7 +194,7 @@ public class Memoria : MonoBehaviour
     }
 
 
-    private IEnumerator<WaitForSeconds> FlippedWrongCard(int secondCardIndex)
+    private IEnumerator FlippedWrongCard(int secondCardIndex)
     {
         yield return new WaitForSeconds(memoriaMinigame.timeToFlipWrongCards);
 
