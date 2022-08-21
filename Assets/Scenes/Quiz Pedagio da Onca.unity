@@ -385,6 +385,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 584495213}
     m_Modifications:
+    - target: {fileID: 8468817683261757491, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -29.200012
+      objectReference: {fileID: 0}
     - target: {fileID: 8468817683407068938, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
       propertyPath: m_Name
       value: Tela de Resultados
