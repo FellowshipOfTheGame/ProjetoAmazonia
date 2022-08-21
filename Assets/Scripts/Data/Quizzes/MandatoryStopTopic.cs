@@ -7,8 +7,7 @@ using UnityEngine.Video;
 public class MandatoryStopTopic : ScriptableObject
 {
     public string title;
-    public VideoClip video;
-    public string videoURL;
+    public string videoName;
     public Sprite image;
     public bool used;
 
