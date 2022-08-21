@@ -22,8 +22,6 @@ public class ParadaObrigatoria : MonoBehaviour
         _gameManager = FindObjectOfType<GameManager>();
         _videoPlayer = GetComponentInChildren<VideoPlayer>();
         _dado = FindObjectOfType<Dado>();
-        _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
-        _videoPlayer.EnableAudioTrack(0, true);
         backButton.onClick.AddListener(BackButtonClick);
     }
     
@@ -32,6 +30,8 @@ public class ParadaObrigatoria : MonoBehaviour
         _jogador = _dado? _dado.jogador : 1;
         AudioManager.Instance?.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
         _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, "TestVideo.mp4");
+        _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
+        _videoPlayer.EnableAudioTrack(0, true);
         _videoPlayer.Prepare();
         _videoPlayer.Play();
     }
