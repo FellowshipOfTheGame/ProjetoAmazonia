@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MandatoryStopTopic
   title: "Tribos Ind\xEDgenas"
   video: {fileID: 0}
-  renderTexture: {fileID: 0}
   videoURL: 
+  used: 0
   questions:
   - {fileID: 11400000, guid: 993f9e5888fe721439eeefa4a3291b55, type: 2}
   - {fileID: 11400000, guid: e4c542ef2abe071489ddc079f4e10d78, type: 2}
