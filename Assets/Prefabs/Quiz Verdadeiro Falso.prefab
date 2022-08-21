@@ -1490,9 +1490,10 @@ MonoBehaviour:
   imagens:
   - {fileID: 7701758491856768626}
   - {fileID: 8448221455352456005}
-  spriteCorreto: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  spriteErrado: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  spriteCorreto: {fileID: 21300000, guid: 926bc554706f4e44ead6f6193a875854, type: 3}
+  spriteErrado: {fileID: 21300000, guid: e84fd99a15c0fea42aeed64183cf4b73, type: 3}
   continueButton: {fileID: 4932154847350619328}
+  onca: {fileID: 0}
   isVF: 1
   listaDePerguntas: {fileID: 11400000, guid: 83e72974278bf1741a4b50ba392e9149, type: 2}
   somRespostaCorreta: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}

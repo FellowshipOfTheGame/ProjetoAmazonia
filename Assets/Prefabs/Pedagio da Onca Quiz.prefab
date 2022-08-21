@@ -1603,8 +1603,8 @@ MonoBehaviour:
   - {fileID: 2925500241991697654}
   - {fileID: 1753625581979032184}
   - {fileID: 2015941437421320741}
-  spriteCorreto: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  spriteErrado: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  spriteCorreto: {fileID: 21300000, guid: 926bc554706f4e44ead6f6193a875854, type: 3}
+  spriteErrado: {fileID: 21300000, guid: e84fd99a15c0fea42aeed64183cf4b73, type: 3}
   continueButton: {fileID: 5615238795860486114}
   onca: {fileID: 8802719949080739245}
   isVF: 0

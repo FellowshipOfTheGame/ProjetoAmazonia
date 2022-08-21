@@ -245,15 +245,15 @@ public class Quiz : MonoBehaviour
     {
         if (_indiceRespostaCorreta == _indiceRespostaRespondida)
         {
-            imagens[_indiceRespostaRespondida].color = new Color(0f, 0f, 0f, 1f);
+            imagens[_indiceRespostaRespondida].color = new Color(1f, 1f, 1f, 1f);
             imagens[_indiceRespostaRespondida].sprite = spriteCorreto;
         }
         else
         {
-            imagens[_indiceRespostaRespondida].color = new Color(0f, 0f, 0f, 1f);
+            imagens[_indiceRespostaRespondida].color = new Color(1f, 1f, 1f, 1f);
             imagens[_indiceRespostaRespondida].sprite = spriteErrado;
             yield return new WaitForSeconds(1f);
-            imagens[_indiceRespostaCorreta].color = new Color(0f, 0f, 0f, 1f);
+            imagens[_indiceRespostaCorreta].color = new Color(1f, 1f, 1f, 1f);
             imagens[_indiceRespostaCorreta].sprite = spriteCorreto;
         }
         
