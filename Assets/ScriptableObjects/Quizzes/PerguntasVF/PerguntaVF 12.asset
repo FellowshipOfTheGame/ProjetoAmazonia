@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "Tamandua\xEDs f\xEAmeas criam um apego maternal por seus filhotes."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: cedde9babd92f3049bdee0679fa0a915, type: 3}

@@ -1606,6 +1606,7 @@ MonoBehaviour:
   spriteCorreto: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   spriteErrado: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   continueButton: {fileID: 5615238795860486114}
+  onca: {fileID: 8802719949080739245}
   isVF: 0
   listaDePerguntas: {fileID: 11400000, guid: 83e72974278bf1741a4b50ba392e9149, type: 2}
   somRespostaCorreta: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
@@ -2428,5 +2429,10 @@ PrefabInstance:
 --- !u!4 &8416533764540642468 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5277761932612508647, guid: 6924a1a823a352647ad50eb650c82792, type: 3}
+  m_PrefabInstance: {fileID: 4464167147856473923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8802719949080739245 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5177560096443962094, guid: 6924a1a823a352647ad50eb650c82792, type: 3}
   m_PrefabInstance: {fileID: 4464167147856473923}
   m_PrefabAsset: {fileID: 0}

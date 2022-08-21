@@ -25,3 +25,4 @@ MonoBehaviour:
   - "Sim, pois isso permite melhor distribui\xE7\xE3o espacial e coloniza\xE7\xE3o
     de novos habitats favor\xE1veis \xE0 sobreviv\xEAncia"
   respostaCorreta: 2
+  image: {fileID: 21300000, guid: a4a45258bba8acd4cabdaf70fe8c6686, type: 3}

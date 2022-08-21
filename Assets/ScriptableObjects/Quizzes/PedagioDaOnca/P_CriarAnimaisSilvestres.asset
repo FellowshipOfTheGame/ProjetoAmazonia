@@ -23,3 +23,4 @@ MonoBehaviour:
   - "N\xE3o tem problema criar animais silvestres em casa. Mas \xE9 ilegal a compra.
     O ideal \xE9 capturar aqueles que vivem perto de sua casa"
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 83bedcd29cb48324db33b017ee3f408e, type: 3}

@@ -21,3 +21,4 @@ MonoBehaviour:
   - "\xC9 um ato que resulta na morte de 90% dos animais silvestres logo depois de
     serem retirados de seu habitat"
   respostaCorreta: 2
+  image: {fileID: 21300000, guid: cd63c2bd5fd08434fb9e76a7d85d58ff, type: 3}

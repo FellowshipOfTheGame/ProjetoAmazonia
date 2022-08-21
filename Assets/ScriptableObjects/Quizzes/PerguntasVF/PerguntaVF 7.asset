@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "Ariranhas s\xE3o uma esp\xE9cie de aranha."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 20281377faad5e341bafbcf598d02f2d, type: 3}

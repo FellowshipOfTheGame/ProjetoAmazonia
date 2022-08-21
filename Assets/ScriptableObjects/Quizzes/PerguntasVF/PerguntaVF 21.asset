@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "A Floresta Amaz\xF4nica \xE9 uma floresta temperada."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 20473893f79f9644ab1c6685c152b85c, type: 3}

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "A Amaz\xF4nia \xE9 o pulm\xE3o do Planeta Terra."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 4a9a6fd78b08cab4fbc19b73f02be5c3, type: 3}

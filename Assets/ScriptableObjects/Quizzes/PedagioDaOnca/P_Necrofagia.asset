@@ -25,3 +25,4 @@ MonoBehaviour:
     dos outros animais, o que \xE9 bom, pois animais necr\xF3fagos s\xE3o sujos e
     perigosos"
   respostaCorreta: 2
+  image: {fileID: 21300000, guid: a4a45258bba8acd4cabdaf70fe8c6686, type: 3}

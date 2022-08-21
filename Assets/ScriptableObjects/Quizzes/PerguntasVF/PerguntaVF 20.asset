@@ -15,3 +15,4 @@ MonoBehaviour:
   pergunta: "Atividades como a pecu\xE1ria e a agricultura s\xE3o fortes contribuintes
     para o aumento do desmatamento da Amaz\xF4nia."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 2e1885b58fa6fec47a4fbe38ee9699da, type: 3}

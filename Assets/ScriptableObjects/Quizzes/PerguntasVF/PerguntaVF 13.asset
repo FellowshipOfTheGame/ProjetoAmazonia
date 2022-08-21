@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "Botos-cor-de-rosa n\xE3o correm risco de extin\xE7\xE3o."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: fecba7229c9e12a4d9ab6c6542ba6493, type: 3}

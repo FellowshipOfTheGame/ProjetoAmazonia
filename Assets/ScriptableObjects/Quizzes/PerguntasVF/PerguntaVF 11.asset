@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "Sucuri j\xE1 estrelou alguns filmes, chamados \u201CAnaconda\u201D."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 1ef2b8f9c1cfc304f84dcacc263c0fc6, type: 3}

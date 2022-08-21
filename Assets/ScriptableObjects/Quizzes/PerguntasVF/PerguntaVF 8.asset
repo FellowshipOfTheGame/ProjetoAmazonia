@@ -15,3 +15,4 @@ MonoBehaviour:
   pergunta: "A aranha-golias \xE9 t\xE3o grande e pesada que emite sons ao andar
     parecidos com casco de cavalo."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}

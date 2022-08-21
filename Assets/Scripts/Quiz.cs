@@ -13,6 +13,7 @@ public class Quiz : MonoBehaviour
     [SerializeField] private Sprite spriteCorreto;
     [SerializeField] private Sprite spriteErrado;
     [SerializeField] private Button continueButton;
+    [SerializeField] GameObject onca;
     
     public bool isVF;
     private bool _useShortcut;
@@ -64,6 +65,9 @@ public class Quiz : MonoBehaviour
 
     private void OnEnable()
     {
+        if (onca != null)
+            onca.SetActive(true);
+
         _numeroDeCasasAndar = 0;
         _useShortcut = false;
 
@@ -194,6 +198,8 @@ public class Quiz : MonoBehaviour
     public void ShowResults()
     {
         _resultados.gameObject.SetActive(true);
+        if (onca != null)
+            onca.SetActive(false);
         
         if (_isCorrect)
         {
@@ -203,6 +209,7 @@ public class Quiz : MonoBehaviour
                     _useShortcut = true;
                     _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
                                         $"{_numeroDeCasasAndar.ToString()} casas pelo atalho!");
+                    _resultados.SetImage(listaDePerguntas.perguntasAlternativas[_perguntaAleatoria].image);
                     break;
                 case EstadoMinigame.ParadaObrigatoria:
                     _resultados.SetText($"Todos acertaram e andam " +
@@ -211,6 +218,7 @@ public class Quiz : MonoBehaviour
                 default:
                     _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
                                         $"{_numeroDeCasasAndar.ToString()} casas");
+                    _resultados.SetImage(listaDePerguntas.perguntasVF[_perguntaAleatoria].image);
                     break;
             }
         }
@@ -223,6 +231,12 @@ public class Quiz : MonoBehaviour
             else
             {
                 _resultados.SetText($"O jogador {(_player + 1).ToString()} errou");
+
+                if (_minigameManager.estadoMinigame == EstadoMinigame.PedagioOnca)
+                    _resultados.SetImage(listaDePerguntas.perguntasAlternativas[_perguntaAleatoria].image);
+                else
+                    _resultados.SetImage(listaDePerguntas.perguntasVF[_perguntaAleatoria].image);
+
             }
         }
     }

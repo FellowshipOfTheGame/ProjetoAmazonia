@@ -15,3 +15,4 @@ MonoBehaviour:
   pergunta: "A Floresta Amaz\xF4nica concentra o maior n\xFAmero de etnias ind\xEDgenas
     no Brasil."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: e5db7bd330b9b784a813755ba37b95b0, type: 3}

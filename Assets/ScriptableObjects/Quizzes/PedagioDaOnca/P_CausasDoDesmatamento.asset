@@ -18,3 +18,4 @@ MonoBehaviour:
   - "Pecu\xE1ria, agricultura,  queimadas\r"
   - "Preserva\xE7\xE3o, prote\xE7\xE3o da fauna e flora, presen\xE7a de povos ind\xEDgenas"
   respostaCorreta: 2
+  image: {fileID: 21300000, guid: 8319c7f199af88f4eb130a8e3261fec2, type: 3}

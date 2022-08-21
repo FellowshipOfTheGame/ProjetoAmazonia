@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "On\xE7a-pintada possui mordida mais forte que o tigre e o le\xE3o."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 83bedcd29cb48324db33b017ee3f408e, type: 3}

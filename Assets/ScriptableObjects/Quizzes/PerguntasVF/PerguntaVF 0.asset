@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: As piranhas possuem poucos dentes e se alimentam apenas de vegetais.
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 3b208e28ce4884d488d0297ffe47e7d7, type: 3}
