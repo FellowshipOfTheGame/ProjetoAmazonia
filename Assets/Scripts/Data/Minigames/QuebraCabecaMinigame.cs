@@ -23,7 +23,7 @@ public class QuebraCabecaMinigame : ScriptableObject
         do 
         {
             selectedLivingBeing = livingBeings.GetRandomLivingBeing();
-        } while (selectedLivingBeing.puzzlePhotoPieces != null && selectedLivingBeing.puzzlePhotoPieces.Length == 0);
+        } while (selectedLivingBeing.puzzlePhotoPieces == null || selectedLivingBeing.puzzlePhotoPieces.Length == 0);
     }
 
     public string GetWinMessage(int playerNumber)

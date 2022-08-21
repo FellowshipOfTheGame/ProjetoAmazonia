@@ -61,7 +61,7 @@ public class Adivinhar : MonoBehaviour
         
 
         animalPlantaImage.sprite = adivinhacaoMinigame.question.photo;
-        minigameTitleText.text = $"Qual é o {(adivinhacaoMinigame.usingAnimals ? "animal" : "planta")}?";
+        // minigameTitleText.text = $"Qual é o {(adivinhacaoMinigame.usingAnimals ? "animal" : "planta")}?";
 
         _player = _dado ? _dado.jogador : 0;
         playerTurnText.text = $"Vez do jogador {(_player + 1).ToString()}";

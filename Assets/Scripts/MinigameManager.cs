@@ -11,10 +11,9 @@ public class MinigameManager : MonoBehaviour
     [SerializeField] private GameObject quizVF;
     [SerializeField] private GameObject pedagioOnca;
     [SerializeField] private GameObject memoriaInstructions;
-    [SerializeField] private GameObject sorteRevesInstructions;
+    [SerializeField] private GameObject paradaObrigatoriaRevesInstructions;
     [SerializeField] private GameObject quebraCabecaInstructions;
     [SerializeField] private GameObject forcaInstructions;
-    [SerializeField] private GameObject quizInstructions;
     [SerializeField] private GameObject adivinharInstructions;
     
     public EstadoMinigame estadoMinigame = EstadoMinigame.Nenhum;
@@ -27,6 +26,7 @@ public class MinigameManager : MonoBehaviour
     private ParadaObrigatoria _paradaObrigatoria;
     private PerdaTurno _perdaTurno;
     private Curiosidades _curiosidades;
+    private GameObject currentMinigame;
 
     private void Awake()
     {
@@ -40,10 +40,14 @@ public class MinigameManager : MonoBehaviour
         _curiosidades = FindObjectOfType<Curiosidades>(true);
     }
 
+    public void StartCurrentMinigame()
+    {
+        currentMinigame.SetActive(true);
+    }
+
     public void ComecarQuizVFMinigame()
     {
         estadoMinigame = EstadoMinigame.QuizVF;
-        quizInstructions.SetActive(true);
         quizVF.SetActive(true);
     }
 
@@ -51,40 +55,45 @@ public class MinigameManager : MonoBehaviour
     {
         estadoMinigame = EstadoMinigame.Forca;
         forcaInstructions.SetActive(true);
-        _forca.gameObject.SetActive(true);
+        currentMinigame = _forca.gameObject;
+        // _forca.gameObject.SetActive(true);
     }
 
     public void ComecarMemoriaMinigame()
     {
         estadoMinigame = EstadoMinigame.Memoria;
         memoriaInstructions.SetActive(true);
-        _memoria.gameObject.SetActive(true);
+        currentMinigame = _memoria.gameObject;
+        // _memoria.gameObject.SetActive(true);
     }
 
     public void ComecarQuebraCabecaMinigame()
     {
         estadoMinigame = EstadoMinigame.QuebraCabeca;
         quebraCabecaInstructions.SetActive(true);
-        _quebraCabeca.gameObject.SetActive(true);
+        currentMinigame = _quebraCabeca.gameObject;
+        // _quebraCabeca.gameObject.SetActive(true);
     }
 
     public void ComecarQualAnimalMinigame()
     {
         estadoMinigame = EstadoMinigame.QualAnimal;
         adivinharInstructions.SetActive(true);
-        _adivinharAnimalPlanta.gameObject.SetActive(true);
+        currentMinigame = _adivinharAnimalPlanta.gameObject;
+        // _adivinharAnimalPlanta.gameObject.SetActive(true);
     }
 
     public void ComecarSorteRevesMinigame()
     {
         estadoMinigame = EstadoMinigame.SorteReves;
-        sorteRevesInstructions.SetActive(true);
         _sorteReves.gameObject.SetActive(true);
     }
     public void ComecarParadaObrigatoria()
     {
         estadoMinigame = EstadoMinigame.ParadaObrigatoria;
-        _paradaObrigatoria.gameObject.SetActive(true);
+        paradaObrigatoriaRevesInstructions.SetActive(true);
+        currentMinigame = _paradaObrigatoria.gameObject;
+        // _paradaObrigatoria.gameObject.SetActive(true);
     }
 
     public void ComecarPedagioOnca()
