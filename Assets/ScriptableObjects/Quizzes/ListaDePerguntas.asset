@@ -13,8 +13,43 @@ MonoBehaviour:
   m_Name: ListaDePerguntas
   m_EditorClassIdentifier: 
   perguntasAlternativas:
-  - {fileID: 11400000, guid: 397cd13a013843548940fd68fda4adf1, type: 2}
+  - {fileID: 11400000, guid: 855c184e8bb7f4c49a5ecc97a95244e8, type: 2}
+  - {fileID: 11400000, guid: ec32b5994a9eb1743b15dbd61da92ad0, type: 2}
+  - {fileID: 11400000, guid: 21b03cdb028ea0e44a5624d79bc65c89, type: 2}
+  - {fileID: 11400000, guid: 8cec6b4afa9ec064ab94831d40a608ac, type: 2}
+  - {fileID: 11400000, guid: 65c85db2ff1538e4e9966ae0e3e33076, type: 2}
+  - {fileID: 11400000, guid: 3d9dd66a0f5238d4b91b2d29275b633e, type: 2}
   - {fileID: 11400000, guid: 987488875634a044ca83125dae507e77, type: 2}
+  - {fileID: 11400000, guid: e3ac1deb9a8e0a24aa7604a33e51f468, type: 2}
+  - {fileID: 11400000, guid: 685b9d9c205f3a44f8fb71cafdc8df5f, type: 2}
+  - {fileID: 11400000, guid: ac026854c01125b4dbca95e6fe9ca064, type: 2}
+  - {fileID: 11400000, guid: df21a8e1b2221c64393457fcc2eaf429, type: 2}
+  - {fileID: 11400000, guid: 68c5f739bc903154e8490d8e4ca5dc77, type: 2}
+  - {fileID: 11400000, guid: b0a62c5d794992847b06c908734f54e4, type: 2}
+  - {fileID: 11400000, guid: 29d8be6ff263c9141b3df5041d06f113, type: 2}
+  - {fileID: 11400000, guid: 397cd13a013843548940fd68fda4adf1, type: 2}
   perguntasVF:
-  - {fileID: 11400000, guid: eb6317a8c0cd76f459384fd5ead3f9bb, type: 2}
   - {fileID: 11400000, guid: 17b2e3c3e318ad94ab466aaab146696d, type: 2}
+  - {fileID: 11400000, guid: eb6317a8c0cd76f459384fd5ead3f9bb, type: 2}
+  - {fileID: 11400000, guid: 111bd0a4a42d7f242a0f3fd182c3060b, type: 2}
+  - {fileID: 11400000, guid: a07767da70a48e64ab7abaf41d974b1a, type: 2}
+  - {fileID: 11400000, guid: 7269b482d88b3f740bac89d131b4233a, type: 2}
+  - {fileID: 11400000, guid: bce8dcdfe98373342847eb3d92338a97, type: 2}
+  - {fileID: 11400000, guid: 087467af9e4c78b4f89c62ee8d8e7f5f, type: 2}
+  - {fileID: 11400000, guid: 7cc3c930aba0cfe45979077922ed120b, type: 2}
+  - {fileID: 11400000, guid: 3f4a1fb145436d144bfb7838ef25171f, type: 2}
+  - {fileID: 11400000, guid: 1593f57672b5d8c47acfc1501241f494, type: 2}
+  - {fileID: 11400000, guid: 735c56f34d530ab459663000f2517103, type: 2}
+  - {fileID: 11400000, guid: e2d800194c2cf974e8a36685a6773dfd, type: 2}
+  - {fileID: 11400000, guid: 853be652336bf4442bb1f651e4e48e56, type: 2}
+  - {fileID: 11400000, guid: b43823e958391e84b8bcaea976d81867, type: 2}
+  - {fileID: 11400000, guid: 5b65755dae4689641ac4256b8073d358, type: 2}
+  - {fileID: 11400000, guid: bada7ec1e156fe342aed673c313f5eb6, type: 2}
+  - {fileID: 11400000, guid: 85cfa0d15825d164fafd993da38bf645, type: 2}
+  - {fileID: 11400000, guid: 80ba9becbdae74141acd174c8aea46d4, type: 2}
+  - {fileID: 11400000, guid: 72ce6f9758b9d1d4cad932e3e9cdcacf, type: 2}
+  - {fileID: 11400000, guid: 800f8934af7cfb042bce94fc411429b4, type: 2}
+  - {fileID: 11400000, guid: 0595271b7d1513a4f81d677de51cc9b3, type: 2}
+  - {fileID: 11400000, guid: afa9388c10ea79f448c6c93837fc4851, type: 2}
+  - {fileID: 11400000, guid: 5e327a908f7dc6c4d8ebdd9efd6a3578, type: 2}
+  perguntasDataFolderPath: Assets/ScriptableObjects/Quizzes
