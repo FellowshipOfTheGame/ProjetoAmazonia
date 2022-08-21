@@ -9,17 +9,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: cb6dd2f9889c1c049ad35a70ae6afdd6, type: 3}
   m_Name: TribosIndigenas
   m_EditorClassIdentifier: Assembly-CSharp::MandatoryStopTopic
   title: "Tribos Ind\xEDgenas"
   video: {fileID: 0}
-  renderTexture: {fileID: 0}
   videoURL: 
+  image: {fileID: 21300000, guid: e5db7bd330b9b784a813755ba37b95b0, type: 3}
+  used: 0
   questions:
+  - {fileID: 11400000, guid: a7ac5d8fc3cf2c14885933f759fbd6ce, type: 2}
   - {fileID: 11400000, guid: 993f9e5888fe721439eeefa4a3291b55, type: 2}
   - {fileID: 11400000, guid: e4c542ef2abe071489ddc079f4e10d78, type: 2}
   - {fileID: 11400000, guid: 69499e88ac4db114684f0dec635b45f8, type: 2}
   - {fileID: 11400000, guid: 23fa09ae50972c442b85218cee62ec94, type: 2}
-  - {fileID: 11400000, guid: a7ac5d8fc3cf2c14885933f759fbd6ce, type: 2}
-  - {fileID: 11400000, guid: 9d039b57e5bc0ec47b156e7416ef8cbd, type: 2}

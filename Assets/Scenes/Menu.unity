@@ -1278,17 +1278,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 623774100}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
-  m_Father: {fileID: 2093091279}
+  m_Father: {fileID: 1585555390}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -90.638336}
-  m_SizeDelta: {x: -798.5972, y: -421.3459}
+  m_AnchoredPosition: {x: 0, y: -90.638306}
+  m_SizeDelta: {x: 1373.4028, y: 558.6541}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &623774102
 MonoBehaviour:
@@ -1310,8 +1310,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Henrique Camillo\nIgor Machado\nJhonatas Paolozza\nJoao Marcos Divino\nLaura
-    \"Louas\" Torggler\nLu\xEDs Eduardo Rozante"
+  m_text: "Arte 2D:\nJhonatas Paolozza\nLaura Felippe Torggler\n\nPrograma\xE7\xE3o:\nIgor
+    Teixeira Machado\nJo\xE3o Marcos Dela Torre Divino\nHenrique Matarazo Camillo\n\nEfeitos
+    Sonoros e Implementa\xE7\xE3o de \xC1udio:\nLuis Eduardo Rozante de Freitas Pereira\n\nM\xFAsica:\nJayro
+    Boy Neto\n\nPesquisa e Conte\xFAdo:\nNayara Fagundes Domingos Souza\nAndr\xE9
+    Seixas Lopes Pereira\nTayn\xE1 de Araujo Brito\nSafira Pataro Sampaio da Silva\nJuliana
+    Zimbres de Moura\nAna Paula Florentino\nKaylainne do Ros\xE1rio Trindade\nClarissa
+    Nunes de Oliveira\nGleison Silva de Moraes\nMurilo Lopes de Jesus\nLucas Henrique
+    Ribeiro Duarte\n\nProdu\xE7\xE3o:\nHenrique Matarazo Camillo\n\nApoio:\nFAPESP\nPROPe\nPROEX"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
   m_sharedMaterial: {fileID: -8506692868060091269, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
@@ -2153,7 +2159,7 @@ RectTransform:
   m_Children:
   - {fileID: 1438405832}
   m_Father: {fileID: 2093091279}
-  m_RootOrder: 2
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
@@ -3033,7 +3039,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1438405834
@@ -3261,6 +3267,60 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1551687711}
   m_CullTransparentMesh: 1
+--- !u!1 &1585555389
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1585555390}
+  - component: {fileID: 1585555391}
+  m_Layer: 5
+  m_Name: CreditsRoll
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1585555390
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1585555389}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 1812401995}
+  - {fileID: 623774101}
+  m_Father: {fileID: 2093091279}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -71}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1585555391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1585555389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 016fbf4adebbf2e4a811110971e817b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 40
+  rectTransform: {fileID: 1585555390}
+  upperLimitPosition: 1600
+  resetYPosition: -260
 --- !u!1 &1697178265
 GameObject:
   m_ObjectHideFlags: 0
@@ -3686,17 +3746,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1812401994}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
-  m_Father: {fileID: 2093091279}
+  m_Father: {fileID: 1585555390}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -49}
-  m_SizeDelta: {x: 0, y: 214.8401}
+  m_AnchoredPosition: {x: 0, y: 441}
+  m_SizeDelta: {x: 2172, y: 214.8401}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1812401996
 MonoBehaviour:
@@ -4405,8 +4465,7 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children:
-  - {fileID: 1812401995}
-  - {fileID: 623774101}
+  - {fileID: 1585555390}
   - {fileID: 939925729}
   m_Father: {fileID: 1714936033}
   m_RootOrder: 2

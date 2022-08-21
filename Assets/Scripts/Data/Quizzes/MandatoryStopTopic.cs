@@ -8,8 +8,11 @@ public class MandatoryStopTopic : ScriptableObject
 {
     public string title;
     public VideoClip video;
-    public RenderTexture renderTexture; // ?: is this useful?
     public string videoURL;
+    public Sprite image;
+    public bool used;
+
+
     public List<PerguntaDeAlternativas> questions;
 
     public PerguntaDeAlternativas GetRandomQuestion()
