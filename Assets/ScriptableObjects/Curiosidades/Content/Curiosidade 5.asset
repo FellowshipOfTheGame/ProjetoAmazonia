@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5f3a7fc673678643915c3c191997173, type: 3}
   m_Name: Curiosidade 5
   m_EditorClassIdentifier: 
-  curiosidade: "O peixe boi da Amaz\xF4nia consegue dormir em baixo d'\xE1gua e ficar
+  curiosidade: "O peixe-boi-da-amaz\xF4nia consegue dormir em baixo d'\xE1gua e ficar
     at\xE9 25 minutos sem respirar! Bastante tempo, n\xE3o \xE9?"
   imagem: {fileID: 21300000, guid: 0db43d0393eff574db72b24a524c08fc, type: 3}

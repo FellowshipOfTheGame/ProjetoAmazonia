@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5f3a7fc673678643915c3c191997173, type: 3}
   m_Name: Curiosidade 37
   m_EditorClassIdentifier: 
-  curiosidade: "Voc\xEA sabia que a vit\xF3ria r\xE9gia \xE9 a maior planta aqu\xE1tica
+  curiosidade: "Voc\xEA sabia que a vit\xF3ria-r\xE9gia \xE9 a maior planta aqu\xE1tica
     do mundo? E tamb\xE9m possui a maior flor das Am\xE9ricas."
   imagem: {fileID: 21300000, guid: 32a56e495ddd62f4eab6c1d679341c31, type: 3}

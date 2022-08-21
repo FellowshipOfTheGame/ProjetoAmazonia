@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c5f3a7fc673678643915c3c191997173, type: 3}
   m_Name: Curiosidade 14
   m_EditorClassIdentifier: 
-  curiosidade: "A aranha golias \xE9 a \xFAnica aranha no mundo a produzir sons ao
+  curiosidade: "A aranha-golias \xE9 a \xFAnica aranha no mundo a produzir sons ao
     andar! Suas garras batem no ch\xE3o e fazem um semelhante aos cascos de um cavalo
     batendo no ch\xE3o."
   imagem: {fileID: 21300000, guid: 8687399a809771e4daf95a6de624caad, type: 3}
