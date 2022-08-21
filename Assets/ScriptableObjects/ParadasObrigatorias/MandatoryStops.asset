@@ -13,5 +13,8 @@ MonoBehaviour:
   m_Name: MandatoryStops
   m_EditorClassIdentifier: 
   content:
+  - {fileID: 11400000, guid: 08e826ca715f67f42ab7d0d38f66a2f0, type: 2}
+  - {fileID: 11400000, guid: 82ed0f5adf3f905429cf383b14796a3b, type: 2}
+  - {fileID: 11400000, guid: 089aa3ea3fa5d5d44ad70a550bf43573, type: 2}
   - {fileID: 11400000, guid: 55f0158ec7007004286197f764ab2833, type: 2}
   mandatoryStopsDataFolderPath: Assets/ScriptableObjects/ParadasObrigatorias

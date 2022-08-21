@@ -9,6 +9,7 @@ public class MandatoryStopTopic : ScriptableObject
     public string title;
     public VideoClip video;
     public string videoURL;
+    public Sprite image;
     public bool used;
 
 

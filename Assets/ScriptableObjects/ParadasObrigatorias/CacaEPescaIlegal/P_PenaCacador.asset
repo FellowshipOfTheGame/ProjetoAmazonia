@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08876082805457a48abe503406c33fdc, type: 3}
+  m_Name: P_PenaCacador
+  m_EditorClassIdentifier: 
+  pergunta: "Qual a pena que um ca\xE7ador recebe quando \xE9 pego?"
+  respostas:
+  - "Multas e deten\xE7\xE3o de 6 meses a 1 ano"
+  - "Pris\xE3o perp\xE9tua"
+  - Apenas multas
+  respostaCorreta: 0
+  image: {fileID: 0}
