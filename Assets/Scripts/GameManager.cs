@@ -47,9 +47,7 @@ public class GameManager : MonoBehaviour
         dado = 0;
         rank = 0;
         
-        mensagemTurno.text = "Vamos lá, Jogador 1!";
-        telaJogadorVez.SetActive(true);
-        dadoNovo.SetActive(true);
+        StartCoroutine(ShowDice());
 
     }
 
@@ -166,17 +164,23 @@ public class GameManager : MonoBehaviour
             }
             
             theCM.SwitchCamera(player);
-
-            mensagemTurno.text = $"Sua vez, Jogador {(player+1).ToString()}!";
-            telaJogadorVez.SetActive(true);
-
-            dadoNovo.SetActive(true);
-
-            // Reabilitar botões
-            map.interactable = true;
-
+            StartCoroutine(ShowDice());
         }
 
+    }
+
+
+    private IEnumerator ShowDice()
+    {
+        yield return new WaitForSeconds(1.5f);
+
+        mensagemTurno.text = $"Sua vez, Jogador {(player+1).ToString()}!";
+        telaJogadorVez.SetActive(true);
+
+        dadoNovo.SetActive(true);
+
+        // Reabilitar botões
+        map.interactable = true;
     }
 
     public void BonusMinigame(int jogador, int numCasasAndar, bool useShortcut = false, bool useRemainingSteps = true){
