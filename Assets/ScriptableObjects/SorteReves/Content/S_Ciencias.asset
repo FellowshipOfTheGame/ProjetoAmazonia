@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c584e03dede5f984c883c4690724acd5, type: 3}
+  m_Name: S_Ciencias
+  m_EditorClassIdentifier: 
+  texto: "Ap\xF3s a aula de Ci\xEAncias, em que voc\xEA descobriu que o rio Negro
+    possui cor escura por conta do Humus, voc\xEA resolveu pesquisar em casa e descorbiu
+    que isso acontece pois os rios de \xE1gua preta, como o rio Negro, s\xE3o denominados
+    assim por nascerem em terrenos de plan\xEDcie e por isso carregam o humus."
+  casasAndadas: 1

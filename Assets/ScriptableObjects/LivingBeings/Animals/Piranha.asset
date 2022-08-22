@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Piranha
   photo: {fileID: 21300000, guid: 3b208e28ce4884d488d0297ffe47e7d7, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -7919316145848223270, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -876897416536495151, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -4285905002416980669, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: 2862281921226719664, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -1870846041822974324, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: 1551740107728194197, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -3191985250966183306, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -5753072354436913485, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
+  - {fileID: -4657872903531727631, guid: d2db2c7e100faf54bb7c69976bdfb013, type: 3}
   cardWithImage: {fileID: 21300000, guid: 665d007e98ba37f47944e65d5a87c7cb, type: 3}
-  cardWithName: {fileID: 21300000, guid: 18e021d4d7a28514887ede3ec1a33adc, type: 3}
+  cardWithName: {fileID: 21300000, guid: 671b3a6dea4ec0345814af35a852a4cd, type: 3}

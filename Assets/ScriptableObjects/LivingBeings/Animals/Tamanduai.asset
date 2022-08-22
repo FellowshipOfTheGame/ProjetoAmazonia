@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Tamandua\xED"
   photo: {fileID: 21300000, guid: cedde9babd92f3049bdee0679fa0a915, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 1819128780145237082, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 5178826065974803456, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: -2968437565132567111, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 1869834642963656927, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: -2078251850161962785, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 7795866545852713212, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 2183552338628793521, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 5831426980168655147, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
+  - {fileID: 7631182548849649818, guid: 5f17f9db7f637294d89775c4b3ba7029, type: 3}
   cardWithImage: {fileID: 21300000, guid: 37710b40af999ec4d9eecc852f234574, type: 3}
-  cardWithName: {fileID: 21300000, guid: 18e021d4d7a28514887ede3ec1a33adc, type: 3}
+  cardWithName: {fileID: 21300000, guid: 671b3a6dea4ec0345814af35a852a4cd, type: 3}

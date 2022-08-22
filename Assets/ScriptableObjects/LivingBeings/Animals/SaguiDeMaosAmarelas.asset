@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Sagui\u2011de\u2011m\xE3os\u2011amarelas"
   photo: {fileID: 21300000, guid: bd458dd1f8933ef4fb67a8a8f664065a, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 5051002978053095384, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: 2119419693613035272, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: 6102145466563580499, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: -1536345544625718155, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: 7767784779668276467, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: -4583964403317338243, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: -7014509665038230821, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: 187381879556534848, guid: cdcb7da170d549845823896054541c44, type: 3}
+  - {fileID: -1854442843002729894, guid: cdcb7da170d549845823896054541c44, type: 3}
   cardWithImage: {fileID: 21300000, guid: 4ecff423a021eda4f9d3ce0ea856de75, type: 3}
-  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}
+  cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}

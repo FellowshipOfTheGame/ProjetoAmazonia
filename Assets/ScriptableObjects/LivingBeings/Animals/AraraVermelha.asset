@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Arara\u2011vermelha"
   photo: {fileID: 21300000, guid: 9ef86aee4e334b246991e6de460cbbc3, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -1303723114450834593, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: -7214521221462752591, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: 3386671272737491181, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: -6166121290806489379, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: -3673442394983288147, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: -849321263875381808, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: 1311759916071391196, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: 4971829813034359996, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
+  - {fileID: -872202362189047153, guid: 5a157b72bb212b141be8a5cbc7531417, type: 3}
   cardWithImage: {fileID: 21300000, guid: bd61ff48d54af38468d28b7ba20358bf, type: 3}
-  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}
+  cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}

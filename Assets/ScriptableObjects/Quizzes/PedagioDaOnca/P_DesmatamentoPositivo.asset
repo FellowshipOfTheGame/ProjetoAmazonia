@@ -18,3 +18,4 @@ MonoBehaviour:
   - "Sim, pois assim \xE9 poss\xEDvel abrir novas terras para agricultura"
   - Sim, pois com o desmatamento a biodiversidade aumenta
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 8319c7f199af88f4eb130a8e3261fec2, type: 3}

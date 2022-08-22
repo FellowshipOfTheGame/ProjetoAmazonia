@@ -18,3 +18,4 @@ MonoBehaviour:
   - "Mata Firme, Mata de V\xE1rzea e Mata de Igap\xF3"
   - "Mata de Igap\xF3, Deserto e Mata dos Cocais"
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: edf64ebfd365cdd4db7c3a6d2e037789, type: 3}

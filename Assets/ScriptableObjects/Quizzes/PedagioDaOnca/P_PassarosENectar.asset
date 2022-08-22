@@ -23,3 +23,4 @@ MonoBehaviour:
     alimentam do n\xE9ctar e assim eles ajudam na poliniza\xE7\xE3o"
   - "Na verdade, a presen\xE7a dos p\xE1ssaros n\xE3o faz diferen\xE7a para as plantas"
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 334486d948fb3e14495deccedab9123d, type: 3}

@@ -10,6 +10,8 @@ public class MemoriaMinigame : ScriptableObject
     public GameObject card;
     public Sprite cardBack;
     public int pairs = 10;
+    public float timeToFlipCorrectCards = 0.5f;
+    public float timeToFlipWrongCards = 1.5f;
     public int stepsToAdvance = 2;
     [TextArea][SerializeField] string winMessage = "Parabéns, jogador {0}, você venceu!! Avance {1} casas.";
     [TextArea][SerializeField] string moreThanOneWinnerMessage = "Parabéns, jogadores {0}, vocês venceram!! Avancem {1} casas.";

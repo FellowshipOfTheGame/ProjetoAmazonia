@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "Jaguatirica \xE9 menor que um gato."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: a26fc7ac616c4d24aabcc2b0c31c5251, type: 3}

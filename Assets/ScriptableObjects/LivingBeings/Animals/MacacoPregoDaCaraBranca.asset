@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Macaco\u2011prego\u2011de\u2011cara\u2011branca"
   photo: {fileID: 21300000, guid: 8151a539479e8144ca5f8b9def458bf4, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 8492582332163446152, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: -2938470197918099629, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: 953097033547061097, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: 7610707733340773836, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: -434071382559064054, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: 225635306825199423, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: -92893692419122065, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: 7232303516954876734, guid: b370e733074abc0408863efabcdaca5d, type: 3}
+  - {fileID: -5286113125711735086, guid: b370e733074abc0408863efabcdaca5d, type: 3}
   cardWithImage: {fileID: 21300000, guid: f6f7f5bb054be81429da5570b5ad92b3, type: 3}
-  cardWithName: {fileID: 21300000, guid: 18e021d4d7a28514887ede3ec1a33adc, type: 3}
+  cardWithName: {fileID: 21300000, guid: 671b3a6dea4ec0345814af35a852a4cd, type: 3}

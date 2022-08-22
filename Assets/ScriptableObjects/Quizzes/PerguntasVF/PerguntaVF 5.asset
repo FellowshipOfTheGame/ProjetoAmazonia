@@ -15,3 +15,4 @@ MonoBehaviour:
   pergunta: "O macaco-prego-de-cabe\xE7a-branca n\xE3o consegue mudar de galho ou
     se pendurar pela calda."
   respostaCorreta: 0
+  image: {fileID: 21300000, guid: 8151a539479e8144ca5f8b9def458bf4, type: 3}

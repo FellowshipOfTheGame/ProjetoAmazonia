@@ -3,10 +3,12 @@ using TMPro;
 
 public class SorteReves : MonoBehaviour
 {
-    [SerializeField] private TMP_Text textoSorteado;
+    [SerializeField] SorteOuRevesContent sorteRevesContent;
     
-    public SorteRevesScriptableObject[] sorteRevesScriptableObjects;
-
+    [SerializeField] private TMP_Text resultText;
+    [SerializeField] private TMP_Text sorteRevesNeutroText;
+    [SerializeField] private TMP_Text eventText;
+    private SorteRevesScriptableObject selectedSorteReves;
     [SerializeField] private AudioClip somSorte;
     [SerializeField] private AudioClip somReves;
     [SerializeField] private float volumeSom = 1.0f;
@@ -25,12 +27,15 @@ public class SorteReves : MonoBehaviour
 
     private void OnEnable()
     {
-        int numSorteado = Random.Range(0, sorteRevesScriptableObjects.Length);
+        selectedSorteReves = sorteRevesContent.GetRandomSorteReves();
+
         _player = _dado ? _dado.jogador : 0;
-        _numeroDeCasasAndar = sorteRevesScriptableObjects[numSorteado].casasAndadas;
-        textoSorteado.text = $"Player {(_player + 1).ToString()} teve " +
-                             $"{sorteRevesScriptableObjects[numSorteado].texto.ToLower()}" +
-                             $" e anda {_numeroDeCasasAndar.ToString()}";
+        _numeroDeCasasAndar = selectedSorteReves.casasAndadas;
+
+        sorteRevesNeutroText.SetText(selectedSorteReves.GetEventTypeText());
+        eventText.SetText(selectedSorteReves.texto);
+        resultText.SetText(selectedSorteReves.GetResult());
+
         AudioManager.Instance?.PlaySoundEffect(_numeroDeCasasAndar > 0 ? somSorte : somReves, volumeSom);
     }
     

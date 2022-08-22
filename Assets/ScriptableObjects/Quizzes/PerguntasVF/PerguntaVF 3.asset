@@ -15,3 +15,4 @@ MonoBehaviour:
   pergunta: "O gavi\xE3o-real enxerga muito bem, sendo que seu poder de vis\xE3o
     \xE9 oito vezes mais potente que o de seres humanos."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 26909752f21622d4285c63356911f84f, type: 3}

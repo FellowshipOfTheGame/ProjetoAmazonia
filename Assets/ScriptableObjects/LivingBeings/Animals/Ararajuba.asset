@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Ararajuba
   photo: {fileID: 21300000, guid: 0099eb9e19be3074b87953b14670a29d, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: -9172266990105327236, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: 7793405650223855713, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: 1223781361426796146, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: -5736687607165994107, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: -6771981963674911194, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: -7022658305241247509, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: 4781896392215226357, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: 270275252695229323, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
+  - {fileID: -2271737507804667100, guid: 3aa89c20d34d12240876dc8da3669610, type: 3}
   cardWithImage: {fileID: 21300000, guid: fb869424348fcba4f9ec1706c99fa8d4, type: 3}
-  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}
+  cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pergunta: "O \xF3leo da planta andiroba \xE9 conhecido por suas propriedades medicinais."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 9916492258df0dd4e9e8d478b76f8417, type: 3}

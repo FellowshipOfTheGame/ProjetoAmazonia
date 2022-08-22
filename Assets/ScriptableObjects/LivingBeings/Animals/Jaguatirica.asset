@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Jaguatirica
   photo: {fileID: 21300000, guid: a26fc7ac616c4d24aabcc2b0c31c5251, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 2559675845252737336, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -3512158951234929261, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: 6060436623155162944, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -5219883500086398655, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -231407187180008146, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: 7610246753061434222, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -3832987556011472078, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -8909493731425781499, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
+  - {fileID: -6069274534929278396, guid: cf582c0cf66707e4786e84f956eff8de, type: 3}
   cardWithImage: {fileID: 21300000, guid: fce77cf131db4ee4eaeb9ea14717e35a, type: 3}
-  cardWithName: {fileID: 21300000, guid: f14983bf6df207445bc90f5c470ce402, type: 3}
+  cardWithName: {fileID: 21300000, guid: 57d7d439c1766d5498ecff1da130c4e9, type: 3}

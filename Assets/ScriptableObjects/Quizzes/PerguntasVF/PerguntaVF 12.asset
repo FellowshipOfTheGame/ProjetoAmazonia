@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 595a4a3de6d6bb74381091a329d39905, type: 3}
   m_Name: PerguntaVF 12
   m_EditorClassIdentifier: 
-  pergunta: "Tamanduais f\xEAmeas criam um apego maternal por seus filhotes."
+  pergunta: "Tamandua\xEDs f\xEAmeas criam um apego maternal por seus filhotes."
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: cedde9babd92f3049bdee0679fa0a915, type: 3}

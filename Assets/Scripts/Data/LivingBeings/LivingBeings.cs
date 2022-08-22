@@ -76,8 +76,8 @@ public class LivingBeings : ScriptableObject
     [ContextMenu("Find All References")]
     public void FindAllReferences()
     {
-        animals.Clear();
-        plants.Clear();
+        animals = new List<Animal>();
+        plants = new List<Plant>();
         
         string[] livingBeingFolders = Directory.GetDirectories(livingBeingsDataFolderPath);
         foreach (var folder in livingBeingFolders)

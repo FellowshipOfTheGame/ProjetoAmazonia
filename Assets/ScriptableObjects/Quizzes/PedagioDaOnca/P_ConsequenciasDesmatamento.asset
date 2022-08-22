@@ -19,3 +19,4 @@ MonoBehaviour:
   - Aumento de chuvas
   - "Diminui\xE7\xE3o da biodiversidade"
   respostaCorreta: 1
+  image: {fileID: 21300000, guid: 8319c7f199af88f4eb130a8e3261fec2, type: 3}

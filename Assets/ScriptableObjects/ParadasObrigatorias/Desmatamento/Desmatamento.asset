@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb6dd2f9889c1c049ad35a70ae6afdd6, type: 3}
+  m_Name: Desmatamento
+  m_EditorClassIdentifier: Assembly-CSharp::MandatoryStopTopic
+  title: Desmatamento
+  videoName: Desmatamento.mp4
+  image: {fileID: 21300000, guid: 8319c7f199af88f4eb130a8e3261fec2, type: 3}
+  used: 0
+  questions:
+  - {fileID: 11400000, guid: b1846622ea0170c4ca0c6dc796bc195c, type: 2}
+  - {fileID: 11400000, guid: 780912c7473841043beb174a0706016a, type: 2}
+  - {fileID: 11400000, guid: ad3734edc91614745943b6da3f4ae732, type: 2}

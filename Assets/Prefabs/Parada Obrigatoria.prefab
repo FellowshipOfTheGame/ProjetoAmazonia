@@ -568,6 +568,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   backButton: {fileID: 3494058971269723310}
+  mandatoryStopTopic: {fileID: 0}
   quiz: {fileID: 0}
   somParadaObrigatoria: {fileID: 8300000, guid: 186c65beb995cea4abee192e85d4069c, type: 3}
   volumeParadaObrigatoria: 1
@@ -607,7 +608,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -260.15, y: 280}
+  m_AnchoredPosition: {x: -260.15002, y: 280}
   m_SizeDelta: {x: 218.47, y: 79.96}
   m_Pivot: {x: 1, y: 0}
 --- !u!222 &3494058971269723304
@@ -736,7 +737,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3494058972117382462}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 37f57e9b35e45c742975552059fb06a8, type: 3}
+  m_VideoClip: {fileID: 0}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -746,7 +747,7 @@ VideoPlayer:
   m_TargetMaterialProperty: _MainTex
   m_RenderMode: 2
   m_AspectRatio: 2
-  m_DataSource: 0
+  m_DataSource: 1
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
   m_TargetAudioSources:

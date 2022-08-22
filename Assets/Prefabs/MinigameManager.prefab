@@ -43,3 +43,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0599f6d418d51e2498959686b74f4112, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  quizVF: {fileID: 0}
+  pedagioOnca: {fileID: 0}
+  memoriaInstructions: {fileID: 0}
+  sorteRevesInstructions: {fileID: 0}
+  quebraCabecaInstructions: {fileID: 0}
+  forcaInstructions: {fileID: 0}
+  quizInstructions: {fileID: 0}
+  adivinharInstructions: {fileID: 0}
+  estadoMinigame: 0

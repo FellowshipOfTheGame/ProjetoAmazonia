@@ -14,6 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "On\xE7a\u2011pintada"
   photo: {fileID: 21300000, guid: 83bedcd29cb48324db33b017ee3f408e, type: 3}
-  puzzlePhotoPieces: []
+  puzzlePhotoPieces:
+  - {fileID: 5988534584908351864, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: -1254948597989366653, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: 577053996079532041, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: -5913948070215566228, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: 7682885208442228511, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: -5804496360287730236, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: -8516678360284368562, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: -3224329102648166442, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
+  - {fileID: 7184202276431663585, guid: 5de0c2140d9423543a96c68eeec464c0, type: 3}
   cardWithImage: {fileID: 21300000, guid: 6cf0fee1f05bfea4289ac4a6fbf1f190, type: 3}
-  cardWithName: {fileID: 21300000, guid: aab327dfac719b4429fbf0a33349b438, type: 3}
+  cardWithName: {fileID: 21300000, guid: 7bb35fa5458e6b04fb929c8431455b61, type: 3}
