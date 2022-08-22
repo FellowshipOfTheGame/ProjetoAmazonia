@@ -535,6 +535,7 @@ GameObject:
   - component: {fileID: 5277761932612508647}
   - component: {fileID: 2885323710474901677}
   - component: {fileID: 1532370745607233443}
+  - component: {fileID: 2895856191403564886}
   m_Layer: 0
   m_Name: entity_000
   m_TagString: Untagged
@@ -590,6 +591,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sortingOrder: 0
   applySpriterZOrder: 0
+--- !u!114 &2895856191403564886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5177560096443962094}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 2885323710474901677}
+  minTime: 5
+  maxTime: 10
+  eventAnimations:
+  - BOCEJO
 --- !u!1 &6111543484006621747
 GameObject:
   m_ObjectHideFlags: 0
