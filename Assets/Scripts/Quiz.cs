@@ -13,7 +13,7 @@ public class Quiz : MonoBehaviour
     [SerializeField] private Sprite spriteCorreto;
     [SerializeField] private Sprite spriteErrado;
     [SerializeField] private Button continueButton;
-    [SerializeField] GameObject onca;
+    [SerializeField] private GameObject onca;
     
     public bool isVF;
     private bool _useShortcut;
@@ -266,7 +266,7 @@ public class Quiz : MonoBehaviour
     {
         foreach (Image image in imagens)
         {
-            image.color = new Color(0f, 0f, 0f, 0f);
+            image.color = new Color(1f, 1f, 1f, 0f);
         }
     }
 }
