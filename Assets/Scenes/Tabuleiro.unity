@@ -8643,6 +8643,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Parada Obrigatoria
       objectReference: {fileID: 0}
+    - target: {fileID: 3494058971197936085, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3494058971197936086, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -281,6 +281,63 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3909a4b9135de804690121438edbbf26, type: 3}
+--- !u!1001 &1216933378
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_RootOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246093, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: m_Name
+      value: Audio Manager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
 --- !u!224 &1833680204 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2526173803884108734, guid: ff93872907c2ca3458a28e459821d043, type: 3}
