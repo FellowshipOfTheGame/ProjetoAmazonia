@@ -49,6 +49,11 @@ public class ParadaObrigatoria : MonoBehaviour
     
     private void OnEnable()
     {
+        foreach (Button button in buttons)
+        {
+            button.interactable = true;
+        }
+        
         _mandatoryStopTopic = mandatoryStops.GetRandomTopic();
         topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
