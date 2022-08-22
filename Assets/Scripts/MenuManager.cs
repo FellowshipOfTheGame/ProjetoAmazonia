@@ -68,7 +68,7 @@ public class MenuManager : MonoBehaviour
         {
             _playersData.players.Add(new PlayersData.Player(playerCharacter));
             _playerNumber++;
-            playersQuantityText.text = $"Player {_playerNumber.ToString()} selecione seu personagem";
+            playersQuantityText.text = $"Jogado {_playerNumber.ToString()} selecione seu personagem";
         }
     }
     
@@ -80,7 +80,7 @@ public class MenuManager : MonoBehaviour
         _playersData.players = new List<PlayersData.Player>();
 
         _playerNumber = 1;
-        playersQuantityText.text = $"Player {_playerNumber.ToString()} selecione seu personagem";
+        playersQuantityText.text = $"Jogador {_playerNumber.ToString()} selecione seu personagem";
 
         playersSelectionMenu.SetActive(true);
         playersQuantityMenu.SetActive(false);

@@ -104,13 +104,13 @@ public class QuebraCabeca : MonoBehaviour
         
         if (win)
         {
-            Debug.Log($"Player { _player.ToString() } ganhou!", this);
+            Debug.Log($"Jogador { _player.ToString() } ganhou!", this);
             _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
         }
         else
         {
-            Debug.Log("Player perdeu", this);
+            Debug.Log("Jogador perdeu", this);
             Debug.Log(quebraCabecaMinigame.GetLoseMessage());
             _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
             AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
