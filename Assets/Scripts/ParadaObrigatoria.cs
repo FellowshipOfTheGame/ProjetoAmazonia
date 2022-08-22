@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Video;
@@ -28,8 +27,6 @@ public class ParadaObrigatoria : MonoBehaviour
     private MandatoryStopTopic _mandatoryStopTopic;
 
     private VideoPlayer _videoPlayer;
-    private Dado _dado;
-    private int _player;
     private int _numeroDeCasasAndar;
     private int _randomQuestion;
     private int _correctAnswerIndex;
@@ -46,7 +43,6 @@ public class ParadaObrigatoria : MonoBehaviour
         _gameManager = FindObjectOfType<GameManager>();
         _resultados = FindObjectOfType<Resultados>(true);
         _videoPlayer = GetComponentInChildren<VideoPlayer>();
-        _dado = FindObjectOfType<Dado>();
         answerQuizButton.onClick.AddListener(AnswerQuizButtonClick);
         AwakeQuiz();
     }
@@ -57,9 +53,9 @@ public class ParadaObrigatoria : MonoBehaviour
         topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
 
-
-        _player = _dado? _dado.jogador : 1;
-        AudioManager.Instance?.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
+        
         _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
         _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
         _videoPlayer.EnableAudioTrack(0, true);
@@ -116,7 +112,6 @@ public class ParadaObrigatoria : MonoBehaviour
         _textButtons = new TMP_Text[buttons.Length];
         
         _resultados = FindObjectOfType<Resultados>(true);
-        _dado = FindObjectOfType<Dado>();
         _gameManager = FindObjectOfType<GameManager>();
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
@@ -156,7 +151,9 @@ public class ParadaObrigatoria : MonoBehaviour
         _wrongAnswerIndex = buttonIndex;
         print("Resposta Correta");
         _numeroDeCasasAndar = Random.Range(1, 3);
-        AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
         foreach (var button in buttons)
         {
@@ -171,7 +168,9 @@ public class ParadaObrigatoria : MonoBehaviour
         _isCorrect = false;
         _wrongAnswerIndex = buttonIndex;
         Debug.Log("Resposta Errada");
-        AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
         
         foreach (var button in buttons)
         {
@@ -186,14 +185,9 @@ public class ParadaObrigatoria : MonoBehaviour
         _resultados.gameObject.SetActive(true);
         _resultados.SetImage(_mandatoryStopTopic.image);
 
-        if (_isCorrect)
-        {
-            _resultados.SetText($"Parabéns, vocês acertaram!! Todos andam {_numeroDeCasasAndar.ToString()} casas.");
-        }
-        else
-        {
-            _resultados.SetText("Que pena, vocês não acertaram! Mais sorte da próxima vez.");
-        }
+        _resultados.SetText(_isCorrect
+            ? $"Parabéns, vocês acertaram!! Todos andam {_numeroDeCasasAndar.ToString()} casas."
+            : "Que pena, vocês não acertaram! Mais sorte da próxima vez.");
     }
 
     private IEnumerator ShowAnswer()
