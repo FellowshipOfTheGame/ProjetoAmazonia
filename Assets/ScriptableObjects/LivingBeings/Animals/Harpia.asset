@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c565fe29d16fecc42a0bbac8a11a8bde, type: 3}
-  m_Name: Harpya
+  m_Name: Harpia
   m_EditorClassIdentifier: 
-  name: Harpya
+  name: Harpia
   photo: {fileID: 21300000, guid: 26909752f21622d4285c63356911f84f, type: 3}
   puzzlePhotoPieces:
   - {fileID: -1915027646716800923, guid: fd3e64ae71319cc48afa4188f98aab88, type: 3}
