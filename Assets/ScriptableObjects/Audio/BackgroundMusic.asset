@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aca45b355985d12438ec09e007184d6a, type: 3}
   m_Name: BackgroundMusic
   m_EditorClassIdentifier: 
-  clip: {fileID: 8300000, guid: f1b56a5f4d20110428b38669240d3420, type: 3}
-  nextBGM: {fileID: 11400000, guid: 1cca0e9cfc95dcf4dac3c7c3f41c2d6e, type: 2}
+  clip: {fileID: 8300000, guid: 7ea825b4cccf0e047b8c3d695dabfb85, type: 3}
+  nextBGM: {fileID: 11400000}
