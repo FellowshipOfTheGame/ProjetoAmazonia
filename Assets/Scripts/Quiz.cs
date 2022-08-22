@@ -65,6 +65,11 @@ public class Quiz : MonoBehaviour
 
     private void OnEnable()
     {
+        foreach (Button button in botoes)
+        {
+            button.interactable = true;
+        }
+        
         if (onca != null)
             onca.SetActive(true);
 
