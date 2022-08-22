@@ -8639,17 +8639,9 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 1922636652}
     m_Modifications:
-    - target: {fileID: 3494058971197936081, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
-      propertyPath: quiz
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 3494058971197936085, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
       propertyPath: m_Name
       value: Parada Obrigatoria
-      objectReference: {fileID: 0}
-    - target: {fileID: 3494058971197936085, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3494058971197936086, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
       propertyPath: m_Pivot.x
@@ -8734,10 +8726,6 @@ PrefabInstance:
     - target: {fileID: 3494058971197936086, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3494058971269723309, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -260.15002
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}

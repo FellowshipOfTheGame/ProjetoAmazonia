@@ -10,6 +10,7 @@ public class ParadaObrigatoria : MonoBehaviour
 {
     [SerializeField] private MandatoryStops mandatoryStops;
     [SerializeField] private TMP_Text questionText;
+    [SerializeField] private TMP_Text topicText;
     [SerializeField] private Button answerQuizButton;
     [SerializeField] private Button continueButton;
     [SerializeField] private Button[] buttons;
@@ -53,6 +54,7 @@ public class ParadaObrigatoria : MonoBehaviour
     private void OnEnable()
     {
         _mandatoryStopTopic = mandatoryStops.GetRandomTopic();
+        topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
 
 
@@ -74,7 +76,8 @@ public class ParadaObrigatoria : MonoBehaviour
         
         if (_gameManager)
         {
-            _gameManager.BonusMinigame(_player, _numeroDeCasasAndar, _useShortcut);
+            for (int playerId = 0; playerId <_gameManager.qtdPlayers; playerId++)
+                _gameManager.BonusMinigame(playerId, _numeroDeCasasAndar, _useShortcut);
         }
 
         foreach (Button button in buttons)
@@ -181,17 +184,15 @@ public class ParadaObrigatoria : MonoBehaviour
     private void ShowResults()
     {
         _resultados.gameObject.SetActive(true);
+        _resultados.SetImage(_mandatoryStopTopic.image);
 
         if (_isCorrect)
         {
-            _resultados.SetText($"O jogador {(_player + 1).ToString()} acertou e anda " +
-                                $"{_numeroDeCasasAndar.ToString()} casas");
-            _resultados.SetImage(_mandatoryStopTopic.questions[_randomQuestion].image);
+            _resultados.SetText($"Parabéns, vocês acertaram!! Todos andam {_numeroDeCasasAndar.ToString()} casas.");
         }
         else
         {
-            _resultados.SetText("Todos erraram");
-            _resultados.SetImage(_mandatoryStopTopic.questions[_randomQuestion].image);
+            _resultados.SetText("Que pena, vocês não acertaram! Mais sorte da próxima vez.");
         }
     }
 
