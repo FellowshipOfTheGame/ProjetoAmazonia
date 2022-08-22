@@ -63,6 +63,7 @@ public class ParadaObrigatoria : MonoBehaviour
         _videoPlayer.EnableAudioTrack(0, true);
         _videoPlayer.Prepare();
         _videoPlayer.Play();
+        AudioManager.Instance.IsPlayingVideo = true;
     }
 
     private void OnDisable()
@@ -97,6 +98,7 @@ public class ParadaObrigatoria : MonoBehaviour
         if ((ulong) _videoPlayer.frame == _videoPlayer.frameCount - 1 && !_isVideoFinished) // o video acabou
         {
             _isVideoFinished = true;
+             AudioManager.Instance.IsPlayingVideo = false;
             answerQuizButton.gameObject.SetActive(true);
         }
     }
