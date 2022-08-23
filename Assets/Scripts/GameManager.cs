@@ -1,10 +1,14 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
 public class GameManager : MonoBehaviour
 {
+    int bonusForManyPlayersIndex;
+    int bonusValueForManyPlayers;
+    List<int> playerListBonusForManyPlayers;
 
     public PlayersData thePD;
     public CameraMove theCM;
@@ -85,6 +89,7 @@ public class GameManager : MonoBehaviour
                     player1.name = "Player 1";
                     player1.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
                     player1.GetComponent<Movimento>().andar = false;
+                    player1.GetComponent<Movimento>().offset = Vector3.zero;
                     jogadores[i] = player1.GetComponent<Movimento>();
                     theCM.p1Cam.Follow = player1.transform;
                     break;
@@ -93,6 +98,7 @@ public class GameManager : MonoBehaviour
                     player2.name = "Player 2";
                     player2.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
                     player2.GetComponent<Movimento>().andar = false;
+                    player2.GetComponent<Movimento>().offset = new Vector3(0.7f, 0, 0);
                     jogadores[i] = player2.GetComponent<Movimento>();
                     theCM.p2Cam.Follow = player2.transform;
                     break;
@@ -101,6 +107,7 @@ public class GameManager : MonoBehaviour
                     player3.name = "Player 3";
                     player3.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
                     player3.GetComponent<Movimento>().andar = false;
+                    player3.GetComponent<Movimento>().offset = new Vector3(-0.7f, 0, 0);
                     jogadores[i] = player3.GetComponent<Movimento>();
                     theCM.p3Cam.Follow = player3.transform;
                     break;
@@ -111,7 +118,7 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public static void MoverJogador(int jogador, Vector3 offset)
+    public static void MoverJogador(int jogador)
     {
 
         switch (jogador)
@@ -120,19 +127,16 @@ public class GameManager : MonoBehaviour
             case 1:
                 player1.GetComponent<Movimento>().qtdCasasAndar = dado;
                 player1.GetComponent<Movimento>().andar = true;
-                player1.GetComponent<Movimento>().offset = offset;
                 break;
             
             case 2:
                 player2.GetComponent<Movimento>().qtdCasasAndar = dado;
                 player2.GetComponent<Movimento>().andar = true;
-                player2.GetComponent<Movimento>().offset = offset;
                 break;
 
             case 3:
                 player3.GetComponent<Movimento>().qtdCasasAndar = dado;
                 player3.GetComponent<Movimento>().andar = true;
-                player3.GetComponent<Movimento>().offset = offset;
                 break;
 
         }
@@ -181,6 +185,49 @@ public class GameManager : MonoBehaviour
 
         // Reabilitar botões
         map.interactable = true;
+    }
+
+    public GameObject GetPlayer(int id)
+    {
+        switch (id)
+        {
+            case 0:
+                return player1;   
+
+            case 1:
+                return player2;   
+
+            case 2:
+                return player3;   
+
+            default:
+                return null;
+        }
+    }
+
+    public void BonusForManyPlayers(List<int> players, int bonus)
+    {
+        playerListBonusForManyPlayers = players;
+        bonusForManyPlayersIndex = -1;
+        bonusValueForManyPlayers = bonus;
+        ContinueBonusForManyPlayers();
+    }
+
+    public void ContinueBonusForManyPlayers()
+    {
+        GameObject player = GetPlayer(++bonusForManyPlayersIndex);
+        if (player == null)
+            ChangePlayer();
+        else
+        {
+            Movimento mov = player.GetComponent<Movimento>();
+            theCM.SwitchCamera(bonusForManyPlayersIndex);
+            mov.paraFrente = bonusValueForManyPlayers >= 0 ? true : false;
+            mov.bonus = true;
+            mov.bonusForManyPlayers = true;
+            mov.useShortcut = false;
+            mov.qtdCasasAndar = mov.remainingSteps + bonusValueForManyPlayers;
+        }
     }
 
     public void BonusMinigame(int jogador, int numCasasAndar, bool useShortcut = false, bool useRemainingSteps = true){

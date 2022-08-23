@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.UI;
@@ -32,7 +33,6 @@ public class ParadaObrigatoria : MonoBehaviour
     private int _correctAnswerIndex;
     private int _wrongAnswerIndex;
     private bool _isVideoFinished;
-    private bool _useShortcut;
     private bool _isCorrect;
     private GameManager _gameManager;
     private Resultados _resultados;
@@ -77,8 +77,11 @@ public class ParadaObrigatoria : MonoBehaviour
         
         if (_gameManager)
         {
+            List<int> allPlayers = new List<int>();
             for (int playerId = 0; playerId <_gameManager.qtdPlayers; playerId++)
-                _gameManager.BonusMinigame(playerId, _numeroDeCasasAndar, _useShortcut);
+                allPlayers.Add(playerId);
+                
+            _gameManager.BonusForManyPlayers(allPlayers, _numeroDeCasasAndar);
         }
 
         foreach (Button button in buttons)
@@ -155,7 +158,7 @@ public class ParadaObrigatoria : MonoBehaviour
         _isCorrect = true;
         _wrongAnswerIndex = buttonIndex;
         print("Resposta Correta");
-        _numeroDeCasasAndar = Random.Range(1, 3);
+        _numeroDeCasasAndar = 2;
         
         if (AudioManager.Instance)
             AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);

@@ -23,6 +23,8 @@ public class Movimento : MonoBehaviour
     private GameManager theGM;
     public bool useShortcut;
     public Vector3 offset;
+    public bool bonusForManyPlayers = false;
+    
 
     private void Start()
     {
@@ -55,11 +57,11 @@ public class Movimento : MonoBehaviour
             remainingSteps = qtdCasasAndar;
             print($"Remaining {remainingSteps}");
 
-            if(casaAtual.anterior != null){
+            // if(casaAtual.anterior != null){
                 proximaCasa = casaAtual.transform.position + offset;
-            }else{
-                proximaCasa = casaAtual.transform.position;
-            }
+            // }else{
+            //     proximaCasa = casaAtual.transform.position;
+            // }
 
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 
@@ -181,12 +183,14 @@ public class Movimento : MonoBehaviour
         animator.SetBool("Andar", bonus);
 
         if(qtdCasasAndar >= 0){
+            remainingSteps = qtdCasasAndar;
+            print($"Remaining {remainingSteps}");
 
-            if(casaAtual.anterior != null){
+            // if(casaAtual.anterior != null){
                 proximaCasa = casaAtual.transform.position + offset;
-            }else{
-                proximaCasa = casaAtual.transform.position;
-            }
+            // }else{
+            //     proximaCasa = casaAtual.transform.position;
+            // }
 
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 
@@ -239,7 +243,13 @@ public class Movimento : MonoBehaviour
             //casaAtual = casaAtual.anterior;
             bonus = false;
             animator.SetBool("Andar", bonus);
-            theGM.ChangePlayer();
+
+            if (bonusForManyPlayers)
+                theGM.ContinueBonusForManyPlayers();
+            else
+                theGM.ChangePlayer();
+
+            bonusForManyPlayers = false;
 
         }
             

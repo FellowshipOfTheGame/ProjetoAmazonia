@@ -116,10 +116,7 @@ public class Memoria : MonoBehaviour
         if (_gameManager)
         {
             List<int> winners = memoriaMinigame.GetWinners();
-            foreach (int player in winners)
-            {
-                _gameManager.BonusMinigame(player, _numeroDeCasasAndar); 
-            }
+            _gameManager.BonusForManyPlayers(winners, _numeroDeCasasAndar); 
         }
     }
 
@@ -161,6 +158,7 @@ public class Memoria : MonoBehaviour
         }
         else if (_cards[_indicePrimeiraCartaAberta].animal == _cards[indice].animal)
         {
+            _actionEnabled = false;
             StartCoroutine(FlippedCorretCard(indice));
         }
         else
@@ -191,6 +189,7 @@ public class Memoria : MonoBehaviour
         }
 
         AudioManager.Instance?.PlaySoundEffect(somCartaCorreta, volumeCartaFinal);
+        _actionEnabled = true;
     }
 
 

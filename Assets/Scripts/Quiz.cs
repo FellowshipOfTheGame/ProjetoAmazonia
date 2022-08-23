@@ -174,7 +174,7 @@ public class Quiz : MonoBehaviour
         _isCorrect = true;
         _indiceRespostaRespondida = buttonIndex;
         print("Resposta Correta");
-        _numeroDeCasasAndar = Random.Range(1, 3);
+        _numeroDeCasasAndar = 2;
         AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
         foreach (var button in botoes)
