@@ -7,7 +7,6 @@ public class Dado : MonoBehaviour
 {
 
     public Sprite[] dado;
-    private SpriteRenderer rend;
     public int jogador = 0;
     private bool coroutineAllowed = true;
     [SerializeField] private Button map;
@@ -15,13 +14,13 @@ public class Dado : MonoBehaviour
 
     [SerializeField] private AudioClip somDado;
     [SerializeField] private float volumeDado = 1.0f;
+    [SerializeField] Button diceButton;
 
     private void Start() {
-        rend = GetComponent<SpriteRenderer>();
-        rend.sprite = dado[0];
+        diceButton.image.sprite = dado[0];
     }
 
-    private void OnMouseDown() {
+    public void DiceClick() {
         if(coroutineAllowed){
             StartCoroutine("JogarDado");
         }
@@ -32,11 +31,12 @@ public class Dado : MonoBehaviour
         AudioManager.Instance?.PlaySoundEffect(somDado, volumeDado);
 
         coroutineAllowed = false;
+        diceButton.interactable = false;
         int faceDado = 0;
             
         for(int i = 0; i <= 20; i++){
             faceDado = Random.Range(0,6);
-            rend.sprite = dado[faceDado];
+            diceButton.image.sprite = dado[faceDado];
             yield return new WaitForSeconds(0.05f);
         }
 
@@ -45,6 +45,7 @@ public class Dado : MonoBehaviour
         telaJogadorVez.SetActive(false);
         gameObject.SetActive(false);
         coroutineAllowed = true;
+        diceButton.interactable = true;
 
         // Desabilitar botões
         map.interactable = false;
