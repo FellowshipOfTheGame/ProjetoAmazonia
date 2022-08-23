@@ -171,6 +171,7 @@ public class Memoria : MonoBehaviour
     private IEnumerator FlippedCorretCard(int secondCardIndex)
     {
         print("deu bom");
+        memoriaMinigame.AddPoint(_jogador);
         yield return new WaitForSeconds(memoriaMinigame.timeToFlipCorrectCards);
 
         animalNameText.SetText(_cards[secondCardIndex].animal.name);

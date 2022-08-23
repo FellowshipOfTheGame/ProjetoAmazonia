@@ -52,8 +52,11 @@ public class MemoriaMinigame : ScriptableObject
             maxScore = Mathf.Max(maxScore, score);
 
         foreach (var playerScore in scoreboard)
+        {
+            Debug.Log($"Player score{playerScore}");
             if (playerScore.Value == maxScore)
                 winners.Add(playerScore.Key);
+        }
 
         return winners;
     }
