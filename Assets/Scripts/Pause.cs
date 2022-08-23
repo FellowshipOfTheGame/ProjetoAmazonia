@@ -6,6 +6,7 @@ public class Pause : MonoBehaviour
     [SerializeField] private GameObject optionsCanvas;
     
     private SceneTransition _sceneTransition;
+    private AnimalAnimation[] _animalAnimations;
 
     private void Awake()
     {
@@ -24,6 +25,24 @@ public class Pause : MonoBehaviour
     public void PauseOrResumeGame()
     {
         pauseCanvas.SetActive(!pauseCanvas.activeSelf);
+
+        if (pauseCanvas.activeSelf)
+        {
+            _animalAnimations = FindObjectsOfType<AnimalAnimation>();
+
+            foreach (var animal in _animalAnimations)
+            {
+                animal.gameObject.SetActive(false);
+            }
+        }
+        else
+        {
+            foreach (var animal in _animalAnimations)
+            {
+                animal.gameObject.SetActive(true);
+            }
+        }
+        
         Time.timeScale = pauseCanvas.activeSelf ? 0f : 1f;
     }
 
@@ -31,6 +50,11 @@ public class Pause : MonoBehaviour
     {
         pauseCanvas.SetActive(false);
         Time.timeScale = 1f;
+        
+        foreach (var animal in _animalAnimations)
+        {
+            animal.gameObject.SetActive(true);
+        }
     }
 
     public void MenuButton()
