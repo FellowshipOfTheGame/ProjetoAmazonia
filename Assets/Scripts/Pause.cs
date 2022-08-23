@@ -60,6 +60,7 @@ public class Pause : MonoBehaviour
 
     public void MenuButton()
     {
+        Time.timeScale = 1f;
         _playersData.ErasePlayers();
         _sceneTransition.LoadScene("Menu");
     }
