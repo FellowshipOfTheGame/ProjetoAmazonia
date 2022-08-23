@@ -1084,6 +1084,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1 &132220302
 GameObject:
   m_ObjectHideFlags: 0
@@ -1211,7 +1212,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &152928948
 MonoBehaviour:
@@ -1276,6 +1277,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &165698363
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1573,6 +1575,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &219945409
 GameObject:
   m_ObjectHideFlags: 0
@@ -1637,7 +1640,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 13
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &220198122
 PrefabInstance:
@@ -2364,6 +2367,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &347796565
 GameObject:
   m_ObjectHideFlags: 0
@@ -2934,6 +2938,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
+  usedSprite: {fileID: 0}
 --- !u!1001 &506349092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3411,6 +3416,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &564603692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3726,6 +3732,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &658869212
 GameObject:
   m_ObjectHideFlags: 0
@@ -3774,6 +3781,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &660484585
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4009,7 +4017,7 @@ Transform:
   m_Children:
   - {fileID: 278162585}
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &694151097
 PrefabInstance:
@@ -4166,6 +4174,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1001 &703585966
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4572,7 +4581,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 3
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &744210928
 GameObject:
@@ -4697,6 +4706,7 @@ MonoBehaviour:
   bifurcacao: 1
   atalho: {fileID: 934709532}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &769113686
 GameObject:
   m_ObjectHideFlags: 0
@@ -4745,6 +4755,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
+  usedSprite: {fileID: 0}
 --- !u!1001 &779829590
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5291,7 +5302,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1395331545369533593, guid: 3909a4b9135de804690121438edbbf26, type: 3}
       propertyPath: m_RootOrder
-      value: 17
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 1395331545369533593, guid: 3909a4b9135de804690121438edbbf26, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5383,6 +5394,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &907259542
 GameObject:
   m_ObjectHideFlags: 0
@@ -5431,6 +5443,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 8
+  usedSprite: {fileID: 0}
 --- !u!1 &928388439
 GameObject:
   m_ObjectHideFlags: 0
@@ -5554,6 +5567,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &945650715
 GameObject:
   m_ObjectHideFlags: 0
@@ -5602,6 +5616,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
+  usedSprite: {fileID: 0}
 --- !u!1001 &948889018
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5735,6 +5750,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
+  usedSprite: {fileID: 0}
 --- !u!1001 &960736993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5868,6 +5884,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 8
+  usedSprite: {fileID: 0}
 --- !u!1 &974457466
 GameObject:
   m_ObjectHideFlags: 0
@@ -5916,6 +5933,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &975538845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6134,6 +6152,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
+  usedSprite: {fileID: 0}
 --- !u!1001 &998135880
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6289,6 +6308,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &1007920387
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6298,7 +6318,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
       propertyPath: m_RootOrder
-      value: 15
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6426,7 +6446,7 @@ Transform:
   m_LocalScale: {x: 0.4944346, y: 0.4944346, z: 0.4944346}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 18
+  m_RootOrder: 17
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!224 &1027107711 stripped
 RectTransform:
@@ -7129,6 +7149,7 @@ MonoBehaviour:
   bifurcacao: 1
   atalho: {fileID: 1919555850}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &1100062322
 GameObject:
   m_ObjectHideFlags: 0
@@ -7193,7 +7214,7 @@ Transform:
   - {fileID: 1201857497}
   - {fileID: 1654895198}
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1100218743
 GameObject:
@@ -7243,6 +7264,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
+  usedSprite: {fileID: 0}
 --- !u!1001 &1111555116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7393,7 +7415,7 @@ Transform:
   m_Children:
   - {fileID: 896405450}
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1131540395
 GameObject:
@@ -7443,6 +7465,7 @@ MonoBehaviour:
   bifurcacao: 1
   atalho: {fileID: 1553913286}
   tipoDaCasa: 9
+  usedSprite: {fileID: 0}
 --- !u!1 &1157795587
 GameObject:
   m_ObjectHideFlags: 0
@@ -7570,6 +7593,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &1198042987
 GameObject:
   m_ObjectHideFlags: 3
@@ -7712,6 +7736,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
+  usedSprite: {fileID: 0}
 --- !u!1 &1218570875
 GameObject:
   m_ObjectHideFlags: 0
@@ -7967,6 +7992,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1 &1246099917
 GameObject:
   m_ObjectHideFlags: 0
@@ -8015,6 +8041,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &1250753043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8239,6 +8266,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &1298383607
 GameObject:
   m_ObjectHideFlags: 0
@@ -8394,7 +8422,7 @@ Transform:
   - {fileID: 1053049783}
   - {fileID: 905957984}
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1313594823
 PrefabInstance:
@@ -8805,6 +8833,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
+  usedSprite: {fileID: 0}
 --- !u!1 &1370717037
 GameObject:
   m_ObjectHideFlags: 0
@@ -8853,6 +8882,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
+  usedSprite: {fileID: 0}
 --- !u!1001 &1381507959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8986,6 +9016,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
+  usedSprite: {fileID: 0}
 --- !u!1 &1427126985
 GameObject:
   m_ObjectHideFlags: 0
@@ -9215,7 +9246,7 @@ Transform:
   m_Children:
   - {fileID: 2034883779}
   m_Father: {fileID: 0}
-  m_RootOrder: 11
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1527179622
 GameObject:
@@ -9344,6 +9375,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1001 &1546668069
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9509,7 +9541,7 @@ Transform:
   m_LocalScale: {x: 4.5, y: 4.5, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 2
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1551042548
 GameObject:
@@ -9615,6 +9647,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 3
+  usedSprite: {fileID: 0}
 --- !u!1001 &1576321760
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9748,6 +9781,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
+  usedSprite: {fileID: 0}
 --- !u!1001 &1593253979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9920,7 +9954,7 @@ Transform:
   m_Children:
   - {fileID: 1198042988}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1654895197
 GameObject:
@@ -9970,6 +10004,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &1656720880
 GameObject:
   m_ObjectHideFlags: 0
@@ -10018,6 +10053,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1001 &1672939257
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10241,7 +10277,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1732951836
 PrefabInstance:
@@ -10670,7 +10706,7 @@ Transform:
   m_Children:
   - {fileID: 1551042552}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
+  m_RootOrder: 18
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1852608608
 MonoBehaviour:
@@ -10840,6 +10876,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1001 &1912604180
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10973,6 +11010,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &1919555848
 GameObject:
   m_ObjectHideFlags: 0
@@ -11021,6 +11059,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
+  usedSprite: {fileID: 0}
 --- !u!1 &1922636647
 GameObject:
   m_ObjectHideFlags: 0
@@ -11137,7 +11176,7 @@ RectTransform:
   - {fileID: 1048783062}
   - {fileID: 9097055866189480212}
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -11608,6 +11647,7 @@ MonoBehaviour:
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
+  usedSprite: {fileID: 0}
 --- !u!1 &2034883778
 GameObject:
   m_ObjectHideFlags: 3
@@ -11863,7 +11903,7 @@ Transform:
   m_LocalScale: {x: 4, y: 4, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 1
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2081992738
 GameObject:
@@ -11981,7 +12021,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 14
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2141170059
 PrefabInstance:
@@ -12178,7 +12218,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5790497093281383890, guid: 1db2bd2c7771388408074f7bd5c61a7a, type: 3}
       propertyPath: m_RootOrder
-      value: 16
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 5790497093281383890, guid: 1db2bd2c7771388408074f7bd5c61a7a, type: 3}
       propertyPath: m_LocalPosition.x
