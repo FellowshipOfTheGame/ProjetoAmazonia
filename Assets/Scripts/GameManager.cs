@@ -77,38 +77,17 @@ public class GameManager : MonoBehaviour
 
                 case 0:
                     _prefab = Instantiate(personagem1, _partida[i].transform.position, Quaternion.identity);
-                    _player1 = _prefab;
-                    _player1.name = "Player 1";
-                    movimentoJogadores[i] = _player1.GetComponent<Movimento>();
-                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
-                    movimentoJogadores[i].andar = false;
-                    movimentoJogadores[i].offset = Vector3.zero;
-                    cameraMove.p1Cam.Follow = _player1.transform;
                     break;
                 case 1:
                     _prefab = Instantiate(personagem2, _partida[i].transform.position, Quaternion.identity);
-                    _player2 = _prefab;
-                    _player2.name = "Player 2";
-                    movimentoJogadores[i] = _player2.GetComponent<Movimento>();
-                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
-                    movimentoJogadores[i].andar = false;
-                    movimentoJogadores[i].offset = new Vector3(0.7f, 0, 0);
-                    cameraMove.p2Cam.Follow = _player2.transform;
                     break;
                 case 2:
                     _prefab = Instantiate(personagem3, _partida[i].transform.position, Quaternion.identity);
-                    _player3 = _prefab;
-                    _player3.name = "Player 3";
-                    movimentoJogadores[i] = _player3.GetComponent<Movimento>();
-                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
-                    movimentoJogadores[i].andar = false;
-                    movimentoJogadores[i].offset = new Vector3(-0.7f, 0, 0);
-                    cameraMove.p3Cam.Follow = _player3.transform;
                     break;
                 default:
                     throw new System.ArgumentOutOfRangeException();
             }
-            /*
+            
             switch(i){
 
                 case 0:
@@ -140,7 +119,7 @@ public class GameManager : MonoBehaviour
                     break;
                 default:
                     throw new System.ArgumentOutOfRangeException();
-            }*/
+            }
         }
     }
 

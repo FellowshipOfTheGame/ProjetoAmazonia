@@ -17,7 +17,23 @@ public class AudioManager : MonoBehaviour
     private float _backgroundMusicVolume = 1f;
     private float _soundEffectsVolume = 1f;
 
-    private Coroutine _backgroundMusicHandler;
+    private bool _isPlayingVideo;
+    public bool IsPlayingVideo 
+    {
+        get 
+        {
+            return _isPlayingVideo;
+        }
+        set 
+        {
+            _isPlayingVideo = value;
+            if(_backgroundMusicSource != null)
+                _backgroundMusicSource.volume = _isPlayingVideo ? 0.0f : _backgroundMusicVolume;
+        
+        }
+    }
+
+    private Coroutine _backgroundMusicHandler = null;
 
     private void Awake()
     {
@@ -82,7 +98,7 @@ public class AudioManager : MonoBehaviour
     {
         _backgroundMusicVolume = value;
 
-        if(_backgroundMusicSource != null)
+        if(_backgroundMusicSource != null && !IsPlayingVideo)
             _backgroundMusicSource.volume = _backgroundMusicVolume;
         PlayerPrefsController.SetMusicVolume(_backgroundMusicVolume);
     }
@@ -146,7 +162,8 @@ public class AudioManager : MonoBehaviour
 
     private void InitializeMusicSource()
     {
-        _backgroundMusicSource = CreateAudioSource("BackgroundMusicSource", false, _backgroundMusicVolume);
+        _backgroundMusicSource = CreateAudioSource("BackgroundMusicSource", false, 
+            IsPlayingVideo ? 0.0f : _backgroundMusicVolume);
 
         if(backgroundMusic != null) {
             _backgroundMusicHandler = StartCoroutine(HandleBackgroundMusic());
