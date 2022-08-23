@@ -6,16 +6,16 @@ using TMPro;
 
 public class GameManager : MonoBehaviour
 {
-    int bonusForManyPlayersIndex;
-    int bonusValueForManyPlayers;
-    List<int> playerListBonusForManyPlayers;
+    private int _bonusForManyPlayersIndex;
+    private int _bonusValueForManyPlayers;
+    //private List<int> playerListBonusForManyPlayers;
 
-    public PlayersData thePD;
-    public CameraMove theCM;
-    private GameObject[] partida;
-    private static GameObject player1, player2, player3;
+    public PlayersData playersData;
+    public CameraMove cameraMove;
+    private GameObject[] _partida;
+    private static GameObject _player1, _player2, _player3;
     public GameObject personagem1, personagem2, personagem3;
-    private GameObject prefab, canvas;
+    private GameObject _prefab, _canvas;
 
     public GameObject telaJogadorVez;
 
@@ -26,28 +26,33 @@ public class GameManager : MonoBehaviour
 
     public int rank;
 
-    private int[] ordemChegada, personagensEscolhidos;
+    private int[] _ordemChegada, _personagensEscolhidos;
 
-    public Movimento[] jogadores;
+    public static Movimento[] movimentoJogadores;
 
     public TMP_Text mensagemTurno;
 
     [SerializeField] private GameObject dadoNovo;
+    private Dado _dadoNovoScript;
     public int qtdPlayers;
+
+    private PainelResultado _painelResultado;
 
     void Awake(){
         
-        theCM = FindObjectOfType<CameraMove>();
-        canvas = GameObject.Find("Canvas");
-        partida = GameObject.FindGameObjectsWithTag("Partida");
+        cameraMove = FindObjectOfType<CameraMove>();
+        _canvas = GameObject.Find("Canvas");
+        _partida = GameObject.FindGameObjectsWithTag("Partida");
         map.interactable = false;
+        _painelResultado = _canvas.GetComponent<PainelResultado>();
+        _dadoNovoScript = dadoNovo.GetComponent<Dado>();
     }
 
     void Start() {
         
-        thePD = PlayersData.instance;
+        playersData = PlayersData.instance;
         DefinirPersonagens();
-        player = dadoNovo.GetComponent<Dado>().jogador;
+        player = _dadoNovoScript.jogador;
         dado = 0;
         rank = 0;
         
@@ -58,64 +63,85 @@ public class GameManager : MonoBehaviour
    
     private void DefinirPersonagens(){
         
-        qtdPlayers = thePD.players.Count;
-        ordemChegada = new int[qtdPlayers];
-        personagensEscolhidos = new int[qtdPlayers];
-        jogadores = new Movimento[qtdPlayers];
+        qtdPlayers = playersData.players.Count;
+        _ordemChegada = new int[qtdPlayers];
+        _personagensEscolhidos = new int[qtdPlayers];
+        movimentoJogadores = new Movimento[qtdPlayers];
 
         for(int i = 0; i < qtdPlayers; i++){
 
-            Debug.Log(thePD.players[i].character);
-            personagensEscolhidos[i] = thePD.players[i].character;
+            Debug.Log(playersData.players[i].character.ToString());
+            _personagensEscolhidos[i] = playersData.players[i].character;
 
-            switch(thePD.players[i].character){
+            switch(playersData.players[i].character){
 
                 case 0:
-                    prefab = Instantiate(personagem1, partida[i].transform.position, Quaternion.identity);
+                    _prefab = Instantiate(personagem1, _partida[i].transform.position, Quaternion.identity);
+                    _player1 = _prefab;
+                    _player1.name = "Player 1";
+                    movimentoJogadores[i] = _player1.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = Vector3.zero;
+                    cameraMove.p1Cam.Follow = _player1.transform;
                     break;
                 case 1:
-                    prefab = Instantiate(personagem2, partida[i].transform.position, Quaternion.identity);
+                    _prefab = Instantiate(personagem2, _partida[i].transform.position, Quaternion.identity);
+                    _player2 = _prefab;
+                    _player2.name = "Player 2";
+                    movimentoJogadores[i] = _player2.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = new Vector3(0.7f, 0, 0);
+                    cameraMove.p2Cam.Follow = _player2.transform;
                     break;
                 case 2:
-                    prefab = Instantiate(personagem3, partida[i].transform.position, Quaternion.identity);
+                    _prefab = Instantiate(personagem3, _partida[i].transform.position, Quaternion.identity);
+                    _player3 = _prefab;
+                    _player3.name = "Player 3";
+                    movimentoJogadores[i] = _player3.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = new Vector3(-0.7f, 0, 0);
+                    cameraMove.p3Cam.Follow = _player3.transform;
                     break;
-
+                default:
+                    throw new System.ArgumentOutOfRangeException();
             }
-
+            /*
             switch(i){
 
                 case 0:
-                    player1 = prefab;
-                    player1.name = "Player 1";
-                    player1.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
-                    player1.GetComponent<Movimento>().andar = false;
-                    player1.GetComponent<Movimento>().offset = Vector3.zero;
-                    jogadores[i] = player1.GetComponent<Movimento>();
-                    theCM.p1Cam.Follow = player1.transform;
+                    _player1 = _prefab;
+                    _player1.name = "Player 1";
+                    movimentoJogadores[i] = _player1.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = Vector3.zero;
+                    cameraMove.p1Cam.Follow = _player1.transform;
                     break;
                 case 1:
-                    player2 = prefab;
-                    player2.name = "Player 2";
-                    player2.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
-                    player2.GetComponent<Movimento>().andar = false;
-                    player2.GetComponent<Movimento>().offset = new Vector3(0.7f, 0, 0);
-                    jogadores[i] = player2.GetComponent<Movimento>();
-                    theCM.p2Cam.Follow = player2.transform;
+                    _player2 = _prefab;
+                    _player2.name = "Player 2";
+                    movimentoJogadores[i] = _player2.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = new Vector3(0.7f, 0, 0);
+                    cameraMove.p2Cam.Follow = _player2.transform;
                     break;
                 case 2:
-                    player3 = prefab;
-                    player3.name = "Player 3";
-                    player3.GetComponent<Movimento>().casaAtual = partida[i].GetComponent<Casa>();
-                    player3.GetComponent<Movimento>().andar = false;
-                    player3.GetComponent<Movimento>().offset = new Vector3(-0.7f, 0, 0);
-                    jogadores[i] = player3.GetComponent<Movimento>();
-                    theCM.p3Cam.Follow = player3.transform;
+                    _player3 = _prefab;
+                    _player3.name = "Player 3";
+                    movimentoJogadores[i] = _player3.GetComponent<Movimento>();
+                    movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
+                    movimentoJogadores[i].andar = false;
+                    movimentoJogadores[i].offset = new Vector3(-0.7f, 0, 0);
+                    cameraMove.p3Cam.Follow = _player3.transform;
                     break;
-
-            }
-
+                default:
+                    throw new System.ArgumentOutOfRangeException();
+            }*/
         }
-
     }
 
     public static void MoverJogador(int jogador)
@@ -124,41 +150,38 @@ public class GameManager : MonoBehaviour
         switch (jogador)
         {
 
-            case 1:
-                player1.GetComponent<Movimento>().qtdCasasAndar = dado;
-                player1.GetComponent<Movimento>().andar = true;
+            case 0:
+                movimentoJogadores[jogador].qtdCasasAndar = dado;
+                movimentoJogadores[jogador].andar = true;
                 break;
             
+            case 1:
+                movimentoJogadores[jogador].qtdCasasAndar = dado;
+                movimentoJogadores[jogador].andar = true;
+                break;
+
             case 2:
-                player2.GetComponent<Movimento>().qtdCasasAndar = dado;
-                player2.GetComponent<Movimento>().andar = true;
+                movimentoJogadores[jogador].qtdCasasAndar = dado;
+                movimentoJogadores[jogador].andar = true;
                 break;
-
-            case 3:
-                player3.GetComponent<Movimento>().qtdCasasAndar = dado;
-                player3.GetComponent<Movimento>().andar = true;
-                break;
-
         }
-        
     }
 
     public void ChangePlayer(){
 
-        if(rank != thePD.players.Count){
+        if(rank != playersData.players.Count){
+            _dadoNovoScript.jogador = (player + 1) % playersData.players.Count;
+            player = _dadoNovoScript.jogador;
 
-            dadoNovo.GetComponent<Dado>().jogador = (player + 1) % thePD.players.Count;
-            player = dadoNovo.GetComponent<Dado>().jogador;
-
-            if(jogadores[player].perdeTurno > 0){
-                jogadores[player].perdeTurno = 0;
+            if(movimentoJogadores[player].perdeTurno > 0){
+                movimentoJogadores[player].perdeTurno = 0;
                 ChangePlayer();
                 return;
                 //dadoNovo.GetComponent<Dado>().jogador = (player + 1) % thePD.players.Count;
                 //player = dadoNovo.GetComponent<Dado>().jogador;
             }
 
-            if(jogadores[player].terminou == true){
+            if(movimentoJogadores[player].terminou){
 
                 ChangePlayer();
                 return;
@@ -167,7 +190,7 @@ public class GameManager : MonoBehaviour
 
             }
             
-            theCM.SwitchCamera(player);
+            cameraMove.SwitchCamera(player);
             StartCoroutine(ShowDice());
         }
 
@@ -192,13 +215,13 @@ public class GameManager : MonoBehaviour
         switch (id)
         {
             case 0:
-                return player1;   
+                return _player1;   
 
             case 1:
-                return player2;   
+                return _player2;   
 
             case 2:
-                return player3;   
+                return _player3;   
 
             default:
                 return null;
@@ -207,87 +230,84 @@ public class GameManager : MonoBehaviour
 
     public void BonusForManyPlayers(List<int> players, int bonus)
     {
-        playerListBonusForManyPlayers = players;
-        bonusForManyPlayersIndex = -1;
-        bonusValueForManyPlayers = bonus;
+        //playerListBonusForManyPlayers = players;
+        _bonusForManyPlayersIndex = -1;
+        _bonusValueForManyPlayers = bonus;
         ContinueBonusForManyPlayers();
     }
 
     public void ContinueBonusForManyPlayers()
     {
-        GameObject player = GetPlayer(++bonusForManyPlayersIndex);
-        if (player == null)
+        GameObject thisPlayer = GetPlayer(++_bonusForManyPlayersIndex);
+        
+        if (!thisPlayer)
             ChangePlayer();
         else
         {
-            Movimento mov = player.GetComponent<Movimento>();
-            theCM.SwitchCamera(bonusForManyPlayersIndex);
-            mov.paraFrente = bonusValueForManyPlayers >= 0 ? true : false;
-            mov.bonus = true;
-            mov.bonusForManyPlayers = true;
-            mov.useShortcut = false;
-            mov.qtdCasasAndar = mov.remainingSteps + bonusValueForManyPlayers;
+            Movimento movimento = movimentoJogadores[_bonusForManyPlayersIndex];
+            cameraMove.SwitchCamera(_bonusForManyPlayersIndex);
+            movimento.paraFrente = _bonusValueForManyPlayers >= 0;
+            movimento.bonus = true;
+            movimento.bonusForManyPlayers = true;
+            movimento.useShortcut = false;
+            movimento.qtdCasasAndar = movimento.remainingSteps + _bonusValueForManyPlayers;
         }
     }
 
-    public void BonusMinigame(int jogador, int numCasasAndar, bool useShortcut = false, bool useRemainingSteps = true){
-
+    public void BonusMinigame(int jogador, int numCasasAndar, bool useShortcut = false, bool useRemainingSteps = true)
+    {
         switch (jogador)
         {
-
             case 0:
-                theCM.SwitchCamera(jogador);
-                player1.GetComponent<Movimento>().paraFrente = numCasasAndar >= 0 ? true : false;
-                print("Qtd a andar: " + player1.GetComponent<Movimento>().qtdCasasAndar );
-                player1.GetComponent<Movimento>().bonus = true;
-                player1.GetComponent<Movimento>().useShortcut = useShortcut;
-                player1.GetComponent<Movimento>().qtdCasasAndar = (useRemainingSteps ? player1.GetComponent<Movimento>().remainingSteps : 0) + Mathf.Abs(numCasasAndar);
+                cameraMove.SwitchCamera(jogador);
+                movimentoJogadores[jogador].paraFrente = numCasasAndar >= 0;
+                print("Qtd a andar: " + movimentoJogadores[jogador].qtdCasasAndar );
+                movimentoJogadores[jogador].bonus = true;
+                movimentoJogadores[jogador].useShortcut = useShortcut;
+                movimentoJogadores[jogador].qtdCasasAndar = (useRemainingSteps ? movimentoJogadores[jogador].remainingSteps : 0) + Mathf.Abs(numCasasAndar);
                 break;
             
             case 1:
-                theCM.SwitchCamera(jogador);
-                player2.GetComponent<Movimento>().paraFrente = numCasasAndar >= 0 ? true : false;
-                player2.GetComponent<Movimento>().bonus = true;
-                player2.GetComponent<Movimento>().useShortcut = useShortcut;
-                player2.GetComponent<Movimento>().qtdCasasAndar = (useRemainingSteps ? player2.GetComponent<Movimento>().remainingSteps : 0) +Mathf.Abs(numCasasAndar);
+                cameraMove.SwitchCamera(jogador);
+                movimentoJogadores[jogador].paraFrente = numCasasAndar >= 0;
+                movimentoJogadores[jogador].bonus = true;
+                movimentoJogadores[jogador].useShortcut = useShortcut;
+                movimentoJogadores[jogador].qtdCasasAndar = (useRemainingSteps ? movimentoJogadores[jogador].remainingSteps : 0) +Mathf.Abs(numCasasAndar);
                 break;
 
             case 2:
-                theCM.SwitchCamera(jogador);
-                player3.GetComponent<Movimento>().paraFrente = numCasasAndar >= 0 ? true : false;
-                player3.GetComponent<Movimento>().bonus = true;
-                player3.GetComponent<Movimento>().useShortcut = useShortcut;
-                player3.GetComponent<Movimento>().qtdCasasAndar = (useRemainingSteps ? player3.GetComponent<Movimento>().remainingSteps : 0) +  Mathf.Abs(numCasasAndar);
+                cameraMove.SwitchCamera(jogador);
+                movimentoJogadores[jogador].paraFrente = numCasasAndar >= 0;
+                movimentoJogadores[jogador].bonus = true;
+                movimentoJogadores[jogador].useShortcut = useShortcut;
+                movimentoJogadores[jogador].qtdCasasAndar = (useRemainingSteps ? movimentoJogadores[jogador].remainingSteps : 0) +  Mathf.Abs(numCasasAndar);
                 break;
-
         }
         
     }
 
-    private void FimDeJogo(int[] ordemChegada){
+    private void FimDeJogo(int[] thisOrdemChegada){
 
         // Desativar botões de jogo
         map.interactable = false;
 
         // Atualizar informações do painel de resultado        
-        canvas.GetComponent<PainelResultado>().UpdateResultados(ordemChegada, personagensEscolhidos, thePD.players.Count);
+
+        _painelResultado.UpdateResultados(thisOrdemChegada, _personagensEscolhidos, playersData.players.Count);
 
         // Mostrar resultados
-        canvas.GetComponent<PainelResultado>().ShowResultado();
-
+        _painelResultado.ShowResultado();
     }
 
     public void Chegada(){
 
-        Debug.Log(rank);
-        Debug.Log(thePD.players.Count);
-        ordemChegada[rank] = player + 1;
-        rank = rank + 1;
+        Debug.Log(rank.ToString());
+        Debug.Log(playersData.players.Count.ToString());
+        _ordemChegada[rank] = player + 1;
+        rank += 1;
 
         if(rank == qtdPlayers){
-            FimDeJogo(ordemChegada);
+            FimDeJogo(_ordemChegada);
         }
-
     }
-
 }

@@ -1,10 +1,8 @@
 using UnityEngine;
 using System.Collections.Generic;
-using System.Collections;
 
 public class Casa : MonoBehaviour
 {
-
     [Header("Caminho padrão")]
     public Casa anterior;
     public Casa proxima;
@@ -31,23 +29,21 @@ public class Casa : MonoBehaviour
     [SerializeField] Sprite usedSpriteGraminha;
 
     public HashSet<Movimento> playersWhoWereStopped = new HashSet<Movimento>();
-    private bool graminha;
+    private bool _graminha;
 
-    SpriteRenderer sr;
+    SpriteRenderer _spriteRenderer;
     private void Awake() 
     {
-        sr = GetComponent<SpriteRenderer>();
-        if (sr != null)
-        {
-            graminha = !(Random.Range(0, 2) == 1 || onWater);
-            sr.sprite =  graminha ? spriteSemGraminha : spriteComGraminha;
-        }
+        _spriteRenderer = GetComponent<SpriteRenderer>();
+        
+        if (!_spriteRenderer) return;
+        _graminha = !(Random.Range(0, 2) == 1 || onWater);
+        _spriteRenderer.sprite =  _graminha ? spriteSemGraminha : spriteComGraminha;
     }
 
     public void SetUsed()
     {
-        if (sr != null)
-            sr.sprite = graminha ? usedSpriteGraminha : usedSprite;
+        if (_spriteRenderer)
+            _spriteRenderer.sprite = _graminha ? usedSpriteGraminha : usedSprite;
     }
-
 }

@@ -9,9 +9,9 @@ using Random = UnityEngine.Random;
 
 public class Forca : MonoBehaviour
 {
-    [SerializeField] ForcaMinigame forcaMinigame;
+    [SerializeField] private ForcaMinigame forcaMinigame;
     [SerializeField] private GameObject letraPrefab;
-    [SerializeField] GameObject decoration;
+    [SerializeField] private GameObject decoration;
     [SerializeField] private TMP_Text palavraAleatoriaText;
     [SerializeField] private TMP_Text playerTurnText;
 
@@ -147,7 +147,9 @@ public class Forca : MonoBehaviour
         {
             string palavra = new string(_palavra);
             Debug.Log("Acertou");
-            AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+            
+            if (AudioManager.Instance)
+                AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
             palavraAleatoriaText.text = Substituir(palavra, _palavraComAcento);
             
@@ -159,7 +161,10 @@ public class Forca : MonoBehaviour
         else
         {
             Debug.Log("Errou");
-            AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+            
+            if (AudioManager.Instance)
+                AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+            
             _erros++;
             // trocar a imagem da forca
 

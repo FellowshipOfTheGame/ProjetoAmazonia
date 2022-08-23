@@ -1,14 +1,13 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class Dado : MonoBehaviour
 {
 
     public Sprite[] dado;
     public int jogador = 0;
-    private bool coroutineAllowed = true;
+    private bool _coroutineAllowed = true;
     [SerializeField] private Button map;
     public GameObject telaJogadorVez;
 
@@ -21,16 +20,17 @@ public class Dado : MonoBehaviour
     }
 
     public void DiceClick() {
-        if(coroutineAllowed){
+        if(_coroutineAllowed){
             StartCoroutine("JogarDado");
         }
     }
 
     private IEnumerator JogarDado(){
         
-        AudioManager.Instance?.PlaySoundEffect(somDado, volumeDado);
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somDado, volumeDado);
 
-        coroutineAllowed = false;
+        _coroutineAllowed = false;
         diceButton.interactable = false;
         int faceDado = 0;
             
@@ -44,7 +44,7 @@ public class Dado : MonoBehaviour
         yield return new WaitForSeconds(2f);
         telaJogadorVez.SetActive(false);
         gameObject.SetActive(false);
-        coroutineAllowed = true;
+        _coroutineAllowed = true;
         diceButton.interactable = true;
 
         // Desabilitar botões
@@ -52,19 +52,16 @@ public class Dado : MonoBehaviour
 
         switch (jogador)
         {
-
             case 0:
-                GameManager.MoverJogador(jogador + 1);
+                GameManager.MoverJogador(jogador);
                 break;
             case 1:
-                GameManager.MoverJogador(jogador + 1);
+                GameManager.MoverJogador(jogador);
                 break;
             case 2:
-                GameManager.MoverJogador(jogador + 1);
+                GameManager.MoverJogador(jogador);
                 break;
-
         }
-
     }
 
     /*
