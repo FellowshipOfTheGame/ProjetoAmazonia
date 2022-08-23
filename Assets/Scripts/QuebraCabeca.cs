@@ -39,7 +39,7 @@ public class QuebraCabeca : MonoBehaviour
     void Awake()
     {
         _pecas = FindObjectsOfType<Peca>();
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         int pecasLength = _pecas.Length;
         _pecasGameObjects = new GameObject[pecasLength];
@@ -106,14 +106,18 @@ public class QuebraCabeca : MonoBehaviour
         {
             Debug.Log($"Jogador { _player.ToString() } ganhou!", this);
             _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
-            AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
+            
+            if (AudioManager.Instance)
+                AudioManager.Instance.PlaySoundEffect(somQuebraCabecaCorreto, volumeQuebraCabecaFinal);
         }
         else
         {
             Debug.Log("Jogador perdeu", this);
             Debug.Log(quebraCabecaMinigame.GetLoseMessage());
             _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
-            AudioManager.Instance?.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
+            
+            if (AudioManager.Instance)
+                AudioManager.Instance.PlaySoundEffect(somQuebraCabecaErrado, volumeQuebraCabecaFinal);
         }
 
         _resultados.SetImage(quebraCabecaMinigame.selectedLivingBeing.photo, quebraCabecaMinigame.selectedLivingBeing.name);
@@ -226,8 +230,9 @@ public class QuebraCabeca : MonoBehaviour
         
         VerificarAcerto(pecaA);
         VerificarAcerto(pecaB);
-
-        AudioManager.Instance?.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
     }
 
     private int VerifyPieceOverMouseDrag(Vector3 pecaPosition)

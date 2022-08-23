@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Curiosidade 20
   m_EditorClassIdentifier: 
   curiosidade: "A ave de rapina mais forte do mundo habita a Floresta Amaz\xF4nica!
-    Com suas garras em forma de gancho, as h\xE1rpias podem levantar presas de at\xE9
+    Com suas garras em forma de gancho, as harpias podem levantar presas de at\xE9
     dez quilos!"
   imagem: {fileID: 21300000, guid: 26909752f21622d4285c63356911f84f, type: 3}

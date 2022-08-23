@@ -9,20 +9,21 @@ public class DragCamera : MonoBehaviour
     [SerializeField]
     private CinemachineVirtualCamera camAtual;
     
-    private Vector3 dragOrigin;
+    private Vector3 _dragOrigin;
 
     [SerializeField]
     private SpriteRenderer tabuleiro;
 
-    private float tabuleiroMinX, tabuleiroMaxX, tabuleiroMinY, tabuleiroMaxY;
+    private float _tabuleiroMinX, _tabuleiroMaxX, _tabuleiroMinY, _tabuleiroMaxY;
 
     private void Awake(){
-        
-        tabuleiroMinX = (tabuleiro.transform.position.x - tabuleiro.bounds.size.x) / 2f;
-        tabuleiroMaxX = (tabuleiro.transform.position.x + tabuleiro.bounds.size.x) / 2f;
+        var position = tabuleiro.transform.position;
+        var bounds = tabuleiro.bounds;
+        _tabuleiroMinX = (position.x - bounds.size.x) / 2f;
+        _tabuleiroMaxX = (position.x + bounds.size.x) / 2f;
 
-        tabuleiroMinY = (tabuleiro.transform.position.y - tabuleiro.bounds.size.y) / 2f;
-        tabuleiroMaxY = (tabuleiro.transform.position.y + tabuleiro.bounds.size.y) / 2f;
+        _tabuleiroMinY = (position.y - bounds.size.y) / 2f;
+        _tabuleiroMaxY = (position.y + bounds.size.y) / 2f;
 
     }
 
@@ -35,11 +36,11 @@ public class DragCamera : MonoBehaviour
     private void PanCamera()
     {
         if (Input.GetMouseButtonDown(0))
-            dragOrigin = cam.ScreenToWorldPoint(Input.mousePosition);
+            _dragOrigin = cam.ScreenToWorldPoint(Input.mousePosition);
 
         if (Input.GetMouseButton(0))
         {
-            Vector3 difference = dragOrigin - cam.ScreenToWorldPoint(Input.mousePosition);
+            Vector3 difference = _dragOrigin - cam.ScreenToWorldPoint(Input.mousePosition);
 
             cam.transform.position = ClampCamera(cam.transform.position + difference);
             camAtual.transform.position = cam.transform.position;
@@ -51,10 +52,10 @@ public class DragCamera : MonoBehaviour
         float camHeight = cam.orthographicSize; 
         float camWidth = cam.orthographicSize * cam.aspect;
 
-        float minX = tabuleiroMinX + camWidth;
-        float maxX = tabuleiroMaxX - camWidth;
-        float minY = tabuleiroMinY + camHeight;
-        float maxY = tabuleiroMaxY - camHeight;
+        float minX = _tabuleiroMinX + camWidth;
+        float maxX = _tabuleiroMaxX - camWidth;
+        float minY = _tabuleiroMinY + camHeight;
+        float maxY = _tabuleiroMaxY - camHeight;
 
         float newX = Mathf.Clamp(targetPosition.x, minX, maxX);
         float nexY = Mathf.Clamp(targetPosition.y, minY, maxY);

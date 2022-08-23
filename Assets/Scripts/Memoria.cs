@@ -40,7 +40,7 @@ public class Memoria : MonoBehaviour
     private void Awake()
     {
         _quantidadeCartas = memoriaMinigame.pairs * 2;
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         _cards = new MemoryGameCard[_quantidadeCartas];
         _botoesCartas = new Button[_quantidadeCartas];
@@ -116,10 +116,7 @@ public class Memoria : MonoBehaviour
         if (_gameManager)
         {
             List<int> winners = memoriaMinigame.GetWinners();
-            foreach (int player in winners)
-            {
-                _gameManager.BonusMinigame(player, _numeroDeCasasAndar); 
-            }
+            _gameManager.BonusForManyPlayers(winners, _numeroDeCasasAndar); 
         }
     }
 
@@ -161,6 +158,7 @@ public class Memoria : MonoBehaviour
         }
         else if (_cards[_indicePrimeiraCartaAberta].animal == _cards[indice].animal)
         {
+            _actionEnabled = false;
             StartCoroutine(FlippedCorretCard(indice));
         }
         else
@@ -191,6 +189,7 @@ public class Memoria : MonoBehaviour
         }
 
         AudioManager.Instance?.PlaySoundEffect(somCartaCorreta, volumeCartaFinal);
+        _actionEnabled = true;
     }
 
 

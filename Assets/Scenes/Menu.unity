@@ -1398,13 +1398,13 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Arte 2D:\nJhonatas Paolozza\nLaura Felippe Torggler\n\n\nPrograma\xE7\xE3o:\nIgor
     Teixeira Machado\nHenrique Matarazo Camillo\nJo\xE3o Marcos Della Torre Divino\n\n\nDesign
-    de Som e Implementa\xE7\xE3o:\nLuis Eduardo Rozante de Freitas Pereira\n\nAlguns
-    efeitos sonoros foram obtidos de freesound.org \ne est\xE3o licenciados sob CC0
-    1.0\n\nM\xFAsica:\nJayro Boy Neto\n\n\nPesquisa e Conte\xFAdo:\nNayara Fagundes
-    Domingos Souza\nAndr\xE9 Seixas Lopes Pereira\nTayn\xE1 de Araujo Brito\nSafira
-    Pataro Sampaio da Silva\nJuliana Zimbres de Moura\nAna Paula Florentino\nKaylainne
-    do Ros\xE1rio Trindade\nClarissa Nunes de Oliveira\nGleison Silva de Moraes\nMurilo
-    Lopes de Jesus\nLucas Henrique Ribeiro Duarte\n\n\nProdu\xE7\xE3o:\nHenrique
+    de Som e Implementa\xE7\xE3o de \xC1udio:\nLuis Eduardo Rozante de Freitas Pereira\n\n\nAlguns\r
+    efeitos sonoros foram obtidos de freesound.org\ne est\xE3o licenciados sob CC0
+    1.0\n\n\nM\xFAsica:\nJayro Boy Neto\n\n\nPesquisa e Conte\xFAdo:\nNayara Fagundes
+    Domingos Souza\nL\xEDgia Souza Lima Silveira da Mota\nAndr\xE9 Seixas Lopes Pereira\nTayn\xE1
+    de Araujo Brito\nSafira Pataro Sampaio da Silva\nJuliana Zimbres de Moura\nAna
+    Paula Florentino\nKaylainne do Ros\xE1rio Trindade\nClarissa Nunes de Oliveira\nGleison
+    Silva de Moraes\nMurilo Lopes de Jesus\nLucas Henrique Ribeiro Duarte\n\n\nProdu\xE7\xE3o:\nHenrique
     Matarazo Camillo\n\n\nApoio:\nInstituto de Ci\xEAncias Matem\xE1ticas e de Computa\xE7\xE3o
     - USP (ICMC - USP)\r\nFunda\xE7\xE3o de Amparo \xE0 Pesquisa do Estado de S\xE3o
     Paulo  (FAPESP)\r\nPr\xF3-reitoria de Extens\xE3o Universit\xE1ria Unesp (PROEX)\r\nPr\xF3-reit\xF3ria
@@ -3822,7 +3822,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -2608}
+  m_AnchoredPosition: {x: 0, y: -2622}
   m_SizeDelta: {x: 1619.3591, y: 262.1174}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1677577094
@@ -5662,10 +5662,6 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6230330969554881174, guid: 0707eba1ef79e3740879ed9cb4ce2213, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -0.00012207031
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0707eba1ef79e3740879ed9cb4ce2213, type: 3}
 --- !u!114 &664518859219181538 stripped
@@ -5734,6 +5730,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Audio Manager
       objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246094, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: backgroundMusic
+      value: 
+      objectReference: {fileID: 11400000, guid: 92ff8b11c0daa85468ff1e0cdc54e137, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
 --- !u!1001 &2391326810689654975

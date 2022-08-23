@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2127910768}
   - component: {fileID: 2127910769}
+  - component: {fileID: 8519727848943518001}
   m_Layer: 0
   m_Name: "FUNDO JACAR\xC9"
   m_TagString: Untagged
@@ -83,6 +84,25 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &8519727848943518001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2127910767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 6053887371489383354}
+  minTime: 5
+  maxTime: 10
+  eventAnimations:
+  - ABRIR BOCA SONO
+  - NADANDO
+  - IDLE OLHANDO CAMERA
 --- !u!1 &2964674057656600223
 GameObject:
   m_ObjectHideFlags: 0
@@ -101,7 +121,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2964674057656600222
 RectTransform:
   m_ObjectHideFlags: 0
@@ -658,20 +678,40 @@ PrefabInstance:
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 763952130173916133, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 763952130173916133, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2585361511622023568, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2585361511622023568, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4122230162257899161, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4122230162257899161, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4292263577848869404, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292263577848869404, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 4518569350866857974, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4518569350866857974, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -680,6 +720,10 @@ PrefabInstance:
     - target: {fileID: 4547568651410145561, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Name
       value: JACARE USAR ESSE
+      objectReference: {fileID: 0}
+    - target: {fileID: 6056191336360836491, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6056191336360836491, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -742,16 +786,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7662714726385183438, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7662714726385183438, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7817920411364661637, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7817920411364661637, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 8345305269002403206, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8345305269002403206, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 8861271374527300726, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8861271374527300726, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -762,5 +822,10 @@ PrefabInstance:
 --- !u!4 &5450336921632943165 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7099889441545031327, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
+  m_PrefabInstance: {fileID: 2964674057698943650}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &6053887371489383354 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 9018204422788821272, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
   m_PrefabInstance: {fileID: 2964674057698943650}
   m_PrefabAsset: {fileID: 0}

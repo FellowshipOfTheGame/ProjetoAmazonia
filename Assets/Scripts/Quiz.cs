@@ -45,7 +45,7 @@ public class Quiz : MonoBehaviour
         
         _resultados = FindObjectOfType<Resultados>(true);
         _minigameManager = FindObjectOfType<MinigameManager>(true);
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
@@ -65,6 +65,11 @@ public class Quiz : MonoBehaviour
 
     private void OnEnable()
     {
+        foreach (Button button in botoes)
+        {
+            button.interactable = true;
+        }
+        
         if (onca != null)
             onca.SetActive(true);
 
@@ -169,7 +174,7 @@ public class Quiz : MonoBehaviour
         _isCorrect = true;
         _indiceRespostaRespondida = buttonIndex;
         print("Resposta Correta");
-        _numeroDeCasasAndar = Random.Range(1, 3);
+        _numeroDeCasasAndar = 2;
         AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
         foreach (var button in botoes)

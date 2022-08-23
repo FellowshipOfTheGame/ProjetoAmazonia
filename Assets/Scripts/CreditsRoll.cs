@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class CreditsRoll : MonoBehaviour
@@ -27,7 +25,7 @@ public class CreditsRoll : MonoBehaviour
 
     private void Update() 
     {
-        rectTransform.position += Vector3.up * speed * Time.deltaTime;
+        rectTransform.position += Vector3.up * (speed * Time.deltaTime);
 
         if (rectTransform.position.y > upperLimitPosition)
             rectTransform.position = new Vector3(_initialPosition.x, resetYPosition, _initialPosition.z);

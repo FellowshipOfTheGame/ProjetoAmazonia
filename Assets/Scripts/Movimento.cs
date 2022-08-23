@@ -23,6 +23,8 @@ public class Movimento : MonoBehaviour
     private GameManager theGM;
     public bool useShortcut;
     public Vector3 offset;
+    public bool bonusForManyPlayers = false;
+    
 
     private void Start()
     {
@@ -47,15 +49,15 @@ public class Movimento : MonoBehaviour
     private void Andar()
     {
 
-        Vector3 proximaCasa = new Vector3(0,0,0);
+        Vector3 proximaCasa;
 
         animator.SetBool("Andar", andar);
 
         if(qtdCasasAndar >= 0){
             remainingSteps = qtdCasasAndar;
-            print($"Remaining {remainingSteps}");
+            print($"Remaining {remainingSteps.ToString()}");
 
-            if(casaAtual.anterior != null){
+            if(casaAtual.anterior){
                 proximaCasa = casaAtual.transform.position + offset;
             }else{
                 proximaCasa = casaAtual.transform.position;
@@ -64,17 +66,23 @@ public class Movimento : MonoBehaviour
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 
             if(Vector2.Distance(transform.position, proximaCasa) < 0.0001f){
+                
+                if (AudioManager.Instance)
+                    AudioManager.Instance.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
 
-                AudioManager.Instance?.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
+                if(casaAtual.tipoDaCasa == EstadoMinigame.ParadaObrigatoria && casaAtual.playersWhoWereStopped.Count == 0) {
+                    casaAtual.playersWhoWereStopped.Add(this);
+                    casaAtual.SetUsed();
 
-                if(casaAtual.tipoDaCasa == EstadoMinigame.ParadaObrigatoria && lastMinigame != EstadoMinigame.ParadaObrigatoria){
 
                     Debug.Log("Parada Obrigatória!");
                     minigameManager.ComecarParadaObrigatoria();
                     lastMinigame = EstadoMinigame.ParadaObrigatoria;
                     qtdCasasAndar = -2;
 
-                }else if(casaAtual.tipoDaCasa == EstadoMinigame.PedagioOnca && lastMinigame != EstadoMinigame.PedagioOnca){
+
+                }else if(casaAtual.tipoDaCasa == EstadoMinigame.PedagioOnca && !casaAtual.playersWhoWereStopped.Contains(this)) {
+                    casaAtual.playersWhoWereStopped.Add(this);
 
                     Debug.Log("Pedágio da onça!");
                     minigameManager.ComecarPedagioOnca();
@@ -83,8 +91,8 @@ public class Movimento : MonoBehaviour
 
                 }else{
 
-                    if(casaAtual.proxima != null){
-                        if (useShortcut && casaAtual.bifurcacao && casaAtual.atalho != null)
+                    if(casaAtual.proxima){
+                        if (useShortcut && casaAtual.bifurcacao && casaAtual.atalho)
                         {
                             useShortcut = false;
                             casaAtual = casaAtual.atalho;
@@ -117,7 +125,7 @@ public class Movimento : MonoBehaviour
             andar = false;
             animator.SetBool("Andar", andar);
             
-            if(terminou == true){
+            if(terminou){
                 theGM.ChangePlayer();
             }
             
@@ -181,8 +189,10 @@ public class Movimento : MonoBehaviour
         animator.SetBool("Andar", bonus);
 
         if(qtdCasasAndar >= 0){
+            remainingSteps = qtdCasasAndar;
+            print($"Remaining {remainingSteps.ToString()}");
 
-            if(casaAtual.anterior != null){
+            if(casaAtual.anterior){
                 proximaCasa = casaAtual.transform.position + offset;
             }else{
                 proximaCasa = casaAtual.transform.position;
@@ -191,12 +201,12 @@ public class Movimento : MonoBehaviour
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 
             if(Vector2.Distance(transform.position, proximaCasa) < 0.0001f){
+                if (AudioManager.Instance)
+                    AudioManager.Instance.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
 
-                AudioManager.Instance?.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
-
-                if(paraFrente == true){
-                    if(casaAtual.proxima != null){
-                        if (useShortcut && casaAtual.bifurcacao && casaAtual.atalho != null)
+                if(paraFrente){
+                    if(casaAtual.proxima){
+                        if (useShortcut && casaAtual.bifurcacao && casaAtual.atalho)
                         {
                             useShortcut = false;
                             casaAtual = casaAtual.atalho;
@@ -210,7 +220,7 @@ public class Movimento : MonoBehaviour
                     else
                         qtdCasasAndar = -3;
                 }else{ 
-                    if (casaAtual.anterior != null)
+                    if (casaAtual.anterior)
                     {
                         casaAtual = casaAtual.anterior;
                         qtdCasasAndar -= 1;
@@ -222,27 +232,39 @@ public class Movimento : MonoBehaviour
                 
             }
 
-        }else{
+        }
+        else
+        {
 
-            if(paraFrente == true){
-                if(qtdCasasAndar == -1){
+            if (paraFrente)
+            {
+                if (qtdCasasAndar == -1)
+                {
                     casaAtual = casaAtual.anterior;
-                }else if(qtdCasasAndar == -3){
+                }
+                else if (qtdCasasAndar == -3)
+                {
                     terminou = true;
                     theGM.Chegada(); // Salvar posição que chegou no vetor do GameManager
                 }
-            }else{
+            }
+            else
+            {
                 casaAtual = casaAtual.proxima;
             }
-            
+
 
             //casaAtual = casaAtual.anterior;
             bonus = false;
             animator.SetBool("Andar", bonus);
-            theGM.ChangePlayer();
+
+            if (bonusForManyPlayers)
+                theGM.ContinueBonusForManyPlayers();
+            else
+                theGM.ChangePlayer();
+
+            bonusForManyPlayers = false;
 
         }
-            
     }
-
 }

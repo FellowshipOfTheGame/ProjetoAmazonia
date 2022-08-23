@@ -15,9 +15,9 @@ MonoBehaviour:
   livingBeings: {fileID: 11400000, guid: 43f779480e14e884689a0fbc11d8afd2, type: 2}
   maxErrors: 6
   stepsToAdvance: 2
-  winMessage: "Parab\xE9ns, jogador {0}, voc\xEA acertou o nome de {1}, veja a foto
-    dela ao lado!!\nAvance {2} casas."
-  loseMessage: "Que pena, ningu\xE9m conseguiu acertar! O nome do animal era {0}.
-    Veja sua foto ao lado.\nMais sorte da pr\xF3xima vez!"
+  winMessage: "Parab\xE9ns, jogador {0}, voc\xEA acertou o nome de {1}!\nAvance {2}
+    casas."
+  loseMessage: "Que pena, ningu\xE9m conseguiu acertar! O nome do animal era {0}.\nMais
+    sorte da pr\xF3xima vez!"
   animal: {fileID: 11400000, guid: 5173910c92a847646a21ff45f0629876, type: 2}
   capitalizedWord: "TUCUNAR\xC9"

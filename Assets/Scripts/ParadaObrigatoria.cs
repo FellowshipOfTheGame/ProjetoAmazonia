@@ -1,5 +1,5 @@
-using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Video;
 using UnityEngine.UI;
@@ -28,14 +28,11 @@ public class ParadaObrigatoria : MonoBehaviour
     private MandatoryStopTopic _mandatoryStopTopic;
 
     private VideoPlayer _videoPlayer;
-    private Dado _dado;
-    private int _player;
     private int _numeroDeCasasAndar;
     private int _randomQuestion;
     private int _correctAnswerIndex;
     private int _wrongAnswerIndex;
     private bool _isVideoFinished;
-    private bool _useShortcut;
     private bool _isCorrect;
     private GameManager _gameManager;
     private Resultados _resultados;
@@ -46,20 +43,24 @@ public class ParadaObrigatoria : MonoBehaviour
         _gameManager = FindObjectOfType<GameManager>();
         _resultados = FindObjectOfType<Resultados>(true);
         _videoPlayer = GetComponentInChildren<VideoPlayer>();
-        _dado = FindObjectOfType<Dado>();
         answerQuizButton.onClick.AddListener(AnswerQuizButtonClick);
         AwakeQuiz();
     }
     
     private void OnEnable()
     {
+        foreach (Button button in buttons)
+        {
+            button.interactable = true;
+        }
+        
         _mandatoryStopTopic = mandatoryStops.GetRandomTopic();
         topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
 
-
-        _player = _dado? _dado.jogador : 1;
-        AudioManager.Instance?.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
+        
         _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
         _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
         _videoPlayer.EnableAudioTrack(0, true);
@@ -77,8 +78,11 @@ public class ParadaObrigatoria : MonoBehaviour
         
         if (_gameManager)
         {
+            List<int> allPlayers = new List<int>();
             for (int playerId = 0; playerId <_gameManager.qtdPlayers; playerId++)
-                _gameManager.BonusMinigame(playerId, _numeroDeCasasAndar, _useShortcut);
+                allPlayers.Add(playerId);
+                
+            _gameManager.BonusForManyPlayers(allPlayers, _numeroDeCasasAndar);
         }
 
         foreach (Button button in buttons)
@@ -118,7 +122,6 @@ public class ParadaObrigatoria : MonoBehaviour
         _textButtons = new TMP_Text[buttons.Length];
         
         _resultados = FindObjectOfType<Resultados>(true);
-        _dado = FindObjectOfType<Dado>();
         _gameManager = FindObjectOfType<GameManager>();
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });
@@ -157,8 +160,10 @@ public class ParadaObrigatoria : MonoBehaviour
         _isCorrect = true;
         _wrongAnswerIndex = buttonIndex;
         print("Resposta Correta");
-        _numeroDeCasasAndar = Random.Range(1, 3);
-        AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+        _numeroDeCasasAndar = 2;
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
 
         foreach (var button in buttons)
         {
@@ -173,7 +178,9 @@ public class ParadaObrigatoria : MonoBehaviour
         _isCorrect = false;
         _wrongAnswerIndex = buttonIndex;
         Debug.Log("Resposta Errada");
-        AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
         
         foreach (var button in buttons)
         {
@@ -188,14 +195,9 @@ public class ParadaObrigatoria : MonoBehaviour
         _resultados.gameObject.SetActive(true);
         _resultados.SetImage(_mandatoryStopTopic.image);
 
-        if (_isCorrect)
-        {
-            _resultados.SetText($"Parabéns, vocês acertaram!! Todos andam {_numeroDeCasasAndar.ToString()} casas.");
-        }
-        else
-        {
-            _resultados.SetText("Que pena, vocês não acertaram! Mais sorte da próxima vez.");
-        }
+        _resultados.SetText(_isCorrect
+            ? $"Parabéns, vocês acertaram!! Todos andam {_numeroDeCasasAndar.ToString()} casas."
+            : "Que pena, vocês não acertaram! Mais sorte da próxima vez.");
     }
 
     private IEnumerator ShowAnswer()

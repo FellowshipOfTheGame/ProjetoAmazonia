@@ -5,11 +5,11 @@ public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance;
 
-    [SerializeField] private BGMData _backgroundMusic;
+    [SerializeField] private BGMData backgroundMusic;
     private AudioSource _backgroundMusicSource;
 
     [Range(1, 256)]
-    [SerializeField] private int _soundEffectSourceCount = 16; 
+    [SerializeField] private int soundEffectSourceCount = 16; 
     private AudioSource[] _soundEffectsSources;
     private int _currentSoundEffectSource;
 
@@ -78,7 +78,7 @@ public class AudioManager : MonoBehaviour
     public void SetSoundEffectsVolume(float value)
     {
         _soundEffectsVolume = value;
-        if(_soundEffectsSources != null) {
+        if(_soundEffectsSources.Length > 0) {
             foreach(AudioSource source in _soundEffectsSources) {
                 if(!source.isPlaying) {
                     source.volume = value;
@@ -107,9 +107,9 @@ public class AudioManager : MonoBehaviour
         return PlayerPrefsController.GetMusicVolume();
     }
 
-    public void SetBackgroundMusic(BGMData backgroundMusic) 
+    public void SetBackgroundMusic(BGMData thisBackgroundMusic) 
     {
-        _backgroundMusic = backgroundMusic;
+        this.backgroundMusic = thisBackgroundMusic;
 
         if(_backgroundMusicSource == null)
         {
@@ -121,19 +121,19 @@ public class AudioManager : MonoBehaviour
         _backgroundMusicSource.Stop();
         StopCoroutine(_backgroundMusicHandler);
 
-        if(_backgroundMusic != null) {
+        if(this.backgroundMusic != null) {
             _backgroundMusicHandler = StartCoroutine(HandleBackgroundMusic());
         }
     }
 
     public BGMData GetBackgroundMusic()
     {
-        return _backgroundMusic;
+        return backgroundMusic;
     }
 
     public void PlaySoundEffect(AudioClip clip, float volume = 1.0f, float pitch = 1.0f)
     {
-        if(clip == null)
+        if(!clip)
             return;
             
         if(_soundEffectsSources[_currentSoundEffectSource].isPlaying)
@@ -164,27 +164,27 @@ public class AudioManager : MonoBehaviour
         _backgroundMusicSource = CreateAudioSource("BackgroundMusicSource", false, 
             IsPlayingVideo ? 0.0f : _backgroundMusicVolume);
 
-        if(_backgroundMusic != null) {
+        if(backgroundMusic != null) {
             _backgroundMusicHandler = StartCoroutine(HandleBackgroundMusic());
         }
     }
 
     private void InitializeSoundEffectSources()
     {
-        _soundEffectsSources = new AudioSource[_soundEffectSourceCount];
+        _soundEffectsSources = new AudioSource[soundEffectSourceCount];
 
-        for(int i = 0; i < _soundEffectSourceCount; i++)
+        for(int i = 0; i < soundEffectSourceCount; i++)
             _soundEffectsSources[i] = CreateAudioSource($"SoundEffectSource_{i}", false, _soundEffectsVolume);
 
         _currentSoundEffectSource = 0;
     }
 
-    private AudioSource CreateAudioSource(string name, bool loop = false, float volume = 1.0f)
+    private AudioSource CreateAudioSource(string audioSourceName, bool loop = false, float volume = 1.0f)
     {
-        var audioSourceObject = new GameObject(name);
+        var audioSourceObject = new GameObject(audioSourceName);
         var audioSource = audioSourceObject.AddComponent<AudioSource>();
 
-        audioSourceObject.transform.SetParent(this.transform);
+        audioSourceObject.transform.SetParent(transform);
 
         audioSource.playOnAwake = false;
         audioSource.spatialBlend = 0.0f;
@@ -200,14 +200,14 @@ public class AudioManager : MonoBehaviour
         do {
 
             if(!_backgroundMusicSource.isPlaying) {
-                _backgroundMusicSource.clip = _backgroundMusic.clip;
+                _backgroundMusicSource.clip = backgroundMusic.clip;
                 _backgroundMusicSource.Play();
-                _backgroundMusic = _backgroundMusic.nextBGM;
+                backgroundMusic = backgroundMusic.nextBGM;
             }
 
             yield return null;
 
-        } while(_backgroundMusic != null);
+        } while(backgroundMusic);
 
         _backgroundMusicHandler = null;
     }
