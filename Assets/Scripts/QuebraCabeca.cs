@@ -10,9 +10,6 @@ public class QuebraCabeca : MonoBehaviour
     [SerializeField] QuebraCabecaMinigame quebraCabecaMinigame;
     [SerializeField] private TMP_Text timerText;
     [SerializeField] private TMP_Text playerTurnText;
-    
-    [SerializeField] private AudioClip somMoverPeca;
-    [SerializeField] private float volumeMoverPeca = 1.0f;
 
     [SerializeField] private AudioClip somQuebraCabecaCorreto;
     [SerializeField] private AudioClip somQuebraCabecaErrado;
@@ -230,9 +227,6 @@ public class QuebraCabeca : MonoBehaviour
         
         VerificarAcerto(pecaA);
         VerificarAcerto(pecaB);
-        
-        if (AudioManager.Instance)
-            AudioManager.Instance.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
     }
 
     private int VerifyPieceOverMouseDrag(Vector3 pecaPosition)
