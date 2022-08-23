@@ -40,7 +40,7 @@ public class Memoria : MonoBehaviour
     private void Awake()
     {
         _quantidadeCartas = memoriaMinigame.pairs * 2;
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         _cards = new MemoryGameCard[_quantidadeCartas];
         _botoesCartas = new Button[_quantidadeCartas];

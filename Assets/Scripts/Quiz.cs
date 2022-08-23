@@ -45,7 +45,7 @@ public class Quiz : MonoBehaviour
         
         _resultados = FindObjectOfType<Resultados>(true);
         _minigameManager = FindObjectOfType<MinigameManager>(true);
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         
         _resultados.backButton.onClick.AddListener(delegate { gameObject.SetActive(false); });

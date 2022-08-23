@@ -21,7 +21,7 @@ public class SorteReves : MonoBehaviour
 
     private void Awake()
     {
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
     }
 

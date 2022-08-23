@@ -39,7 +39,7 @@ public class QuebraCabeca : MonoBehaviour
     void Awake()
     {
         _pecas = FindObjectsOfType<Peca>();
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         int pecasLength = _pecas.Length;
         _pecasGameObjects = new GameObject[pecasLength];

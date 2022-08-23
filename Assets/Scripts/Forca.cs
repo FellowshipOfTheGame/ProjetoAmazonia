@@ -41,7 +41,7 @@ public class Forca : MonoBehaviour
     private void Awake()
     {
         _gridLayoutGroup = GetComponentInChildren<GridLayoutGroup>();
-        _dado = FindObjectOfType<Dado>();
+        _dado = FindObjectOfType<Dado>(true);
         _gameManager = FindObjectOfType<GameManager>();
         _letrasButton = new Button[AlfabetoTamanho];
         _resultados = FindObjectOfType<Resultados>(true);
