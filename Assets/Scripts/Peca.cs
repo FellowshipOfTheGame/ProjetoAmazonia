@@ -68,7 +68,7 @@ public class Peca : MonoBehaviour
         }
         _mousePos = new Vector3(Input.mousePosition.x, Input.mousePosition.y, 0f);
         
-        if (_mainCamera != null)
+        if (_mainCamera)
         {
             Vector3 objPosition = _mainCamera.ScreenToWorldPoint(_mousePos);
             objPosition.z = 0f;

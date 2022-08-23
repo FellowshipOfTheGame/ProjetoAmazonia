@@ -32,4 +32,9 @@ public class PlayersData: MonoBehaviour
         
         #endregion
     }
+    
+    public void ErasePlayers()
+    {
+        players.Clear();
+    }
 }
