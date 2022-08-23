@@ -1081,10 +1081,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 205278765}
   proxima: {fileID: 1580891872}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &132220302
 GameObject:
   m_ObjectHideFlags: 0
@@ -1274,10 +1278,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 1333500822}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &165698363
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1572,10 +1580,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 546340521}
   proxima: {fileID: 125397003}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &219945409
 GameObject:
   m_ObjectHideFlags: 0
@@ -2364,10 +2376,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 769113688}
   proxima: {fileID: 1896341922}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &347796565
 GameObject:
   m_ObjectHideFlags: 0
@@ -2935,10 +2951,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1896341922}
   proxima: {fileID: 989507045}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &506349092
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3413,10 +3433,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 658869214}
   proxima: {fileID: 205278765}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &564603692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3729,10 +3753,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 767327122}
   proxima: {fileID: 934709532}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &658869212
 GameObject:
   m_ObjectHideFlags: 0
@@ -3778,10 +3806,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1131540397}
   proxima: {fileID: 546340521}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &660484585
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4171,10 +4203,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1580891872}
   proxima: {fileID: 1093926130}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &703585966
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4703,10 +4739,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1246099919}
   proxima: {fileID: 622672937}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 1
   atalho: {fileID: 934709532}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &769113686
 GameObject:
   m_ObjectHideFlags: 0
@@ -4752,10 +4792,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 945650717}
   proxima: {fileID: 328150457}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &779829590
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5391,10 +5435,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1053049782}
   proxima: {fileID: 0}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &907259542
 GameObject:
   m_ObjectHideFlags: 0
@@ -5440,10 +5488,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1244765555}
   proxima: {fileID: 1201857498}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 8
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &928388439
 GameObject:
   m_ObjectHideFlags: 0
@@ -5564,10 +5616,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 622672937}
   proxima: {fileID: 1131540397}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &945650715
 GameObject:
   m_ObjectHideFlags: 0
@@ -5613,10 +5669,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1363763557}
   proxima: {fileID: 769113688}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &948889018
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5747,10 +5807,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1370717039}
   proxima: {fileID: 1656720882}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &960736993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5881,10 +5945,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1919555850}
   proxima: {fileID: 2021859444}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 8
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &974457466
 GameObject:
   m_ObjectHideFlags: 0
@@ -5930,10 +5998,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 767327122}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &975538845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6149,10 +6221,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 445207103}
   proxima: {fileID: 1918852950}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &998135880
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6305,10 +6381,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 1333500822}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1007920387
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7146,10 +7226,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 699744868}
   proxima: {fileID: 1370717039}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 1
   atalho: {fileID: 1919555850}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1100062322
 GameObject:
   m_ObjectHideFlags: 0
@@ -7261,10 +7345,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1656720882}
   proxima: {fileID: 2021859444}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 2
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1111555116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7462,10 +7550,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 934709532}
   proxima: {fileID: 658869214}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 1
   atalho: {fileID: 1553913286}
   tipoDaCasa: 9
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1157795587
 GameObject:
   m_ObjectHideFlags: 0
@@ -7590,10 +7682,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1918852950}
   proxima: {fileID: 1244765555}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1198042987
 GameObject:
   m_ObjectHideFlags: 3
@@ -7733,10 +7829,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 907259544}
   proxima: {fileID: 1654895199}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1218570875
 GameObject:
   m_ObjectHideFlags: 0
@@ -7989,10 +8089,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1180882094}
   proxima: {fileID: 907259544}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1246099917
 GameObject:
   m_ObjectHideFlags: 0
@@ -8038,10 +8142,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 767327122}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1250753043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8263,10 +8371,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 767327122}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1298383607
 GameObject:
   m_ObjectHideFlags: 0
@@ -8355,6 +8467,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1299769748}
+  - component: {fileID: 1299769749}
   m_Layer: 0
   m_Name: Casas
   m_TagString: Untagged
@@ -8424,6 +8537,18 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1299769749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1299769747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ec05924d37db4a43b1966209259cff5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1313594823
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8830,10 +8955,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 2021859444}
   proxima: {fileID: 945650717}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1370717037
 GameObject:
   m_ObjectHideFlags: 0
@@ -8879,10 +9008,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1093926130}
   proxima: {fileID: 960494054}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1381507959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9013,10 +9146,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1553913286}
   proxima: {fileID: 1580891872}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 6
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1427126985
 GameObject:
   m_ObjectHideFlags: 0
@@ -9372,10 +9509,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 1333500822}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1546668069
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9644,10 +9785,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1131540397}
   proxima: {fileID: 1422974163}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 3
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1576321760
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9778,10 +9923,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 125397003}
   proxima: {fileID: 699744868}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 1
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1593253979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10001,10 +10150,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1201857498}
   proxima: {fileID: 0}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1656720880
 GameObject:
   m_ObjectHideFlags: 0
@@ -10050,10 +10203,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 960494054}
   proxima: {fileID: 1100218745}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1672939257
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10873,10 +11030,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 328150457}
   proxima: {fileID: 445207103}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1001 &1912604180
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11007,10 +11168,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 989507045}
   proxima: {fileID: 1180882094}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1919555848
 GameObject:
   m_ObjectHideFlags: 0
@@ -11056,10 +11221,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 0}
   proxima: {fileID: 0}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 5
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &1922636647
 GameObject:
   m_ObjectHideFlags: 0
@@ -11644,10 +11813,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   anterior: {fileID: 1100218745}
   proxima: {fileID: 1363763557}
+  spriteComGraminha: {fileID: 0}
+  spriteSemGraminha: {fileID: 0}
+  onWater: 0
   bifurcacao: 0
   atalho: {fileID: 0}
   tipoDaCasa: 0
   usedSprite: {fileID: 0}
+  usedSpriteGraminha: {fileID: 0}
 --- !u!1 &2034883778
 GameObject:
   m_ObjectHideFlags: 3
