@@ -7,10 +7,13 @@ public class Pause : MonoBehaviour
     
     private SceneTransition _sceneTransition;
     private AnimalAnimation[] _animalAnimations;
+    private PlayersData _playersData;
 
     private void Awake()
     {
+        _playersData = FindObjectOfType<PlayersData>();
         _sceneTransition = SceneTransition.instance;
+        _animalAnimations = FindObjectsOfType<AnimalAnimation>();
     }
 
     private void Update()
@@ -28,8 +31,6 @@ public class Pause : MonoBehaviour
 
         if (pauseCanvas.activeSelf)
         {
-            _animalAnimations = FindObjectsOfType<AnimalAnimation>();
-
             foreach (var animal in _animalAnimations)
             {
                 animal.gameObject.SetActive(false);
@@ -59,6 +60,7 @@ public class Pause : MonoBehaviour
 
     public void MenuButton()
     {
+        _playersData.ErasePlayers();
         _sceneTransition.LoadScene("Menu");
     }
 
