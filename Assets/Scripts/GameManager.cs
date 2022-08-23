@@ -40,7 +40,7 @@ public class GameManager : MonoBehaviour
         theCM = FindObjectOfType<CameraMove>();
         canvas = GameObject.Find("Canvas");
         partida = GameObject.FindGameObjectsWithTag("Partida");
-
+        map.interactable = false;
     }
 
     void Start() {
