@@ -27,7 +27,8 @@ public class AudioManager : MonoBehaviour
         set 
         {
             _isPlayingVideo = value;
-            _backgroundMusicSource.volume = _isPlayingVideo ? 0.0f : _backgroundMusicVolume;
+            if(_backgroundMusicSource != null)
+                _backgroundMusicSource.volume = _isPlayingVideo ? 0.0f : _backgroundMusicVolume;
         
         }
     }
