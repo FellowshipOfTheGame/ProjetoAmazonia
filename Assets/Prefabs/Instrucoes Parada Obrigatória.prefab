@@ -158,7 +158,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cec4c43db9ecb3246b65cebd2dc91ab6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 71c269c7f144c5f47801306143ba141f, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -336,7 +336,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 626.41626, y: 282.49}
+  m_AnchoredPosition: {x: 657, y: 282.49}
   m_SizeDelta: {x: 693.2341, y: 541.55}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &6174360182753080608
@@ -403,7 +403,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 80
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 8
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -472,7 +472,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 19.22998, y: -163}
+  m_AnchoredPosition: {x: 19.22998, y: -186}
   m_SizeDelta: {x: 801.7401, y: 94.505}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &7615682081260442061
