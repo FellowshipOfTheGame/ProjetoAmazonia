@@ -8,7 +8,7 @@ public class CasasLinkedListSetup : MonoBehaviour
     public void GenerateLikedList()
     {
         Casa lastCasa = null;
-        Casa casa = null;
+        Casa casa;
         foreach (Transform child in transform)
         {
             casa = child.GetComponent<Casa>();

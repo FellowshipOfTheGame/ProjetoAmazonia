@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.UI;
 using Cinemachine;
 
 public class CameraMove : MonoBehaviour
@@ -11,14 +10,12 @@ public class CameraMove : MonoBehaviour
     [SerializeField] private CinemachineVirtualCamera mapCam;
     [SerializeField] private GameObject telaDado;
     [SerializeField] private GameObject dado;
-
-    private int jogadorDaVez = 0;
+    
     private bool visualizarMapa;
 
     // Start is called before the first frame update
     void Start()
     {
-        jogadorDaVez = dado.GetComponent<Dado>().jogador;
         visualizarMapa = false;
     }
 

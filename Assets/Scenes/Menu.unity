@@ -5679,6 +5679,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Audio Manager
       objectReference: {fileID: 0}
+    - target: {fileID: 2315525799721246094, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
+      propertyPath: backgroundMusic
+      value: 
+      objectReference: {fileID: 11400000, guid: 92ff8b11c0daa85468ff1e0cdc54e137, type: 2}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
 --- !u!1001 &2391326810689654975

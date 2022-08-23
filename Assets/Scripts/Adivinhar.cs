@@ -126,8 +126,9 @@ public class Adivinhar : MonoBehaviour
         _numeroDeCasasAndar = adivinhacaoMinigame.stepsToAdvance;
         _resultados.SetText(adivinhacaoMinigame.GetWinMessage(_player + 1));
         _resultados.SetImage(adivinhacaoMinigame.question.photo, adivinhacaoMinigame.question.name);
-
-        AudioManager.Instance?.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaCorreta, volumeSomResposta);
     }
 
     private void RespostaErrada(Button button)
@@ -144,7 +145,9 @@ public class Adivinhar : MonoBehaviour
         }
         
         playerTurnText.text = $"Vez do jogador {(_player + 1).ToString()}";
-        AudioManager.Instance?.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
     }
 
     private void FisherYatesShuffle(int[] array)
