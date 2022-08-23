@@ -4,6 +4,12 @@ using UnityEngine.UI;
 
 public class Peca : MonoBehaviour
 {
+    [SerializeField] private AudioClip somMoverPeca;
+    [SerializeField] private float volumeMoverPeca = 1.0f;
+
+    [SerializeField] private AudioClip somRodarPeca;
+    [SerializeField] private float volumeRodarPeca = 1.0f;
+
     public event Action<Peca> OnChanged;
     public event Func<Vector3, int> OnRelease;
     public event Action<int, int> SwapPieces;
@@ -43,6 +49,9 @@ public class Peca : MonoBehaviour
 
         //print(transform.GetSiblingIndex());
         _pecaRectTransform.Rotate(0f, 0f, 90f);
+
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(somRodarPeca, volumeRodarPeca);
 
         OnChanged?.Invoke(this);
     }
@@ -91,6 +100,9 @@ public class Peca : MonoBehaviour
             {
                 transform.SetSiblingIndex(indiceAtual);
             }
+
+            if (AudioManager.Instance)
+                AudioManager.Instance.PlaySoundEffect(somMoverPeca, volumeMoverPeca);
             
             //LayoutRebuilder.ForceRebuildLayoutImmediate(_gridLayoutGroupRectTransform);
         }
