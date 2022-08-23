@@ -57,11 +57,11 @@ public class Movimento : MonoBehaviour
             remainingSteps = qtdCasasAndar;
             print($"Remaining {remainingSteps}");
 
-            // if(casaAtual.anterior != null){
+            if(casaAtual.anterior != null){
                 proximaCasa = casaAtual.transform.position + offset;
-            // }else{
-            //     proximaCasa = casaAtual.transform.position;
-            // }
+            }else{
+                proximaCasa = casaAtual.transform.position;
+            }
 
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 
@@ -69,14 +69,19 @@ public class Movimento : MonoBehaviour
 
                 AudioManager.Instance?.PlaySoundEffect(somDeAndar, volumeSomDeAndar);
 
-                if(casaAtual.tipoDaCasa == EstadoMinigame.ParadaObrigatoria && lastMinigame != EstadoMinigame.ParadaObrigatoria){
+                if(casaAtual.tipoDaCasa == EstadoMinigame.ParadaObrigatoria && casaAtual.playersWhoWereStopped.Count == 0) {
+                    casaAtual.playersWhoWereStopped.Add(this);
+                    casaAtual.SetUsed();
+
 
                     Debug.Log("Parada Obrigatória!");
                     minigameManager.ComecarParadaObrigatoria();
                     lastMinigame = EstadoMinigame.ParadaObrigatoria;
                     qtdCasasAndar = -2;
 
-                }else if(casaAtual.tipoDaCasa == EstadoMinigame.PedagioOnca && lastMinigame != EstadoMinigame.PedagioOnca){
+
+                }else if(casaAtual.tipoDaCasa == EstadoMinigame.PedagioOnca && !casaAtual.playersWhoWereStopped.Contains(this)) {
+                    casaAtual.playersWhoWereStopped.Add(this);
 
                     Debug.Log("Pedágio da onça!");
                     minigameManager.ComecarPedagioOnca();
@@ -186,11 +191,11 @@ public class Movimento : MonoBehaviour
             remainingSteps = qtdCasasAndar;
             print($"Remaining {remainingSteps}");
 
-            // if(casaAtual.anterior != null){
+            if(casaAtual.anterior != null){
                 proximaCasa = casaAtual.transform.position + offset;
-            // }else{
-            //     proximaCasa = casaAtual.transform.position;
-            // }
+            }else{
+                proximaCasa = casaAtual.transform.position;
+            }
 
             transform.position = Vector2.MoveTowards(transform.position, proximaCasa, speed * Time.deltaTime);
 

@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class Casa : MonoBehaviour
 {
@@ -17,5 +18,16 @@ public class Casa : MonoBehaviour
 
     [Header("Função da casa")]
     public EstadoMinigame tipoDaCasa;
+    
+
+    [Space(5f)]
+    [SerializeField] Sprite usedSprite;
+
+    public HashSet<Movimento> playersWhoWereStopped = new HashSet<Movimento>();
+
+    public void SetUsed()
+    {
+        GetComponent<SpriteRenderer>().sprite = usedSprite;
+    }
 
 }
