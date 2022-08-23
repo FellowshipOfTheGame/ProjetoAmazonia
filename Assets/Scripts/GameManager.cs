@@ -177,16 +177,12 @@ public class GameManager : MonoBehaviour
                 movimentoJogadores[player].perdeTurno = 0;
                 ChangePlayer();
                 return;
-                //dadoNovo.GetComponent<Dado>().jogador = (player + 1) % thePD.players.Count;
-                //player = dadoNovo.GetComponent<Dado>().jogador;
             }
 
             if(movimentoJogadores[player].terminou){
 
                 ChangePlayer();
                 return;
-                //dadoNovo.GetComponent<Dado>().jogador = (player + 1) % thePD.players.Count;
-                //player = dadoNovo.GetComponent<Dado>().jogador;
 
             }
             
