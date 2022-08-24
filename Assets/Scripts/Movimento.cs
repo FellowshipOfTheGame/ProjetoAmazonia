@@ -245,7 +245,9 @@ public class Movimento : MonoBehaviour
             {
                 if (qtdCasasAndar == -1)
                 {
-                    casaAtual = casaAtual.anterior;
+                    if(casaAtual.bifurcacao && lastMinigame == EstadoMinigame.PedagioOnca){
+                        casaAtual = casaAtual.atalho;
+                    }else casaAtual = casaAtual.anterior;
                 }
                 else if (qtdCasasAndar == -3)
                 {

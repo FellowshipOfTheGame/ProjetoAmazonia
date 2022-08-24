@@ -5418,6 +5418,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 553417896653266402, guid: f8c167f944a32f6428733b053f535299, type: 3}
+      propertyPath: atalho
+      value: 
+      objectReference: {fileID: 1605350483}
+    - target: {fileID: 553417896653266402, guid: f8c167f944a32f6428733b053f535299, type: 3}
       propertyPath: proxima
       value: 
       objectReference: {fileID: 495725232}
@@ -5425,6 +5429,10 @@ PrefabInstance:
       propertyPath: anterior
       value: 
       objectReference: {fileID: 165698364}
+    - target: {fileID: 553417896653266402, guid: f8c167f944a32f6428733b053f535299, type: 3}
+      propertyPath: bifurcacao
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 553417896653266407, guid: f8c167f944a32f6428733b053f535299, type: 3}
       propertyPath: m_Name
       value: 25 - Quiz VF
