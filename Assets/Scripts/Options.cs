@@ -5,30 +5,36 @@ public class Options : MonoBehaviour
 {
     [SerializeField] private GameObject pauseCanvas;
 
-    [SerializeField] Slider _masterSlider;
-    [SerializeField] Slider _musicSlider;
-    [SerializeField] Slider _soundEffectsSlider;
+    [SerializeField] private Slider masterSlider;
+    [SerializeField] private Slider musicSlider;
+    [SerializeField] private Slider soundEffectsSlider;
     
     private void OnEnable()
     {
-        _masterSlider.value = AudioManager.Instance.GetMasterVolume();
-        _musicSlider.value = AudioManager.Instance.GetMusicVolume();
-        _soundEffectsSlider.value = AudioManager.Instance.GetSoundEffectsVolume();
+        masterSlider.value = AudioManager.Instance.GetMasterVolume();
+        musicSlider.value = AudioManager.Instance.GetMusicVolume();
+        soundEffectsSlider.value = AudioManager.Instance.GetSoundEffectsVolume();
     }
 
-    public void OnMasterSliderChange(float value)
+    public void OnMasterSliderChange()
     {
-        AudioManager.Instance?.SetMasterVolume(value);
+        print("MASTER");
+        //if (AudioManager.Instance)
+            AudioManager.Instance.SetMasterVolume(masterSlider.value);
     }
 
-    public void OnMusicSliderChange(float value)
+    public void OnMusicSliderChange()
     {
-        AudioManager.Instance?.SetMusicVolume(value);
+        print("MUSIC");
+        //if (AudioManager.Instance)
+            AudioManager.Instance.SetMusicVolume(musicSlider.value);
     }
     
-    public void OnSoundEffectsSliderChange(float value)
+    public void OnSoundEffectsSliderChange()
     {
-        AudioManager.Instance?.SetSoundEffectsVolume(value);
+        print("SFX");
+        //if (AudioManager.Instance)
+            AudioManager.Instance.SetSoundEffectsVolume(soundEffectsSlider.value);
     }
     
     public void CloseOptions()
