@@ -28,7 +28,7 @@ public class Peca : MonoBehaviour
 
     private void Awake()
     {
-        indiceCorreto  = transform.GetSiblingIndex();
+        // indiceCorreto  = transform.GetSiblingIndex();
         _mainCamera = Camera.main;
         _pecaRectTransform = GetComponent<RectTransform>();
         _gridLayoutGroupTransform = transform.parent;
