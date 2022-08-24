@@ -16,7 +16,7 @@ public class QuebraCabeca : MonoBehaviour
     [SerializeField] private float volumeQuebraCabecaFinal = 1.0f;
 
 
-    public static bool Ganhou;
+    public static bool ganhou;
     
     private Peca[] _pecas;
     private GameObject[] _pecasGameObjects;
@@ -33,6 +33,7 @@ public class QuebraCabeca : MonoBehaviour
     private int _player;
     private float _tempoRestante;
     private bool _pararTempo;
+    private bool _showResults;
 
     void Awake()
     {
@@ -68,7 +69,7 @@ public class QuebraCabeca : MonoBehaviour
         decoration.SetActive(true);
 
         _numeroDeCasasAndar = 0;
-        Ganhou = false;
+        ganhou = false;
         _pecasCorretas  = 0;
         
         _player = _dado ? _dado.jogador : 0;
@@ -91,6 +92,21 @@ public class QuebraCabeca : MonoBehaviour
 
     private void FixedUpdate()
     {
+        foreach (var peca in _pecas)
+        {
+            if (peca.indiceCorreto == peca.indiceAtual &&
+                Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z) <= 0.01f)
+            {
+                peca.posicaoCorreta = true;
+            }
+            else
+            {
+                peca.posicaoCorreta = false;
+            }   
+        }
+        
+        VerificarAcerto();
+
         if (_tempoRestante > 0)
         {
             if (_pararTempo) return;
@@ -131,6 +147,7 @@ public class QuebraCabeca : MonoBehaviour
     private void OnDisable()
     {
         _pararTempo = false;
+        _showResults = false;
 
         if (_gameManager)
         {
@@ -154,13 +171,13 @@ public class QuebraCabeca : MonoBehaviour
         }
     }
 
-    private void VerificarAcerto(Peca peca)
+    private void VerificarAcerto()
     {
         //print($"{peca.name}: Indice Atual: {peca.indiceAtual.ToString()} Indice Correto: {peca.indiceCorreto.ToString()}");
 
         //print($"{peca.indiceCorreto == peca.indiceAtual} && { Mathf.Abs(peca.gameObject.transform.rotation.z) <= Mathf.Epsilon }");
         //print($"abs: {Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z)} sem abs: {peca.gameObject.transform.rotation.eulerAngles.z}");
-        
+        /*
         if (peca.indiceCorreto == peca.indiceAtual &&
             Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z) <= 0.01f)
         {
@@ -177,6 +194,13 @@ public class QuebraCabeca : MonoBehaviour
                 _pecasCorretas--;
                 peca.posicaoCorreta = false;
             }
+        }*/
+
+        _pecasCorretas = 0;
+        foreach (var peca in _pecas)
+        {
+            if (peca.posicaoCorreta)
+                _pecasCorretas++;
         }
 
         //print(_pecasCorretas.ToString());
@@ -184,8 +208,11 @@ public class QuebraCabeca : MonoBehaviour
         if (_pecasCorretas != _pecas.Length) return;
 
         _pararTempo = true;
-        Ganhou = true;
+        ganhou = true;
         
+        if (_showResults) return;
+        
+        _showResults = true;
         ShowResults(win: true);
     }
 
@@ -209,7 +236,7 @@ public class QuebraCabeca : MonoBehaviour
     {
         int tamanho = array.Length;
         int randomRotationIndex;
-        float[] rotations = { 0f, 90f, 180f, -90f };
+        float[] rotations = { 90f, 180f, -90f };
 
         for (int i = 0; i < tamanho - 1; i++)
         {
@@ -241,8 +268,7 @@ public class QuebraCabeca : MonoBehaviour
         transformA.SetSiblingIndex(indexB);
         transformB.SetSiblingIndex(indexA);
         
-        VerificarAcerto(pecaA);
-        VerificarAcerto(pecaB);
+        VerificarAcerto();
     }
 
     private int VerifyPieceOverMouseDrag(Vector3 pecaPosition)

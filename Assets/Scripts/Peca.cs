@@ -10,7 +10,7 @@ public class Peca : MonoBehaviour
     [SerializeField] private AudioClip somRodarPeca;
     [SerializeField] private float volumeRodarPeca = 1.0f;
 
-    public event Action<Peca> OnChanged;
+    public event Action OnChanged;
     public event Func<Vector3, int> OnRelease;
     public event Action<int, int> SwapPieces;
     
@@ -38,17 +38,17 @@ public class Peca : MonoBehaviour
 
     private void OnEnable()
     {
+        //Transform transform1 = transform;
         indiceAtual = transform.GetSiblingIndex();
-        posicaoCorreta = indiceAtual == indiceCorreto && Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f;
-        if (posicaoCorreta)
-            QuebraCabeca._pecasCorretas++;
-        OnChanged?.Invoke(this);
+        //posicaoCorreta = indiceAtual == indiceCorreto && Mathf.Abs(transform1.rotation.eulerAngles.z) <= 0.01f;
+        //if (posicaoCorreta)
+         //   QuebraCabeca._pecasCorretas++;
     }
 
     public void ClickDown()
     {
         if (_isDragging) return;
-        if (QuebraCabeca.Ganhou) return;
+        if (QuebraCabeca.ganhou) return;
 
         //print(transform.GetSiblingIndex());
         _pecaRectTransform.Rotate(0f, 0f, 90f);
@@ -56,7 +56,7 @@ public class Peca : MonoBehaviour
         if (AudioManager.Instance)
             AudioManager.Instance.PlaySoundEffect(somRodarPeca, volumeRodarPeca);
 
-        OnChanged?.Invoke(this);
+        OnChanged?.Invoke();
     }
 
     public void ClickDrag()
@@ -97,7 +97,6 @@ public class Peca : MonoBehaviour
             if (indexDestiny != -1)
             {
                 SwapPieces?.Invoke(indiceAtual, indexDestiny);
-                //OnChanged?.Invoke(this);
             }
             else
             {
