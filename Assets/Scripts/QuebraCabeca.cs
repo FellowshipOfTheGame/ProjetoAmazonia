@@ -209,6 +209,7 @@ public class QuebraCabeca : MonoBehaviour
 
         _pararTempo = true;
         ganhou = true;
+        _numeroDeCasasAndar = 2;
         
         if (_showResults) return;
         
