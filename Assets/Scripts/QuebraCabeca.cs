@@ -26,6 +26,7 @@ public class QuebraCabeca : MonoBehaviour
     private Resultados _resultados;
     private Dado _dado;
     private GameManager _gameManager;
+    [SerializeField] GameObject decoration;
 
     private int _numeroDeCasasAndar;
     private int _pecasCorretas;
@@ -64,6 +65,7 @@ public class QuebraCabeca : MonoBehaviour
     private void OnEnable()
     {
         quebraCabecaMinigame.GenerateGame();
+        decoration.SetActive(true);
 
         _numeroDeCasasAndar = 0;
         Ganhou = false;
@@ -97,6 +99,7 @@ public class QuebraCabeca : MonoBehaviour
 
     private void ShowResults(bool win)
     {
+        decoration.SetActive(false);
         _resultados.gameObject.SetActive(true);
         
         if (win)
