@@ -176,7 +176,7 @@ public class Movimento : MonoBehaviour
                     theGM.ChangePlayer();
                 }
                 break;
-            case EstadoMinigame.Nenhum:
+            default:
                 theGM.ChangePlayer();
                 break;
         }
