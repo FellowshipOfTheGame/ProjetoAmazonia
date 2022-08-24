@@ -17,3 +17,4 @@ MonoBehaviour:
     que isso acontece pois os rios de \xE1gua preta, como o rio Negro, s\xE3o denominados
     assim por nascerem em terrenos de plan\xEDcie e por isso carregam o humus."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

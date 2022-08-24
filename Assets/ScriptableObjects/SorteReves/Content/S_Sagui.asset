@@ -17,3 +17,4 @@ MonoBehaviour:
     o animal j\xE1 foi homem, mas foi castigado pelo Deus Tup\xE3 ao tentar tocar
     o sol."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

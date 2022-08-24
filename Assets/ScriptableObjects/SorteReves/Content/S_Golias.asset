@@ -16,3 +16,4 @@ MonoBehaviour:
     que era uma Aranha Golias. Voc\xEA sabe que ela est\xE1 amea\xE7ada de extin\xE7\xE3o
     por conta do desmatamento e tr\xE1fico e resolveu devolv\xEA-la ao seu habitat."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

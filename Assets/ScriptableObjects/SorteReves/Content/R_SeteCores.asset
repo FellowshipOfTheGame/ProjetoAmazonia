@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Essa n\xE3o, voc\xEA confundiu o som do sete-cores-da-amaz\xF4nia com um
     sagui! Preste mais aten\xE7\xE3o na pr\xF3xima."
   casasAndadas: -1
+  sprite: {fileID: 21300000, guid: 65a6b6f8003c97545991b7a35916e225, type: 3}

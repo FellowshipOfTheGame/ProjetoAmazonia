@@ -16,3 +16,4 @@ MonoBehaviour:
     famoso colorau, \xE9 por isso que est\xE1 t\xE3o avermelhado. Ficou incr\xEDvel
     e todo mundo da fam\xEDlia adorou."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

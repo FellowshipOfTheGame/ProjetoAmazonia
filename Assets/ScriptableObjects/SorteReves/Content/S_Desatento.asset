@@ -16,3 +16,4 @@ MonoBehaviour:
     e esqueceu de falar que a floresta amaz\xF4nica possui a maior bacia hidrogr\xE1fica
     do mundo."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

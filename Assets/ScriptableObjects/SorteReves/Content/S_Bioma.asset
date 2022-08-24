@@ -16,3 +16,4 @@ MonoBehaviour:
     dever de casa de Ci\xEAncias. Acabou descobrindo que as \xE1rvores da floresta
     Amaz\xF4nica bombeiam cerca de 20 bilh\xF5es de toneladas de \xE1gua por dia."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

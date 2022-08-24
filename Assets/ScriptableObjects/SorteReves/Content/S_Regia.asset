@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "As flores da vit\xF3ria-r\xE9gia est\xE3o rosadas, naturalmente elas s\xE3o
     brancas, isso aconteceu porque foram polinizadas. Incr\xEDvel, n\xE3o \xE9?"
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

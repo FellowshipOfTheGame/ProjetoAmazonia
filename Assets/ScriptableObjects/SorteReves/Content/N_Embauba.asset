@@ -16,3 +16,4 @@ MonoBehaviour:
     de r\xE1pido crescimento e de f\xE1cil propaga\xE7\xE3o por aves, j\xE1 que \xE9
     uma \xF3tima fonte de alimento."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

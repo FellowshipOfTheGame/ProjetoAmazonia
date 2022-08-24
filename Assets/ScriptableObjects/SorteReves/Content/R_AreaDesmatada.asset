@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   texto: "Putz! Voc\xEA caiu em uma \xE1rea desmatada."
   casasAndadas: -1
+  sprite: {fileID: 21300000, guid: 65a6b6f8003c97545991b7a35916e225, type: 3}
