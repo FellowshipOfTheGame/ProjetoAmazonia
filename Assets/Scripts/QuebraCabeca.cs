@@ -29,7 +29,7 @@ public class QuebraCabeca : MonoBehaviour
     [SerializeField] GameObject decoration;
 
     private int _numeroDeCasasAndar;
-    private int _pecasCorretas;
+    public static int _pecasCorretas;
     private int _player;
     private float _tempoRestante;
     private bool _pararTempo;
@@ -80,6 +80,7 @@ public class QuebraCabeca : MonoBehaviour
             _pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[_pecas.Length - i -1];
         }
         
+        
         _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
 
         foreach (Peca peca in _pecas)
@@ -129,13 +130,18 @@ public class QuebraCabeca : MonoBehaviour
 
     private void OnDisable()
     {
+        _pararTempo = false;
+
         if (_gameManager)
         {
             _gameManager.BonusMinigame(_player, _numeroDeCasasAndar);
         }
 
-        foreach (Peca peca in _pecas)
-            peca.posicaoCorreta = false;
+        for (int i = 0; i < _pecas.Length; i++)
+        {
+            _pecas[i].posicaoCorreta = false;
+            _pecas[i].transform.SetSiblingIndex(_pecas.Length - 1 - i);
+        }
     }
 
     private void OnDestroy()

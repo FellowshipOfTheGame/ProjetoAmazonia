@@ -39,6 +39,9 @@ public class Peca : MonoBehaviour
     private void OnEnable()
     {
         indiceAtual = transform.GetSiblingIndex();
+        posicaoCorreta = indiceAtual == indiceCorreto && Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f;
+        if (posicaoCorreta)
+            QuebraCabeca._pecasCorretas++;
         OnChanged?.Invoke(this);
     }
 
