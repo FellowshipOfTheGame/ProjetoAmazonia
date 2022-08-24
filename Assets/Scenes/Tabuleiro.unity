@@ -11864,6 +11864,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2341b3157b05d5a4bae592ed7d114de8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  pauseButton: {fileID: 2037634769}
   resultados: {fileID: 1894652680}
   players:
   - {fileID: 1574462203}
