@@ -105,7 +105,9 @@ public class Movimento : MonoBehaviour
                         qtdCasasAndar -= 1;
 
                     }else{
-                        qtdCasasAndar = -3;
+                        if(!terminou)
+                            qtdCasasAndar = -3;
+                        else qtdCasasAndar = -4;
                     }
 
                 }
@@ -217,8 +219,11 @@ public class Movimento : MonoBehaviour
                         }
                         qtdCasasAndar -= 1;
                     }
-                    else
-                        qtdCasasAndar = -3;
+                    else{
+                        if(!terminou)
+                            qtdCasasAndar = -3;
+                        else qtdCasasAndar = -4;
+                    }
                 }else{ 
                     if (casaAtual.anterior)
                     {
