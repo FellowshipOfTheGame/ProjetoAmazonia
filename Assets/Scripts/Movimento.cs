@@ -178,6 +178,11 @@ public class Movimento : MonoBehaviour
                     theGM.ChangePlayer();
                 }
                 break;
+            case EstadoMinigame.Curiosidades:
+                Debug.Log("Curiosidades!");
+                minigameManager.ComecarCuriosidades();
+                lastMinigame = EstadoMinigame.Curiosidades;
+                break;
             default:
                 theGM.ChangePlayer();
                 break;

@@ -4,6 +4,7 @@ using TMPro;
 
 public class PainelResultado : MonoBehaviour
 {
+    [SerializeField] private Button pauseButton;
     
     public GameObject resultados;
     public TMP_Text[] players;
@@ -35,16 +36,15 @@ public class PainelResultado : MonoBehaviour
         }
     }
 
-    public void ShowResultado(){
-        
+    public void ShowResultado()
+    {
+
+        pauseButton.interactable = false;
         resultados.SetActive(true);
-        
     }
 
     public void MenuPrincipal(){
 
         backMenu.LoadScene("Menu");
-
     }
-
 }
