@@ -187,6 +187,7 @@ public class ParadaObrigatoria : MonoBehaviour
         _isCorrect = false;
         _wrongAnswerIndex = buttonIndex;
         Debug.Log("Resposta Errada");
+        _numeroDeCasasAndar = 0;
         
         if (AudioManager.Instance)
             AudioManager.Instance.PlaySoundEffect(somRespostaErrada, volumeSomResposta);
