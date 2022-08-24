@@ -262,7 +262,7 @@ public class GameManager : MonoBehaviour
 
         Debug.Log(rank.ToString());
         Debug.Log(playersData.players.Count.ToString());
-        _ordemChegada[rank] = player + 1;
+        _ordemChegada[rank] = player;
         rank += 1;
 
         if(rank == qtdPlayers){

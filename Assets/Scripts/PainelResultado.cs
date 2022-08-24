@@ -18,18 +18,19 @@ public class PainelResultado : MonoBehaviour
     }
 
     public void UpdateResultados(int[] ordemChegada, int[] personagensEscolhidos, int qtdPlayers){
-        
-        Debug.Log(ordemChegada);
-        Debug.Log(personagensEscolhidos);
-        
+              
         for (int i = 0; i < 3; i++)
         {
+
+            Debug.Log(i);
+
             if (i >= qtdPlayers)
                 positions[i].SetActive(false);
             else
             {
-                players[i].SetText($"Jogador {ordemChegada[i]}");
-                images[i].sprite = personagens[ordemChegada[i] - 1];
+                players[i].SetText($"Jogador {(ordemChegada[i] + 1)}");
+                Debug.Log(ordemChegada[i] + 1);
+                images[i].sprite = personagens[personagensEscolhidos[ordemChegada[i]]];
             }
         }
     }
