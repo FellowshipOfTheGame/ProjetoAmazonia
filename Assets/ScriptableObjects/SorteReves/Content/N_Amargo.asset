@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Que del\xEDcia! (E ao mesmo tempo amargo) A cotia estava se alimentando
     do fruto da andiroba."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

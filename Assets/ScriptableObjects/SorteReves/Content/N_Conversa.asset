@@ -17,3 +17,4 @@ MonoBehaviour:
     para o abastecimento dos rios voadores, mas seu amigo n\xE3o compreendeu bem
     como isso poderia afet\xE1-lo."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

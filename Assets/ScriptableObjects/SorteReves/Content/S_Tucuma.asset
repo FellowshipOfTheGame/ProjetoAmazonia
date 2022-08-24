@@ -16,3 +16,4 @@ MonoBehaviour:
     um fruto que possui diversas utilidades no ramo da culin\xE1ria, cosm\xE9tico
     e ind\xFAstria."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

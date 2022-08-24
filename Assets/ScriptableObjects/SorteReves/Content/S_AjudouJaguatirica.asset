@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   texto: "Parab\xE9ns! Voc\xEA ajudou uma jaguatirica, um animal amea\xE7ado de extin\xE7\xE3o."
   casasAndadas: 2
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

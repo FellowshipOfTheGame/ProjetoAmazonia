@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Que sorte! Voc\xEA conseguiu fotografar um macaco-prego-da-cara-branca
     auxiliando na propaga\xE7\xE3o de plantas, dispersando sementes."
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

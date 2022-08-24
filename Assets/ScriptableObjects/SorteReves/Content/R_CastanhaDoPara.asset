@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "O desmatamento e a extra\xE7\xE3o n\xE3o certificada de castanha-do-par\xE1
     est\xE1 fazendo com que a esp\xE9cie esteja amea\xE7ada de extin\xE7\xE3o."
   casasAndadas: -2
+  sprite: {fileID: 21300000, guid: 65a6b6f8003c97545991b7a35916e225, type: 3}

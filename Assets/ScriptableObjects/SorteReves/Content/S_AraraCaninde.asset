@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Voc\xEA avistou uma van com araras-canind\xE9s na estrada e denunciou \xE0
     pol\xEDcia ambiental. Elas foram resgatadas e soltas na natureza novamente!"
   casasAndadas: 1
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

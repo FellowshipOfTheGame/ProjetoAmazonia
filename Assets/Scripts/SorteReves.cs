@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.UI;
 
 public class SorteReves : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class SorteReves : MonoBehaviour
     [SerializeField] private AudioClip somSorte;
     [SerializeField] private AudioClip somReves;
     [SerializeField] private float volumeSom = 1.0f;
+    [SerializeField] private Image image;
 
     private Dado _dado;
     private GameManager _gameManager;
@@ -35,8 +37,10 @@ public class SorteReves : MonoBehaviour
         sorteRevesNeutroText.SetText(selectedSorteReves.GetEventTypeText());
         eventText.SetText(selectedSorteReves.texto);
         resultText.SetText(selectedSorteReves.GetResult());
-
-        AudioManager.Instance?.PlaySoundEffect(_numeroDeCasasAndar > 0 ? somSorte : somReves, volumeSom);
+        image.sprite = selectedSorteReves.sprite;
+        
+        if (AudioManager.Instance)
+            AudioManager.Instance.PlaySoundEffect(_numeroDeCasasAndar > 0 ? somSorte : somReves, volumeSom);
     }
     
     private void OnDisable()

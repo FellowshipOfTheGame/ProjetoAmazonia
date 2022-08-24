@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Em uma pesquisa pra montar uma maquete para a aula de Geografia voc\xEA
     descobriu que a Amaz\xF4nia tem uma \xE1rea demarcada como \"Amaz\xF4nia Legal\"."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

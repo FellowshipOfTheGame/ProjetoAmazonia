@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   texto: "Putz! Voc\xEA deu de cara com uma Pregui\xE7a."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}

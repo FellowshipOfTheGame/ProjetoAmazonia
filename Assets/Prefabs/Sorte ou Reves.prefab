@@ -500,6 +500,7 @@ MonoBehaviour:
   somSorte: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
   somReves: {fileID: 8300000, guid: 186c65beb995cea4abee192e85d4069c, type: 3}
   volumeSom: 1
+  image: {fileID: 6888375149365914564}
 --- !u!1 &6367744318554743019
 GameObject:
   m_ObjectHideFlags: 0

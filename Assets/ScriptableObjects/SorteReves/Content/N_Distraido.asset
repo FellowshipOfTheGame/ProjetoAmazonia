@@ -15,3 +15,4 @@ MonoBehaviour:
   texto: "Andando distra\xEDdo pela floresta amaz\xF4nica, voc\xEA esbarrou e pisou
     em uma colmeia de Abelhas Uru\xE7u, por sorte essas abelhas n\xE3o possuem ferr\xE3o."
   casasAndadas: 0
+  sprite: {fileID: 21300000, guid: c400b9b38d9d9214b96721ae974a3d19, type: 3}
