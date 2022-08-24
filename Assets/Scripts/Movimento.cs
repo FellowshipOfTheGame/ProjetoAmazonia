@@ -168,7 +168,7 @@ public class Movimento : MonoBehaviour
             case EstadoMinigame.PerdaTurno:
                 // Só deve funcionar para jogos com mais de um player
                 // Deve desativar quando só restar um player jogando
-                if(theGM.qtdPlayers != 1 || theGM.rank != theGM.qtdPlayers - 1){
+                if(theGM.qtdPlayers != 1 || theGM.rank != (theGM.qtdPlayers - 1)){
                     Debug.Log("Perda de turno");
                     minigameManager.ComecarPerdaTurno();
                     lastMinigame = EstadoMinigame.PerdaTurno;
