@@ -71,6 +71,7 @@ public class ParadaObrigatoria : MonoBehaviour
     private void OnDisable()
     {
         _videoPlayer.frame = 0;
+        _videoPlayer.url = "";
 
         AudioManager.Instance.IsPlayingVideo = false;
 
