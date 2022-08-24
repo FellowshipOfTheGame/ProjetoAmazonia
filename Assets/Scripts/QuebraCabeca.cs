@@ -81,6 +81,10 @@ public class QuebraCabeca : MonoBehaviour
         }
         
         _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
+
+        foreach (Peca peca in _pecas)
+            peca.indiceCorreto = peca.transform.GetSiblingIndex();
+
         FisherYatesShuffle(_pecasGameObjects);
     }
 
@@ -129,6 +133,9 @@ public class QuebraCabeca : MonoBehaviour
         {
             _gameManager.BonusMinigame(_player, _numeroDeCasasAndar);
         }
+
+        foreach (Peca peca in _pecas)
+            peca.posicaoCorreta = false;
     }
 
     private void OnDestroy()

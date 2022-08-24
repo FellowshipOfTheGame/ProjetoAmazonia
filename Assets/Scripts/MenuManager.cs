@@ -10,6 +10,7 @@ public class MenuManager : MonoBehaviour
     [SerializeField] private GameObject playersQuantityMenu;
     [SerializeField] private GameObject playersSelectionMenu;
     [SerializeField] private TMP_Text playersQuantityText;
+    [SerializeField] private MandatoryStops mandatoryStops;
 
     private SceneTransition _sceneTransition;
     private PlayersData _playersData;
@@ -21,6 +22,7 @@ public class MenuManager : MonoBehaviour
     {
         _sceneTransition = SceneTransition.instance;
         _playersData = PlayersData.instance;
+        mandatoryStops.ResetUsedFlags();
     }
     
     public void ExitGame()

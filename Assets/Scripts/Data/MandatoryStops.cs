@@ -24,13 +24,22 @@ public class MandatoryStops : ScriptableObject
 
         bool hasUnusedTopic = false;
         foreach (var topic in content)
+        {
             if (!topic.used)
+            {
                 hasUnusedTopic = true;
+                break;
+            }
+        }
         
+        if (!hasUnusedTopic)
+            foreach (var topic in content)
+                topic.used = false;
+
         do 
         {
             rand = Random.Range(0, content.Count);
-        } while (hasUnusedTopic && content[rand].used);
+        } while (content[rand].used);
 
         return content[rand];
     }
@@ -54,6 +63,7 @@ public class MandatoryStops : ScriptableObject
             }
         }
     }
+#endif
 
     [ContextMenu("Reset Used Flags")]
     public void ResetUsedFlags()
@@ -61,8 +71,9 @@ public class MandatoryStops : ScriptableObject
         foreach (var topic in content)
         {
             topic.used = false;
+#if UNITY_EDITOR
             EditorUtility.SetDirty(topic);
+#endif
         }
     }   
-#endif
 }
