@@ -4122,6 +4122,7 @@ MonoBehaviour:
   playersQuantityMenu: {fileID: 2126038740}
   playersSelectionMenu: {fileID: 1063793815}
   playersQuantityText: {fileID: 832554958}
+  mandatoryStops: {fileID: 11400000, guid: d25ec1e7fc7668b46b3c4ae2131f2c57, type: 2}
 --- !u!1 &1750171481 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 664518859887206584, guid: 0707eba1ef79e3740879ed9cb4ce2213, type: 3}

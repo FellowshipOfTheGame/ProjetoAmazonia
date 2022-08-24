@@ -57,6 +57,8 @@ public class ParadaObrigatoria : MonoBehaviour
         }
         
         _mandatoryStopTopic = mandatoryStops.GetRandomTopic();
+        _mandatoryStopTopic.used = true;
+
         decoration.SetActive(true);
         topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
