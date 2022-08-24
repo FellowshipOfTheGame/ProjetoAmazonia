@@ -24,6 +24,8 @@ public class ParadaObrigatoria : MonoBehaviour
     [SerializeField] private AudioClip somRespostaErrada;
     [SerializeField] private float volumeParadaObrigatoria = 1.0f;
     [SerializeField] private float volumeSomResposta = 1.0f;
+    [SerializeField] private GameObject decoration;
+    
     
     private MandatoryStopTopic _mandatoryStopTopic;
 
@@ -55,6 +57,7 @@ public class ParadaObrigatoria : MonoBehaviour
         }
         
         _mandatoryStopTopic = mandatoryStops.GetRandomTopic();
+        decoration.SetActive(true);
         topicText.SetText(_mandatoryStopTopic.title);
         continueButton.onClick.AddListener(ShowResults);
 
@@ -199,6 +202,7 @@ public class ParadaObrigatoria : MonoBehaviour
     private void ShowResults()
     {
         _resultados.gameObject.SetActive(true);
+        decoration.SetActive(false);
         _resultados.SetImage(_mandatoryStopTopic.image);
 
         _resultados.SetText(_isCorrect

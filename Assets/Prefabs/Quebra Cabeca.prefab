@@ -431,6 +431,7 @@ MonoBehaviour:
   somQuebraCabecaCorreto: {fileID: 8300000, guid: 674353fc8f2becc4e8a7ab60b3a03865, type: 3}
   somQuebraCabecaErrado: {fileID: 8300000, guid: 186c65beb995cea4abee192e85d4069c, type: 3}
   volumeQuebraCabecaFinal: 1
+  decoration: {fileID: 1496485363300067854}
 --- !u!1 &2526173803888416446
 GameObject:
   m_ObjectHideFlags: 0
