@@ -14,9 +14,14 @@ public class Dado : MonoBehaviour
     [SerializeField] private AudioClip somDado;
     [SerializeField] private float volumeDado = 1.0f;
     [SerializeField] Button diceButton;
+    private int[] _weights = new int[] {3,3,3,3,1,1};
+    private int _totalWeight;
+    private int _randWeightValue;
 
     private void Start() {
         diceButton.image.sprite = dado[0];
+        _totalWeight = 14;
+        _randWeightValue = 0;
     }
 
     public void DiceClick() {
@@ -30,6 +35,22 @@ public class Dado : MonoBehaviour
         }
     }
 
+    private int RandomWeightedChoice(){
+        
+        int i = 0;
+
+        _randWeightValue = Random.Range(1,_totalWeight);
+        for(i = 0; i < 6; i++){
+            if(_randWeightValue < _weights[i]){
+                return i;
+            }
+            _randWeightValue -= _weights[i];
+        }
+        
+        return i;
+
+    }
+
     private IEnumerator JogarDado(){
         
         if (AudioManager.Instance)
@@ -40,7 +61,7 @@ public class Dado : MonoBehaviour
         int faceDado = 0;
             
         for(int i = 0; i <= 20; i++){
-            faceDado = Random.Range(0,6);
+            faceDado = RandomWeightedChoice();
             diceButton.image.sprite = dado[faceDado];
             yield return new WaitForSeconds(0.05f);
         }
