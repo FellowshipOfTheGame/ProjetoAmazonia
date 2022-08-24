@@ -34,7 +34,6 @@ public class ParadaObrigatoria : MonoBehaviour
     private int _randomQuestion;
     private int _correctAnswerIndex;
     private int _wrongAnswerIndex;
-    private bool _isVideoFinished;
     private bool _isCorrect;
     private GameManager _gameManager;
     private Resultados _resultados;
@@ -66,21 +65,13 @@ public class ParadaObrigatoria : MonoBehaviour
         if (AudioManager.Instance)
             AudioManager.Instance.PlaySoundEffect(somParadaObrigatoria, volumeParadaObrigatoria);
         
-        _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
-        _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
-        _videoPlayer.EnableAudioTrack(0, true);
-        _videoPlayer.Prepare();
-        _videoPlayer.Play();
-
-        _isVideoFinished = false;
-        AudioManager.Instance.IsPlayingVideo = true;
+        StartCoroutine(PrepareAndPlayVideo());
     }
 
     private void OnDisable()
     {
         _videoPlayer.frame = 0;
 
-        _isVideoFinished = false;
         AudioManager.Instance.IsPlayingVideo = false;
 
         videoCanvas.SetActive(true);
@@ -110,15 +101,19 @@ public class ParadaObrigatoria : MonoBehaviour
         answerQuizButton.onClick.RemoveAllListeners();
     }
 
-    private void Update()
+    IEnumerator PrepareAndPlayVideo() 
     {
-        if ((ulong) _videoPlayer.frame == _videoPlayer.frameCount - 1 && !_isVideoFinished) // o video acabou
-        {
-            _isVideoFinished = true;
-            AudioManager.Instance.IsPlayingVideo = false;
-            
-            answerQuizButton.gameObject.SetActive(true);
+        _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
+        _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
+        _videoPlayer.EnableAudioTrack(0, true);
+        _videoPlayer.Prepare();
+        
+        while(!_videoPlayer.isPrepared) {
+            yield return null;
         }
+
+        _videoPlayer.Play();
+        AudioManager.Instance.IsPlayingVideo = true;
     }
 
     private void AnswerQuizButtonClick()
@@ -145,6 +140,8 @@ public class ParadaObrigatoria : MonoBehaviour
     
     private void EnableQuiz()
     {
+        AudioManager.Instance.IsPlayingVideo = false;
+
         _randomQuestion = Random.Range(0, _mandatoryStopTopic.questions.Count);
         questionText.text = _mandatoryStopTopic.questions[_randomQuestion].pergunta;
         
