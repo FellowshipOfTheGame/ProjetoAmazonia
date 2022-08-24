@@ -209,7 +209,9 @@ public class GameManager : MonoBehaviour
             movimento.bonus = true;
             movimento.bonusForManyPlayers = true;
             movimento.useShortcut = false;
-            movimento.qtdCasasAndar = movimento.remainingSteps + _bonusValueForManyPlayers;
+            if(_bonusValueForManyPlayers == 0){
+                movimento.qtdCasasAndar = _bonusValueForManyPlayers;
+            }else movimento.qtdCasasAndar = movimento.remainingSteps + _bonusValueForManyPlayers;
         }
     }
 
