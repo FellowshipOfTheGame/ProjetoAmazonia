@@ -105,8 +105,15 @@ public class ParadaObrigatoria : MonoBehaviour
     IEnumerator PrepareAndPlayVideo() 
     {
         _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
+
+        AudioSource videoAudioSource = AudioManager.Instance.GetSoundEffectSource();
+        videoAudioSource.volume = 1.0f * AudioManager.Instance.GetSoundEffectsVolume();
+        videoAudioSource.pitch = 1.0f;
+
         _videoPlayer.audioOutputMode = VideoAudioOutputMode.AudioSource;
         _videoPlayer.EnableAudioTrack(0, true);
+        _videoPlayer.SetTargetAudioSource(0, videoAudioSource);
+
         _videoPlayer.Prepare();
         
         while(!_videoPlayer.isPrepared) {

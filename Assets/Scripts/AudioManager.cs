@@ -137,9 +137,19 @@ public class AudioManager : MonoBehaviour
         if(!clip)
             return;
             
-        if(_soundEffectsSources[_currentSoundEffectSource].isPlaying)
+        AudioSource targetSource = GetSoundEffectSource();
+        targetSource.clip = clip;
+        targetSource.volume = volume * _soundEffectsVolume;
+        targetSource.pitch = pitch;
+        targetSource.Play();
+    }
+
+    public AudioSource GetSoundEffectSource()
+    {
+        AudioSource currentSource = _soundEffectsSources[_currentSoundEffectSource];
+        if(currentSource.isPlaying)
         {
-            _soundEffectsSources[_currentSoundEffectSource].Stop();
+            currentSource.Stop();
             Debug.LogWarning($"{this.GetType().Name}: Out of AudioSources! The oldest one will be overwritten! If you "
             + "experience audio clipping please increase _soundEffectSourceCount.");
 
@@ -147,12 +157,8 @@ public class AudioManager : MonoBehaviour
             // already finished) but we can't detect that without using a more complex system =(
         }
 
-        _soundEffectsSources[_currentSoundEffectSource].clip = clip;
-        _soundEffectsSources[_currentSoundEffectSource].volume = volume * _soundEffectsVolume;
-        _soundEffectsSources[_currentSoundEffectSource].pitch = pitch;
-        _soundEffectsSources[_currentSoundEffectSource].Play();
-
         _currentSoundEffectSource = (_currentSoundEffectSource + 1) % _soundEffectsSources.Length;
+        return currentSource;
     }
 
     private void InitializeMasterVolume()
