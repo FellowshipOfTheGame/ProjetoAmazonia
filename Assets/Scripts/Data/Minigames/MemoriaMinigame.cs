@@ -68,12 +68,12 @@ public class MemoriaMinigame : ScriptableObject
         string winnersText;
         if (winners.Count == 1)
         {
-            winnersText = $"jogador {(winners[0] + 1).ToString()}";
+            winnersText = $"{(winners[0] + 1).ToString()}";
             return String.Format(winMessage, winnersText, stepsToAdvance.ToString());
         }
         else 
         {
-            winnersText = "jogadores ";
+            winnersText = "";
             for (int i = 0; i < winners.Count; i++)
             {
                 if (i == 0)
