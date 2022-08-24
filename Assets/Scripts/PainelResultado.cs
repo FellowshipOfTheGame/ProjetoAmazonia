@@ -18,6 +18,10 @@ public class PainelResultado : MonoBehaviour
     }
 
     public void UpdateResultados(int[] ordemChegada, int[] personagensEscolhidos, int qtdPlayers){
+        
+        Debug.Log(ordemChegada);
+        Debug.Log(personagensEscolhidos);
+        
         for (int i = 0; i < 3; i++)
         {
             if (i >= qtdPlayers)
