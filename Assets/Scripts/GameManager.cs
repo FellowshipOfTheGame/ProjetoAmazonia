@@ -185,27 +185,10 @@ public class GameManager : MonoBehaviour
         map.interactable = true;
     }
 
-    public GameObject GetPlayer(int id)
-    {
-        switch (id)
-        {
-            case 0:
-                return _player1;   
-
-            case 1:
-                return _player2;   
-
-            case 2:
-                return _player3;   
-
-            default:
-                return null;
-        }
-    }
-
+    List<int> _playerListBonusForManyPlayers;
     public void BonusForManyPlayers(List<int> players, int bonus)
     {
-        //playerListBonusForManyPlayers = players;
+        _playerListBonusForManyPlayers = players;
         _bonusForManyPlayersIndex = -1;
         _bonusValueForManyPlayers = bonus;
         ContinueBonusForManyPlayers();
@@ -213,14 +196,15 @@ public class GameManager : MonoBehaviour
 
     public void ContinueBonusForManyPlayers()
     {
-        GameObject thisPlayer = GetPlayer(++_bonusForManyPlayersIndex);
+        _bonusForManyPlayersIndex++;
         
-        if (!thisPlayer)
+        if (_bonusForManyPlayersIndex >= _playerListBonusForManyPlayers.Count)
             ChangePlayer();
         else
         {
-            Movimento movimento = movimentoJogadores[_bonusForManyPlayersIndex];
-            cameraMove.SwitchCamera(_bonusForManyPlayersIndex);
+            int playerId = _playerListBonusForManyPlayers[_bonusForManyPlayersIndex];
+            Movimento movimento = movimentoJogadores[playerId];
+            cameraMove.SwitchCamera(playerId);
             movimento.paraFrente = _bonusValueForManyPlayers >= 0;
             movimento.bonus = true;
             movimento.bonusForManyPlayers = true;
