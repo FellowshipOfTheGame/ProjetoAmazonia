@@ -102,6 +102,7 @@ public class Movimento : MonoBehaviour
                             casaAtual = casaAtual.proxima;
                         }
 
+                        theGM.ChangeOrderInLayer();
                         qtdCasasAndar -= 1;
 
                     }else{

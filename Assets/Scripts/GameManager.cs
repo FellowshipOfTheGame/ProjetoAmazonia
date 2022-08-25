@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using Spriter2UnityDX;
 
 public class GameManager : MonoBehaviour
 {
@@ -37,6 +38,7 @@ public class GameManager : MonoBehaviour
     public int qtdPlayers;
 
     private PainelResultado _painelResultado;
+    [SerializeField] private static EntityRenderer[] _renderer;
 
     void Awake(){
         
@@ -67,6 +69,7 @@ public class GameManager : MonoBehaviour
         _ordemChegada = new int[qtdPlayers];
         _personagensEscolhidos = new int[qtdPlayers];
         movimentoJogadores = new Movimento[qtdPlayers];
+        _renderer = new EntityRenderer[qtdPlayers];
 
         for(int i = 0; i < qtdPlayers; i++){
 
@@ -97,6 +100,8 @@ public class GameManager : MonoBehaviour
                     movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
                     movimentoJogadores[i].andar = false;
                     movimentoJogadores[i].offset = Vector3.zero;
+                    _renderer[i] = _player1.GetComponent<EntityRenderer>();
+                    _renderer[i].SortingOrder = 2;
                     cameraMove.p1Cam.Follow = _player1.transform;
                     break;
                 case 1:
@@ -106,6 +111,8 @@ public class GameManager : MonoBehaviour
                     movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
                     movimentoJogadores[i].andar = false;
                     movimentoJogadores[i].offset = new Vector3(0.7f, 0, 0);
+                    _renderer[i] = _player2.GetComponent<EntityRenderer>();
+                    _renderer[i].SortingOrder = 3;
                     cameraMove.p2Cam.Follow = _player2.transform;
                     break;
                 case 2:
@@ -115,6 +122,8 @@ public class GameManager : MonoBehaviour
                     movimentoJogadores[i].casaAtual = _partida[i].GetComponent<Casa>();
                     movimentoJogadores[i].andar = false;
                     movimentoJogadores[i].offset = new Vector3(-0.7f, 0, 0);
+                    _renderer[i] = _player3.GetComponent<EntityRenderer>();
+                    _renderer[i].SortingOrder = 1;
                     cameraMove.p3Cam.Follow = _player3.transform;
                     break;
                 default:
@@ -269,6 +278,14 @@ public class GameManager : MonoBehaviour
 
         if(rank == qtdPlayers){
             FimDeJogo(_ordemChegada);
+        }
+    }
+
+    public void ChangeOrderInLayer(){
+        if(player == 1){
+            _renderer[1].SortingOrder = movimentoJogadores[1].casaAtual.GetComponent<Casa>().p2ORDER;
+        }else if(player == 2){
+            _renderer[2].SortingOrder = movimentoJogadores[2].casaAtual.GetComponent<Casa>().p3ORDER;
         }
     }
 }
