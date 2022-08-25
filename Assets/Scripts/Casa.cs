@@ -31,7 +31,14 @@ public class Casa : MonoBehaviour
     public HashSet<Movimento> playersWhoWereStopped = new HashSet<Movimento>();
     private bool _graminha;
 
+    [Space(5)]
+
+    [Header("Order in layer dos players")]
+    public int p2ORDER;
+    public int p3ORDER;
+
     SpriteRenderer _spriteRenderer;
+
     private void Awake() 
     {
         _spriteRenderer = GetComponent<SpriteRenderer>();
