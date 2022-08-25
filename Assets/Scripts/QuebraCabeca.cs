@@ -85,13 +85,17 @@ public class QuebraCabeca : MonoBehaviour
         _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
 
         foreach (Peca peca in _pecas)
-            peca.indiceCorreto = peca.transform.GetSiblingIndex();
+        {
+            var pecaTransform = peca.transform;
+            peca.indiceCorreto = GetSiblingIndex(pecaTransform, pecaTransform.parent);//peca.transform.GetSiblingIndex();
+        }
 
         FisherYatesShuffle(_pecasGameObjects);
     }
 
     private void FixedUpdate()
     {
+        /*
         foreach (var peca in _pecas)
         {
             if (peca.indiceCorreto == peca.indiceAtual &&
@@ -103,7 +107,7 @@ public class QuebraCabeca : MonoBehaviour
             {
                 peca.posicaoCorreta = false;
             }   
-        }
+        }*/
         
         VerificarAcerto();
 
@@ -157,7 +161,13 @@ public class QuebraCabeca : MonoBehaviour
         for (int i = 0; i < _pecas.Length; i++)
         {
             _pecas[i].posicaoCorreta = false;
-            _pecas[i].transform.SetSiblingIndex(_pecas.Length - 1 - i);
+            string pecaName = _pecas[i].gameObject.name;
+            int pecaIndex = pecaName[pecaName.Length - 1] - '0';
+            _pecas[i].transform.SetSiblingIndex(pecaIndex);
+            _pecas[i].indiceCorreto = pecaIndex;
+            //_pecas[i].transform.SetSiblingIndex(_pecas.Length - 1 - i);
+            //_pecas[i].indiceCorreto = _pecas.Length - 1 - i;
+            _pecas[i].transform.rotation = Quaternion.identity;
         }
     }
 
@@ -204,7 +214,7 @@ public class QuebraCabeca : MonoBehaviour
         }
 
         //print(_pecasCorretas.ToString());
-        print(_pecasCorretas);
+        print($"Pecas corretas: {_pecasCorretas.ToString()}");
         if (_pecasCorretas != _pecas.Length) return;
 
         _pararTempo = true;
@@ -293,5 +303,16 @@ public class QuebraCabeca : MonoBehaviour
         //print($"Depois: { raycasts.Count.ToString() }");
 
         return raycasts.Count > 1 ? raycasts[1].gameObject.transform.GetSiblingIndex() : -1;
+    }
+    
+    private int GetSiblingIndex(Transform child, Transform parent)
+    {
+        for (int i = 0; i < parent.childCount; i++)
+        {
+            if (child == parent.GetChild(i))
+                return i;
+        }
+        Debug.LogWarning("Child doesn't belong to this parent.");
+        return -1;
     }
 }
