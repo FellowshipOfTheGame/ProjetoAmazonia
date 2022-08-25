@@ -1390,14 +1390,15 @@ MonoBehaviour:
     de Som e Implementa\xE7\xE3o de \xC1udio:\nLuis Eduardo Rozante de Freitas Pereira\n\n\nAlguns\r
     efeitos sonoros foram obtidos de freesound.org\ne est\xE3o licenciados sob CC0
     1.0\n\n\nM\xFAsica:\nJayro Boy Neto\n\n\nPesquisa e Conte\xFAdo:\nNayara Fagundes
-    Domingos Souza\nL\xEDgia Souza Lima Silveira da Mota\nAndr\xE9 Seixas Lopes Pereira\nTayn\xE1
-    de Araujo Brito\nSafira Pataro Sampaio da Silva\nJuliana Zimbres de Moura\nAna
-    Paula Florentino\nKaylainne do Ros\xE1rio Trindade\nClarissa Nunes de Oliveira\nGleison
-    Silva de Moraes\nMurilo Lopes de Jesus\nLucas Henrique Ribeiro Duarte\n\n\nProdu\xE7\xE3o:\nHenrique
-    Matarazo Camillo\n\n\nApoio:\nInstituto de Ci\xEAncias Matem\xE1ticas e de Computa\xE7\xE3o
-    - USP (ICMC - USP)\r\nFunda\xE7\xE3o de Amparo \xE0 Pesquisa do Estado de S\xE3o
-    Paulo  (FAPESP)\r\nPr\xF3-reitoria de Extens\xE3o Universit\xE1ria Unesp (PROEX)\r\nPr\xF3-reit\xF3ria
-    de Pesquisa Unesp (PROPe)"
+    Domingos Souza\nAndr\xE9 Seixas Lopes Pereira\nTayn\xE1 de Araujo Brito\nSafira
+    Pataro Sampaio da Silva\nJuliana Zimbres de Moura\nAna Paula Florentino\nKaylainne
+    do Ros\xE1rio Trindade\nClarissa Nunes de Oliveira\nGleison Silva de Moraes\nMurilo
+    Lopes de Jesus\nLucas Henrique Ribeiro Duarte\nL\xEDgia Souza Lima Silveira da
+    Mota\n\n\nProdu\xE7\xE3o:\nHenrique Matarazo Camillo\n\n\nApoio:\nInstituto de
+    Ci\xEAncias Matem\xE1ticas e de Computa\xE7\xE3o - USP (ICMC - USP)\r\nFunda\xE7\xE3o
+    de Amparo \xE0 Pesquisa do Estado de S\xE3o Paulo  (FAPESP)\r\nPr\xF3-reitoria
+    de Extens\xE3o Universit\xE1ria Unesp (PROEX)\r\nPr\xF3-reit\xF3ria de Pesquisa
+    Unesp (PROPe)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
   m_sharedMaterial: {fileID: -8506692868060091269, guid: 291f32ceb9bdc4d458a698c23eab4baa, type: 2}
