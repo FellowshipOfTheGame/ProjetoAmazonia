@@ -17,32 +17,49 @@ public class Peca : MonoBehaviour
     public int indiceAtual;
     public int indiceCorreto;
     public bool posicaoCorreta;
-    
+
+    private Peca _outraPeca;
     private Transform _gridLayoutGroupTransform;
+    private Transform _pecaTransform;
     private GridLayoutGroup _gridLayoutGroup;
     private Camera _mainCamera;
     private Vector3 _mousePos;
     private RectTransform _pecaRectTransform;
-    //private RectTransform _gridLayoutGroupRectTransform;
     private bool _isDragging;
 
     private void Awake()
     {
-        // indiceCorreto  = transform.GetSiblingIndex();
         _mainCamera = Camera.main;
         _pecaRectTransform = GetComponent<RectTransform>();
-        _gridLayoutGroupTransform = transform.parent;
+        _pecaTransform = transform;
+        _gridLayoutGroupTransform = _pecaTransform.parent;
         _gridLayoutGroup = _gridLayoutGroupTransform.GetComponent<GridLayoutGroup>();
-        //_gridLayoutGroupRectTransform = _gridLayoutGroupTransform.gameObject.GetComponent<RectTransform>();
     }
 
     private void OnEnable()
     {
-        //Transform transform1 = transform;
         indiceAtual = transform.GetSiblingIndex();
-        //posicaoCorreta = indiceAtual == indiceCorreto && Mathf.Abs(transform1.rotation.eulerAngles.z) <= 0.01f;
-        //if (posicaoCorreta)
-         //   QuebraCabeca._pecasCorretas++;
+    }
+
+    private void FixedUpdate()
+    {
+        /*
+        print($"Indice correto: {indiceCorreto.ToString()}");
+        print($"Indice atual: {indiceAtual.ToString()}");
+        print($"Rotacao: {Mathf.Abs(transform.rotation.eulerAngles.z).ToString()}");
+        string pecaName = gameObject.name;
+        int pecaIndex = pecaName[pecaName.Length - 1] - '0';
+        print($"PECA INDEX CERTO REAL: {pecaIndex.ToString()}");*/
+        
+        if (indiceCorreto == indiceAtual &&
+            Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f)
+        {
+            posicaoCorreta = true;
+        }
+        else
+        {
+            posicaoCorreta = false;
+        }
     }
 
     public void ClickDown()
@@ -97,6 +114,10 @@ public class Peca : MonoBehaviour
             if (indexDestiny != -1)
             {
                 SwapPieces?.Invoke(indiceAtual, indexDestiny);
+                var auxiliar = indiceAtual;
+                indiceAtual = indexDestiny;
+                _outraPeca = transform.parent.GetChild(auxiliar).GetComponent<Peca>();
+                _outraPeca.indiceAtual = auxiliar;
             }
             else
             {

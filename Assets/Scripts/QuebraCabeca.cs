@@ -78,20 +78,26 @@ public class QuebraCabeca : MonoBehaviour
 
         for (int i = 0 ; i < _pecas.Length; i++)
         {
-            _pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[_pecas.Length - i -1];
+            //_pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[_pecas.Length - i -1];
+            _pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[i];
+            _pecas[i].indiceCorreto = i;
+            _pecas[i].indiceAtual = i;
         }
-        
-        
-        _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
 
+        _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
+        /*
         foreach (Peca peca in _pecas)
-            peca.indiceCorreto = peca.transform.GetSiblingIndex();
+        {
+            var pecaTransform = peca.transform;
+            //peca.indiceCorreto = GetSiblingIndex(pecaTransform, pecaTransform.parent);//peca.transform.GetSiblingIndex();
+        }*/
 
         FisherYatesShuffle(_pecasGameObjects);
     }
 
     private void FixedUpdate()
     {
+        /*
         foreach (var peca in _pecas)
         {
             if (peca.indiceCorreto == peca.indiceAtual &&
@@ -103,7 +109,7 @@ public class QuebraCabeca : MonoBehaviour
             {
                 peca.posicaoCorreta = false;
             }   
-        }
+        }*/
         
         VerificarAcerto();
 
@@ -157,7 +163,13 @@ public class QuebraCabeca : MonoBehaviour
         for (int i = 0; i < _pecas.Length; i++)
         {
             _pecas[i].posicaoCorreta = false;
-            _pecas[i].transform.SetSiblingIndex(_pecas.Length - 1 - i);
+            string pecaName = _pecas[i].gameObject.name;
+            int pecaIndex = pecaName[pecaName.Length - 1] - '0';
+            _pecas[i].transform.SetSiblingIndex(pecaIndex);
+            //_pecas[i].indiceCorreto = pecaIndex;
+            //_pecas[i].transform.SetSiblingIndex(_pecas.Length - 1 - i);
+            //_pecas[i].indiceCorreto = _pecas.Length - 1 - i;
+            _pecas[i].transform.rotation = Quaternion.identity;
         }
     }
 
@@ -173,38 +185,14 @@ public class QuebraCabeca : MonoBehaviour
 
     private void VerificarAcerto()
     {
-        //print($"{peca.name}: Indice Atual: {peca.indiceAtual.ToString()} Indice Correto: {peca.indiceCorreto.ToString()}");
-
-        //print($"{peca.indiceCorreto == peca.indiceAtual} && { Mathf.Abs(peca.gameObject.transform.rotation.z) <= Mathf.Epsilon }");
-        //print($"abs: {Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z)} sem abs: {peca.gameObject.transform.rotation.eulerAngles.z}");
-        /*
-        if (peca.indiceCorreto == peca.indiceAtual &&
-            Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z) <= 0.01f)
-        {
-            if (!peca.posicaoCorreta)
-            {
-                _pecasCorretas++;
-                peca.posicaoCorreta = true;
-            }
-        }
-        else
-        {
-            if (peca.posicaoCorreta)
-            {
-                _pecasCorretas--;
-                peca.posicaoCorreta = false;
-            }
-        }*/
-
         _pecasCorretas = 0;
         foreach (var peca in _pecas)
         {
             if (peca.posicaoCorreta)
                 _pecasCorretas++;
         }
-
-        //print(_pecasCorretas.ToString());
-        print(_pecasCorretas);
+        
+        //print($"Pecas corretas: {_pecasCorretas.ToString()}");
         if (_pecasCorretas != _pecas.Length) return;
 
         _pararTempo = true;
@@ -249,6 +237,8 @@ public class QuebraCabeca : MonoBehaviour
             array[r].transform.SetSiblingIndex(i);
             transformI.SetSiblingIndex(r);
             _pecasRectTransforms[i].rotation = Quaternion.Euler(0f, 0f, rotations[randomRotationIndex]);
+            _pecas[i].indiceAtual = r;
+            _pecas[r].indiceAtual = i;
         }
 
         randomRotationIndex = Random.Range(0, rotations.Length);
@@ -260,16 +250,9 @@ public class QuebraCabeca : MonoBehaviour
         Transform transformChild = transform.GetChild(0);
         Transform transformB = transformChild.GetChild(indexB);
         Transform transformA = transformChild.GetChild(indexA);
-        Peca pecaA = transformA.GetComponent<Peca>();
-        Peca pecaB = transformB.GetComponent<Peca>();
 
-        pecaA.indiceAtual = indexB;
-        pecaB.indiceAtual = indexA;
-        
         transformA.SetSiblingIndex(indexB);
         transformB.SetSiblingIndex(indexA);
-        
-        VerificarAcerto();
     }
 
     private int VerifyPieceOverMouseDrag(Vector3 pecaPosition)
@@ -279,18 +262,18 @@ public class QuebraCabeca : MonoBehaviour
         List<RaycastResult> raycasts = new List<RaycastResult>();
         currentEventSystem.RaycastAll(pointerEventData, raycasts);
         
-        //print($"Antes: { raycasts.Count.ToString() }");
+        print($"Antes: { raycasts.Count.ToString() }");
         
         for (int i = 0; i < raycasts.Count; i++)
         {
-            if (!raycasts[i].gameObject.CompareTag("Peca"))
+            if (raycasts[i].gameObject.layer != LayerMask.NameToLayer("Peca"))
             {
                 raycasts.Remove(raycasts[i]);
                 i--;
             }
         }
 
-        //print($"Depois: { raycasts.Count.ToString() }");
+        print($"Depois: { raycasts.Count.ToString() }");
 
         return raycasts.Count > 1 ? raycasts[1].gameObject.transform.GetSiblingIndex() : -1;
     }
