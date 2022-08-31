@@ -30,7 +30,7 @@ GameObject:
   - component: {fileID: 2526173803625317889}
   - component: {fileID: 2526173803625317891}
   - component: {fileID: 2526173803625317890}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 0
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -51,10 +51,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 108.17499, y: -108.17499}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173803625317894
 CanvasRenderer:
@@ -111,7 +111,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803625317890
 MonoBehaviour:
@@ -187,7 +186,7 @@ GameObject:
   - component: {fileID: 2526173803870565599}
   - component: {fileID: 2526173803870565598}
   - component: {fileID: 2526173803870565593}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 1
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -208,10 +207,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 323.175, y: -108.17499}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173803870565596
 CanvasRenderer:
@@ -268,7 +267,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803870565593
 MonoBehaviour:
@@ -349,7 +347,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2526173803884108734
 RectTransform:
   m_ObjectHideFlags: 0
@@ -445,7 +443,7 @@ GameObject:
   - component: {fileID: 2526173803888416418}
   - component: {fileID: 2526173803888416445}
   - component: {fileID: 2526173803888416444}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 4
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -466,10 +464,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 323.175, y: -323.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173803888416419
 CanvasRenderer:
@@ -526,7 +524,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803888416444
 MonoBehaviour:
@@ -602,7 +599,7 @@ GameObject:
   - component: {fileID: 2526173803894851145}
   - component: {fileID: 2526173803894851144}
   - component: {fileID: 2526173803894851147}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 3
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -623,10 +620,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 108.17499, y: -323.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173803894851150
 CanvasRenderer:
@@ -683,7 +680,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803894851147
 MonoBehaviour:
@@ -828,7 +824,7 @@ GameObject:
   - component: {fileID: 2526173804067858498}
   - component: {fileID: 2526173804067858525}
   - component: {fileID: 2526173804067858524}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 7
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -849,10 +845,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 323.175, y: -538.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173804067858499
 CanvasRenderer:
@@ -909,7 +905,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804067858524
 MonoBehaviour:
@@ -985,7 +980,7 @@ GameObject:
   - component: {fileID: 2526173804448076640}
   - component: {fileID: 2526173804448076643}
   - component: {fileID: 2526173804448076642}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 5
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -1006,10 +1001,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 538.175, y: -323.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173804448076641
 CanvasRenderer:
@@ -1066,7 +1061,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804448076642
 MonoBehaviour:
@@ -1142,7 +1136,7 @@ GameObject:
   - component: {fileID: 2526173804535980389}
   - component: {fileID: 2526173804535980388}
   - component: {fileID: 2526173804535980391}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 2
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -1163,10 +1157,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 538.175, y: -108.17499}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173804535980394
 CanvasRenderer:
@@ -1223,7 +1217,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804535980391
 MonoBehaviour:
@@ -1299,7 +1292,7 @@ GameObject:
   - component: {fileID: 2526173804643004922}
   - component: {fileID: 2526173804643004917}
   - component: {fileID: 2526173804643004916}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 6
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -1320,10 +1313,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 108.17499, y: -538.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173804643004923
 CanvasRenderer:
@@ -1380,7 +1373,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804643004916
 MonoBehaviour:
@@ -1590,7 +1582,7 @@ GameObject:
   - component: {fileID: 2526173804950459684}
   - component: {fileID: 2526173804950459687}
   - component: {fileID: 2526173804950459686}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Peca 8
   m_TagString: Peca
   m_Icon: {fileID: 0}
@@ -1611,10 +1603,10 @@ RectTransform:
   m_Father: {fileID: 2526173804000039246}
   m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 538.175, y: -538.175}
-  m_SizeDelta: {x: 215, y: 215}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2526173804950459685
 CanvasRenderer:
@@ -1671,7 +1663,6 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
-  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804950459686
 MonoBehaviour:
@@ -2201,7 +2192,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1380459089528152112, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1380459089528152112, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2209,7 +2200,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2241610347080049188, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2241610347080049188, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2217,7 +2208,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2879997322665809928, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2879997322665809928, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2225,7 +2216,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3129409478509244793, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3129409478509244793, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2237,7 +2228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4589375359694916015, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4589375359694916015, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2245,7 +2236,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5779382832309260553, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5779382832309260553, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2257,7 +2248,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6738939999357571825, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6738939999357571825, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2265,7 +2256,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7750493126676691110, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7750493126676691110, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2273,7 +2264,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7923625772109836661, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7923625772109836661, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder
@@ -2281,7 +2272,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9203644158359092694, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9203644158359092694, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
       propertyPath: m_SortingOrder

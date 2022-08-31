@@ -17,43 +17,39 @@ public class Peca : MonoBehaviour
     public int indiceAtual;
     public int indiceCorreto;
     public bool posicaoCorreta;
-    
+
+    private Peca _outraPeca;
     private Transform _gridLayoutGroupTransform;
+    private Transform _pecaTransform;
     private GridLayoutGroup _gridLayoutGroup;
     private Camera _mainCamera;
     private Vector3 _mousePos;
     private RectTransform _pecaRectTransform;
-    //private RectTransform _gridLayoutGroupRectTransform;
     private bool _isDragging;
 
     private void Awake()
     {
-        // indiceCorreto  = transform.GetSiblingIndex();
         _mainCamera = Camera.main;
         _pecaRectTransform = GetComponent<RectTransform>();
-        _gridLayoutGroupTransform = transform.parent;
+        _pecaTransform = transform;
+        _gridLayoutGroupTransform = _pecaTransform.parent;
         _gridLayoutGroup = _gridLayoutGroupTransform.GetComponent<GridLayoutGroup>();
-        //_gridLayoutGroupRectTransform = _gridLayoutGroupTransform.gameObject.GetComponent<RectTransform>();
     }
 
     private void OnEnable()
     {
-        //Transform transform1 = transform;
-        //var transform1 = transform;
-        //indiceAtual = GetSiblingIndex(transform1, transform1.parent);
-        //posicaoCorreta = indiceAtual == indiceCorreto && Mathf.Abs(transform1.rotation.eulerAngles.z) <= 0.01f;
-        //if (posicaoCorreta)
-        //   QuebraCabeca._pecasCorretas++;
+        indiceAtual = transform.GetSiblingIndex();
     }
 
     private void FixedUpdate()
     {
+        /*
         print($"Indice correto: {indiceCorreto.ToString()}");
         print($"Indice atual: {indiceAtual.ToString()}");
         print($"Rotacao: {Mathf.Abs(transform.rotation.eulerAngles.z).ToString()}");
         string pecaName = gameObject.name;
         int pecaIndex = pecaName[pecaName.Length - 1] - '0';
-        print($"PECA INDEX CERTO REAL: {pecaIndex.ToString()}");
+        print($"PECA INDEX CERTO REAL: {pecaIndex.ToString()}");*/
         
         if (indiceCorreto == indiceAtual &&
             Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f)
@@ -85,8 +81,7 @@ public class Peca : MonoBehaviour
         if (!_isDragging)
         {
             _isDragging = true;
-            var transform1 = transform;
-            indiceAtual = GetSiblingIndex(transform1, transform1.parent);
+            indiceAtual = transform.GetSiblingIndex();
             _gridLayoutGroup.enabled = false;
             //print($"variavel indice click drag {_indice}");
             transform.SetSiblingIndex(8);
@@ -119,6 +114,10 @@ public class Peca : MonoBehaviour
             if (indexDestiny != -1)
             {
                 SwapPieces?.Invoke(indiceAtual, indexDestiny);
+                var auxiliar = indiceAtual;
+                indiceAtual = indexDestiny;
+                _outraPeca = transform.parent.GetChild(auxiliar).GetComponent<Peca>();
+                _outraPeca.indiceAtual = auxiliar;
             }
             else
             {
@@ -136,15 +135,5 @@ public class Peca : MonoBehaviour
         }
         
         _gridLayoutGroup.enabled = true;
-    }
-    private int GetSiblingIndex(Transform child, Transform parent)
-    {
-        for (int i = 0; i < parent.childCount; i++)
-        {
-            if (child == parent.GetChild(i))
-                return i;
-        }
-        Debug.LogWarning("Child doesn't belong to this parent.");
-        return -1;
     }
 }
