@@ -3751,7 +3751,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   speed: 60
   rectTransform: {fileID: 1585555390}
-  upperLimitPosition: 2400
+  upperLimitPosition: 4700
   resetYPosition: -260
 --- !u!1 &1611541219
 GameObject:
@@ -4549,7 +4549,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1817750612
 RectTransform:
   m_ObjectHideFlags: 0

@@ -1374,61 +1374,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 104291628}
   m_CullTransparentMesh: 1
---- !u!1 &125397001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 125397002}
-  - component: {fileID: 125397003}
-  m_Layer: 0
-  m_Name: Casa 8
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &125397002
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125397001}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.7, y: -3.97, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 11
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &125397003
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 125397001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 205278765}
-  proxima: {fileID: 1580891872}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &132220302
 GameObject:
   m_ObjectHideFlags: 0
@@ -1556,7 +1501,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 6
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &152928948
 MonoBehaviour:
@@ -1814,61 +1759,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7513813347794776680, guid: f7ad0afc59ea6aa498207f5998e4798d, type: 3}
   m_PrefabInstance: {fileID: 205083771}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &205278763
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 205278764}
-  - component: {fileID: 205278765}
-  m_Layer: 0
-  m_Name: Casa 7
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &205278764
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 205278763}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -10.33, y: -2.7, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 10
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &205278765
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 205278763}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 546340521}
-  proxima: {fileID: 125397003}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &219945409
 GameObject:
   m_ObjectHideFlags: 0
@@ -1933,7 +1823,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &220198122
 PrefabInstance:
@@ -2573,61 +2463,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &328150455
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 328150456}
-  - component: {fileID: 328150457}
-  m_Layer: 0
-  m_Name: Casa 20
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &328150456
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 328150455}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.66, y: -1.82, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 26
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &328150457
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 328150455}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 769113688}
-  proxima: {fileID: 1896341922}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &347796565
 GameObject:
   m_ObjectHideFlags: 0
@@ -3308,61 +3143,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &445207101
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 445207102}
-  - component: {fileID: 445207103}
-  m_Layer: 0
-  m_Name: Casa 22
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &445207102
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445207101}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.23, y: 0.61, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 28
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &445207103
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445207101}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1896341922}
-  proxima: {fileID: 989507045}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 2
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &458488300
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4109,61 +3889,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5758979805507823367, guid: 97f58d665ae47024485471fa361548df, type: 3}
   m_PrefabInstance: {fileID: 524981764}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &546340519
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 546340520}
-  - component: {fileID: 546340521}
-  m_Layer: 0
-  m_Name: Casa 6
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &546340520
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 546340519}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.96, y: -1.02, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 9
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &546340521
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 546340519}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 658869214}
-  proxima: {fileID: 205278765}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &564603692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4439,116 +4164,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &622672935
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 622672936}
-  - component: {fileID: 622672937}
-  m_Layer: 0
-  m_Name: Casa 2
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &622672936
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 622672935}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -12.34, y: 4.44, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 4
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &622672937
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 622672935}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 767327122}
-  proxima: {fileID: 934709532}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &658869212
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 658869213}
-  - component: {fileID: 658869214}
-  m_Layer: 0
-  m_Name: Casa 5
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &658869213
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 658869212}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.798, y: 0.564, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 7
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &658869214
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 658869212}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1131540397}
-  proxima: {fileID: 546340521}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &660484585
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4772,11 +4387,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 1575
+      value: 2020.96
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 876
+      value: 1136.58
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4808,11 +4423,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -24
+      value: -28
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -51
       objectReference: {fileID: 0}
     - target: {fileID: 8558101587302363372, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -4829,6 +4444,14 @@ PrefabInstance:
     - target: {fileID: 8558101587302363375, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
       propertyPath: m_Name
       value: Curiosidades
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558101587302363375, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8558101587571152485, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -317
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b8073afcc78ea6a4fb6b567c1e907b10, type: 3}
@@ -4902,7 +4525,7 @@ Transform:
   m_Children:
   - {fileID: 278162585}
   m_Father: {fileID: 0}
-  m_RootOrder: 8
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &694151097
 PrefabInstance:
@@ -5011,61 +4634,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3741198297167045470, guid: 319757c6679569445b9f095679a026ca, type: 3}
   m_PrefabInstance: {fileID: 694151097}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &699744866
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 699744867}
-  - component: {fileID: 699744868}
-  m_Layer: 0
-  m_Name: Casa 10
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &699744867
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 699744866}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.29, y: -6.38, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 14
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &699744868
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 699744866}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1580891872}
-  proxima: {fileID: 1093926130}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &703585966
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5482,116 +5050,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &767327120
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 767327121}
-  - component: {fileID: 767327122}
-  m_Layer: 0
-  m_Name: Casa 1
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &767327121
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 767327120}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11, y: 6.42, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &767327122
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 767327120}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1246099919}
-  proxima: {fileID: 622672937}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 1
-  atalho: {fileID: 934709532}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &769113686
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 769113687}
-  - component: {fileID: 769113688}
-  m_Layer: 0
-  m_Name: Casa 19
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &769113687
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 769113686}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.4, y: -3.02, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 25
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &769113688
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 769113686}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 945650717}
-  proxima: {fileID: 328150457}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 1
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &779829590
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6245,7 +5703,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1395331545369533593, guid: 3909a4b9135de804690121438edbbf26, type: 3}
       propertyPath: m_RootOrder
-      value: 16
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 1395331545369533593, guid: 3909a4b9135de804690121438edbbf26, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6355,61 +5813,6 @@ MonoBehaviour:
   usedSpriteGraminha: {fileID: 0}
   p2ORDER: 3
   p3ORDER: 1
---- !u!1 &907259542
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 907259543}
-  - component: {fileID: 907259544}
-  m_Layer: 0
-  m_Name: Casa 27
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &907259543
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 907259542}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.43, y: 7.06, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 33
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &907259544
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 907259542}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1244765555}
-  proxima: {fileID: 1201857498}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 8
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &928388439
 GameObject:
   m_ObjectHideFlags: 0
@@ -6485,116 +5888,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 928388439}
   m_CullTransparentMesh: 1
---- !u!1 &934709530
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 934709531}
-  - component: {fileID: 934709532}
-  m_Layer: 0
-  m_Name: Casa 3
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &934709531
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 934709530}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.385, y: 3.685, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 5
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &934709532
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 934709530}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 622672937}
-  proxima: {fileID: 1131540397}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &945650715
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 945650716}
-  - component: {fileID: 945650717}
-  m_Layer: 0
-  m_Name: Casa 18
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &945650716
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945650715}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.46, y: -4.54, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 24
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &945650717
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 945650715}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1363763557}
-  proxima: {fileID: 769113688}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 6
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &948889018
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6688,61 +5981,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4415207757803112487, guid: 00ecbcdf2b4d1ca42a8a5db2c4e16387, type: 3}
   m_PrefabInstance: {fileID: 948889018}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &960494052
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 960494053}
-  - component: {fileID: 960494054}
-  m_Layer: 0
-  m_Name: Casa 13
-  m_TagString: Untagged
-  m_Icon: {fileID: 3306451490063965843, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &960494053
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 960494052}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.78, y: -11.13, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 18
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &960494054
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 960494052}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1370717039}
-  proxima: {fileID: 1656720882}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 1
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &960736993
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6836,116 +6074,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4415207757803112487, guid: 00ecbcdf2b4d1ca42a8a5db2c4e16387, type: 3}
   m_PrefabInstance: {fileID: 960736993}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &967593831
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 967593832}
-  - component: {fileID: 967593833}
-  m_Layer: 0
-  m_Name: Atalho 2B
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &967593832
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 967593831}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.75, y: -7.29, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 21
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &967593833
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 967593831}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1919555850}
-  proxima: {fileID: 2021859444}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 8
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &974457466
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 974457467}
-  - component: {fileID: 974457468}
-  m_Layer: 0
-  m_Name: "In\xEDcio P3"
-  m_TagString: Partida
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &974457467
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 974457466}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6, y: 7.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 2
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &974457468
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 974457466}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 0}
-  proxima: {fileID: 767327122}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &975538845
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7039,61 +6167,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7513813347794776680, guid: f7ad0afc59ea6aa498207f5998e4798d, type: 3}
   m_PrefabInstance: {fileID: 975538845}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &989507043
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 989507044}
-  - component: {fileID: 989507045}
-  m_Layer: 0
-  m_Name: Casa 23
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &989507044
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 989507043}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.77, y: 1.99, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 29
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &989507045
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 989507043}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 445207103}
-  proxima: {fileID: 1918852950}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 2
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &998135880
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7265,7 +6338,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
       propertyPath: m_RootOrder
-      value: 14
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 2315525799721246088, guid: 321fa87ae3c1e38439b078e0e2313080, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7393,7 +6466,7 @@ Transform:
   m_LocalScale: {x: 0.4944346, y: 0.4944346, z: 0.4944346}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 17
+  m_RootOrder: 16
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!224 &1027107711 stripped
 RectTransform:
@@ -8003,182 +7076,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5828879732536249140, guid: a22cadb78d7914e47a427be5f2ac4ac2, type: 3}
   m_PrefabInstance: {fileID: 1071092786}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1093926128
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1093926129}
-  - component: {fileID: 1093926130}
-  m_Layer: 0
-  m_Name: Casa 11
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1093926129
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1093926128}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.421, y: -7.689, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 15
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1093926130
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1093926128}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 699744868}
-  proxima: {fileID: 1370717039}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 1
-  atalho: {fileID: 1919555850}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1100062322
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1100062323}
-  m_Layer: 0
-  m_Name: Casas_teste
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1100062323
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1100062322}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children:
-  - {fileID: 1279175275}
-  - {fileID: 1246099918}
-  - {fileID: 974457467}
-  - {fileID: 767327121}
-  - {fileID: 622672936}
-  - {fileID: 934709531}
-  - {fileID: 1131540396}
-  - {fileID: 658869213}
-  - {fileID: 1553913285}
-  - {fileID: 546340520}
-  - {fileID: 205278764}
-  - {fileID: 125397002}
-  - {fileID: 1422974162}
-  - {fileID: 1580891871}
-  - {fileID: 699744867}
-  - {fileID: 1093926129}
-  - {fileID: 1370717038}
-  - {fileID: 1919555849}
-  - {fileID: 960494053}
-  - {fileID: 1656720881}
-  - {fileID: 1100218744}
-  - {fileID: 967593832}
-  - {fileID: 2021859443}
-  - {fileID: 1363763556}
-  - {fileID: 945650716}
-  - {fileID: 769113687}
-  - {fileID: 328150456}
-  - {fileID: 1896341921}
-  - {fileID: 445207102}
-  - {fileID: 989507044}
-  - {fileID: 1918852949}
-  - {fileID: 1180882093}
-  - {fileID: 1244765554}
-  - {fileID: 907259543}
-  - {fileID: 1201857497}
-  - {fileID: 1654895198}
-  m_Father: {fileID: 0}
-  m_RootOrder: 3
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1100218743
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1100218744}
-  - component: {fileID: 1100218745}
-  m_Layer: 0
-  m_Name: Casa 15
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1100218744
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1100218743}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 9.19, y: -9.66, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 20
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1100218745
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1100218743}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1656720882}
-  proxima: {fileID: 2021859444}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 2
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &1111555116
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8337,118 +7234,8 @@ Transform:
   m_Children:
   - {fileID: 896405450}
   m_Father: {fileID: 0}
-  m_RootOrder: 9
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1131540395
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1131540396}
-  - component: {fileID: 1131540397}
-  m_Layer: 0
-  m_Name: Casa 4
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1131540396
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1131540395}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.57, y: 2.15, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 6
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1131540397
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1131540395}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 934709532}
-  proxima: {fileID: 658869214}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 1
-  atalho: {fileID: 1553913286}
-  tipoDaCasa: 9
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1180882092
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1180882093}
-  - component: {fileID: 1180882094}
-  m_Layer: 0
-  m_Name: Casa 25
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1180882093
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1180882092}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.84, y: 5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 31
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1180882094
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1180882092}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1918852950}
-  proxima: {fileID: 1244765555}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1198042987
 GameObject:
   m_ObjectHideFlags: 3
@@ -8543,61 +7330,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1 &1201857496
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1201857497}
-  - component: {fileID: 1201857498}
-  m_Layer: 0
-  m_Name: Casa 28
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1201857497
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1201857496}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.15, y: 8.58, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 34
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1201857498
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1201857496}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 907259544}
-  proxima: {fileID: 1654895199}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 6
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1235375814
 GameObject:
   m_ObjectHideFlags: 0
@@ -8730,116 +7462,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1235375814}
   m_CullTransparentMesh: 1
---- !u!1 &1244765553
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1244765554}
-  - component: {fileID: 1244765555}
-  m_Layer: 0
-  m_Name: Casa 26
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1244765554
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1244765553}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.94, y: 5.71, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 32
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1244765555
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1244765553}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1180882094}
-  proxima: {fileID: 907259544}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1246099917
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1246099918}
-  - component: {fileID: 1246099919}
-  m_Layer: 0
-  m_Name: "In\xEDcio P2"
-  m_TagString: Partida
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1246099918
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1246099917}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8, y: 8, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 1
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1246099919
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1246099917}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 0}
-  proxima: {fileID: 767327122}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &1250753043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9016,61 +7638,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1268940521}
   m_CullTransparentMesh: 1
---- !u!1 &1279175274
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1279175275}
-  - component: {fileID: 1279175276}
-  m_Layer: 0
-  m_Name: "In\xEDcio P1"
-  m_TagString: Partida
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1279175275
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1279175274}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -10, y: 7.7, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 0
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1279175276
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1279175274}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 0}
-  proxima: {fileID: 767327122}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1299769747
 GameObject:
   m_ObjectHideFlags: 0
@@ -9150,7 +7717,7 @@ Transform:
   - {fileID: 1053049783}
   - {fileID: 905957984}
   m_Father: {fileID: 0}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1299769749
 MonoBehaviour:
@@ -9460,116 +8027,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3494058971197936086, guid: b2c1274b740bbfa4faa3362c9ea2ee60, type: 3}
   m_PrefabInstance: {fileID: 1361359862}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1363763555
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1363763556}
-  - component: {fileID: 1363763557}
-  m_Layer: 0
-  m_Name: Casa 17
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1363763556
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1363763555}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.51, y: -5.98, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 23
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1363763557
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1363763555}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 2021859444}
-  proxima: {fileID: 945650717}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 1
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1370717037
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1370717038}
-  - component: {fileID: 1370717039}
-  m_Layer: 0
-  m_Name: Casa 12
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1370717038
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1370717037}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.06, y: -9.68, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 16
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1370717039
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1370717037}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1093926130}
-  proxima: {fileID: 960494054}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 6
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &1381507959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9663,61 +8120,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 553417896653266401, guid: f8c167f944a32f6428733b053f535299, type: 3}
   m_PrefabInstance: {fileID: 1381507959}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1422974161
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1422974162}
-  - component: {fileID: 1422974163}
-  m_Layer: 0
-  m_Name: Atalho 2A
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1422974162
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1422974161}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.83, y: -1.93, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 12
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1422974163
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1422974161}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1553913286}
-  proxima: {fileID: 1580891872}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 6
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1427126985
 GameObject:
   m_ObjectHideFlags: 0
@@ -10089,7 +8491,7 @@ Transform:
   m_Children:
   - {fileID: 2034883779}
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1530983162
 PrefabInstance:
@@ -10466,61 +8868,6 @@ Transform:
   m_Father: {fileID: 1852608607}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1553913284
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1553913285}
-  - component: {fileID: 1553913286}
-  m_Layer: 0
-  m_Name: Atalho 1A
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1553913285
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1553913284}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.8, y: -0.21, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 8
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1553913286
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1553913284}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1131540397}
-  proxima: {fileID: 1422974163}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 3
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1574462201
 GameObject:
   m_ObjectHideFlags: 0
@@ -10748,61 +9095,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 553417896653266401, guid: f8c167f944a32f6428733b053f535299, type: 3}
   m_PrefabInstance: {fileID: 1576321760}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1580891870
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1580891871}
-  - component: {fileID: 1580891872}
-  m_Layer: 0
-  m_Name: Casa 9
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1580891871
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1580891870}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.02, y: -4.92, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 13
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1580891872
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1580891870}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 125397003}
-  proxima: {fileID: 699744868}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 1
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &1593253979
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11064,118 +9356,8 @@ Transform:
   m_Children:
   - {fileID: 1198042988}
   m_Father: {fileID: 0}
-  m_RootOrder: 7
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1654895197
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1654895198}
-  - component: {fileID: 1654895199}
-  m_Layer: 0
-  m_Name: Chegada
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1654895198
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1654895197}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.25, y: 10.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 35
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1654895199
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1654895197}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1201857498}
-  proxima: {fileID: 0}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1656720880
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1656720881}
-  - component: {fileID: 1656720882}
-  m_Layer: 0
-  m_Name: Casa 14
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1656720881
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1656720880}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.77, y: -11.15, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 19
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1656720882
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1656720880}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 960494054}
-  proxima: {fileID: 1100218745}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1001 &1672939257
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11479,7 +9661,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1732951836
 PrefabInstance:
@@ -11847,7 +10029,7 @@ Transform:
   m_Children:
   - {fileID: 1551042552}
   m_Father: {fileID: 0}
-  m_RootOrder: 18
+  m_RootOrder: 17
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1852608608
 MonoBehaviour:
@@ -12050,61 +10232,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4347004725525220516, guid: 71506681db1d9914a8827c0f46911d2e, type: 3}
   m_PrefabInstance: {fileID: 1895095553}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1896341920
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1896341921}
-  - component: {fileID: 1896341922}
-  m_Layer: 0
-  m_Name: Casa 21
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1896341921
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1896341920}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.26, y: -0.48, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 27
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1896341922
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1896341920}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 328150457}
-  proxima: {fileID: 445207103}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1898349331
 GameObject:
   m_ObjectHideFlags: 0
@@ -12236,116 +10363,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 654627335931175020, guid: 1d888c6dab3e38b41ab2ff2cc87bce57, type: 3}
   m_PrefabInstance: {fileID: 1912604180}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1918852948
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1918852949}
-  - component: {fileID: 1918852950}
-  m_Layer: 0
-  m_Name: Casa 24
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1918852949
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918852948}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 13.9, y: 3.65, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 30
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1918852950
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918852948}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 989507045}
-  proxima: {fileID: 1180882094}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
---- !u!1 &1919555848
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1919555849}
-  - component: {fileID: 1919555850}
-  m_Layer: 0
-  m_Name: Atalho 1B
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1919555849
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1919555848}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.18, y: -7.38, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 17
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1919555850
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1919555848}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 0}
-  proxima: {fileID: 0}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 5
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &1922636647
 GameObject:
   m_ObjectHideFlags: 0
@@ -12463,7 +10480,7 @@ RectTransform:
   - {fileID: 1048783062}
   - {fileID: 9097055866189480212}
   m_Father: {fileID: 0}
-  m_RootOrder: 11
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -12874,61 +10891,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2013011209}
   m_CullTransparentMesh: 1
---- !u!1 &2021859442
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2021859443}
-  - component: {fileID: 2021859444}
-  m_Layer: 0
-  m_Name: Casa 16
-  m_TagString: Untagged
-  m_Icon: {fileID: -5442936267250999957, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2021859443
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2021859442}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.66, y: -7.59, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_Children: []
-  m_Father: {fileID: 1100062323}
-  m_RootOrder: 22
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2021859444
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2021859442}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a07e87c7b4992c4eb3aaa998099589c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  anterior: {fileID: 1100218745}
-  proxima: {fileID: 1363763557}
-  spriteComGraminha: {fileID: 0}
-  spriteSemGraminha: {fileID: 0}
-  onWater: 0
-  bifurcacao: 0
-  atalho: {fileID: 0}
-  tipoDaCasa: 0
-  usedSprite: {fileID: 0}
-  usedSpriteGraminha: {fileID: 0}
-  p2ORDER: 0
-  p3ORDER: 0
 --- !u!1 &2025200908
 GameObject:
   m_ObjectHideFlags: 0
@@ -13436,7 +11398,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 13
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2118015593
 GameObject:
@@ -13712,7 +11674,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5790497093281383890, guid: 1db2bd2c7771388408074f7bd5c61a7a, type: 3}
       propertyPath: m_RootOrder
-      value: 15
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 5790497093281383890, guid: 1db2bd2c7771388408074f7bd5c61a7a, type: 3}
       propertyPath: m_LocalPosition.x
