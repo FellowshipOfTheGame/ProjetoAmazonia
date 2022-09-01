@@ -3050,11 +3050,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7513813347794776681, guid: f7ad0afc59ea6aa498207f5998e4798d, type: 3}
       propertyPath: p2ORDER
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7513813347794776681, guid: f7ad0afc59ea6aa498207f5998e4798d, type: 3}
       propertyPath: p3ORDER
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7513813347794776681, guid: f7ad0afc59ea6aa498207f5998e4798d, type: 3}
       propertyPath: proxima
