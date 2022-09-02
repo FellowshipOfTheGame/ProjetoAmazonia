@@ -3751,7 +3751,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   speed: 60
   rectTransform: {fileID: 1585555390}
-  upperLimitPosition: 4700
+  upperLimitPosition: 5000
   resetYPosition: -260
 --- !u!1 &1611541219
 GameObject:
@@ -3787,7 +3787,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -2622}
+  m_AnchoredPosition: {x: 0, y: -2994}
   m_SizeDelta: {x: 1619.3591, y: 262.1174}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1677577094
@@ -4549,7 +4549,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1817750612
 RectTransform:
   m_ObjectHideFlags: 0
