@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Cacau
   photo: {fileID: 21300000, guid: 04a988efb02c49945801d89bf6432e3f, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -6928454114559449128, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 1325677509994380669, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 7785351759682726670, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 3637421218395302045, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 7099450947608216702, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: -3819213372756031739, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 5460929765450531401, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: -1890276809549409727, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}
+  - {fileID: 6722347893740770573, guid: 221c84a1f1cbf4349b002cb2b214ee65, type: 3}

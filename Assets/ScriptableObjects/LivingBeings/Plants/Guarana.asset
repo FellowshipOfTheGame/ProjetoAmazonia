@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Guaran\xE1"
   photo: {fileID: 21300000, guid: ffa85ee17645b46469d067b0cebbb7d3, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: 2569131981458056701, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: -4793983056729208298, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: 5283159851689583473, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: 7917710024622243032, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: -7082772549317379595, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: -5240575957669264261, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: 5563735127180903138, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: -3735646615249765932, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}
+  - {fileID: -7437096207300021009, guid: bfbe09e3c1b83594da14b437cf19148e, type: 3}

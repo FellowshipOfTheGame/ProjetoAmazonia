@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Araruta
   photo: {fileID: 21300000, guid: f0757ec71191e554cad982ceca49d867, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: 9144420714500198245, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -3358896539980480387, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -9146071842167427057, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -6147415886356481588, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -8635648532980148435, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: 4256540190119232576, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: 6131203923122967685, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -1687550094603015634, guid: a8014a3dc811ae24c908be9a11025610, type: 3}
+  - {fileID: -8352550743375632997, guid: a8014a3dc811ae24c908be9a11025610, type: 3}

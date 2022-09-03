@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Sama\xFAma"
   photo: {fileID: 21300000, guid: 97c9d5e2c52d44c49a0179e478d04a80, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -2039675983225562524, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 5194037367945628123, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 5872627933971626236, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 5856873916435985755, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 6493643883510006833, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 6430316189375050297, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: -6518375503253117026, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 8637382197597054942, guid: 962accc947947c64cac212dec0b9616a, type: 3}
+  - {fileID: 8884167487120353805, guid: 962accc947947c64cac212dec0b9616a, type: 3}

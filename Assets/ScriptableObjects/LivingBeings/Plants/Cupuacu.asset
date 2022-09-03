@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Cupua\xE7\xFA"
   photo: {fileID: 21300000, guid: 1eeea241b2db9b749830c83f8574184c, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -4494936282255233182, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: 2712441825736283651, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: -8887019080229477088, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: -3159970412811018245, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: -2222378336229884265, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: 2300191413939571143, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: -1442416251454841794, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: -3037392189049083766, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}
+  - {fileID: 2530216895974993708, guid: a4ab4b726c2eca84aa093683ff4679b0, type: 3}

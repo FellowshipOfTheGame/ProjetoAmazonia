@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Emba\xFAba"
   photo: {fileID: 21300000, guid: 47085520642ab5e4e982cb40329dfcca, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -4356355167924193491, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 5376261132604837398, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 845615645614894797, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 3938603614038975350, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: -6623179172811239535, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 7741110421221318132, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: -732025444634742293, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 8113723280110285971, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}
+  - {fileID: 4120701269034999106, guid: cfc77c1f59e7b6b4a9e733e95e10ae1c, type: 3}

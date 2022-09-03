@@ -93,6 +93,11 @@ public class QuebraCabeca : MonoBehaviour
         }*/
 
         FisherYatesShuffle(_pecasGameObjects);
+
+        for (int i = 0; i < _pecas.Length; i++)
+        { 
+            _pecas[i].indiceAtual = _pecasGameObjects[i].transform.GetSiblingIndex();
+        }
     }
 
     private void FixedUpdate()

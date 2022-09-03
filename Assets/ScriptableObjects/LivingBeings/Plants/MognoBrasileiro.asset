@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Mogno Brasileiro
   photo: {fileID: 21300000, guid: d64d8b79df3d1df4ebea1aad7a2291e2, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: 8860257977313002294, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: -6150513418824604580, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: 7103163791724011082, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: -6241152616293647546, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: -8948377661326282713, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: 7174329020309267446, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: -1880391577766352586, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: 4548353477716642501, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}
+  - {fileID: -2240246991197084824, guid: 3b352891f97d4514db73ffd4d9bf34f5, type: 3}

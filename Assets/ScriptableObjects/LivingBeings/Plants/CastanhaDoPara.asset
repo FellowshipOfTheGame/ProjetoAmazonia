@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Castanha\u2011do\u2011par\xE1"
   photo: {fileID: 21300000, guid: cc84a5110e72a2146a725bf5eddae213, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -307267071077913839, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: 2964580614290908297, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: 2306641581907038684, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: -8121793955441861607, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: -5041065960618987775, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: 6422807738625769770, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: -1645179164005801337, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: -964293963657674277, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
+  - {fileID: -616626231796250444, guid: 7746b854f72e30642a972b0d024cbd1d, type: 3}
