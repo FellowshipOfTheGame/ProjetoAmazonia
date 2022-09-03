@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Andiroba
   photo: {fileID: 21300000, guid: 9916492258df0dd4e9e8d478b76f8417, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -5478192594937682728, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: -4753460069998585906, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: 8492581879156499885, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: 6771170792643906506, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: -6826712917382455461, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: -8201817033386419316, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: 5422995370397124828, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: -1649978676474470581, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}
+  - {fileID: -358440681531525997, guid: 6f41e4565b87c6843a8cb3b2e969ea32, type: 3}

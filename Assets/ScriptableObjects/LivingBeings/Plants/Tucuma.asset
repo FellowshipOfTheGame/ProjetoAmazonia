@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Tucum\xE3"
   photo: {fileID: 21300000, guid: d52944446562c50418e464a004e80af4, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -8318568685832489693, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 7401927701269128696, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: -177860798398245105, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 8151875443420190335, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 4500641094845764920, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 689755919889485061, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: -9211152067961946030, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 3428993884887451647, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}
+  - {fileID: 1496323771213305049, guid: 4e07155c8afdf84468a3bdf0607a15d8, type: 3}

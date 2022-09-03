@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: "Vit\xF3ria\u2011r\xE9gia"
   photo: {fileID: 21300000, guid: 32a56e495ddd62f4eab6c1d679341c31, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: -9201648224627057807, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: -6975831361218637898, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: -7848218337827719628, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: 5450670747565106215, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: 7339294344661823526, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: 1394905318215909728, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: 6501593563235932327, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: 7824237209132606298, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}
+  - {fileID: -7280437909936579500, guid: 5c8a3a7605ce1f244a63fe2e9dfa8372, type: 3}

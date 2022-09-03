@@ -14,3 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   name: Urucum
   photo: {fileID: 21300000, guid: 11ba84efc403a4a4b90bb73a97faee8a, type: 3}
+  puzzlePhotoPieces:
+  - {fileID: 8859279770382870400, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: -1946070829770029206, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: 2749948904324780381, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: -2380905075556000360, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: 2053854530551042750, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: 5967320984683577123, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: -7533982965594697893, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: 6381523742256344347, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
+  - {fileID: 1713305740148721895, guid: a4c3b9fb10d0fca4fb422fc7bab365ab, type: 3}
