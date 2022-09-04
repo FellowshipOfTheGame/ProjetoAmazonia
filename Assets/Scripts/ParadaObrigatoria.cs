@@ -70,8 +70,8 @@ public class ParadaObrigatoria : MonoBehaviour
 
     private void OnDisable()
     {
+        _videoPlayer.Stop();
         _videoPlayer.frame = 0;
-        _videoPlayer.url = "";
 
         AudioManager.Instance.IsPlayingVideo = false;
 
@@ -105,7 +105,8 @@ public class ParadaObrigatoria : MonoBehaviour
     IEnumerator PrepareAndPlayVideo() 
     {
         _videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, _mandatoryStopTopic.videoName);
-
+        if (!AudioManager.Instance) yield break;
+        
         AudioSource videoAudioSource = AudioManager.Instance.GetSoundEffectSource();
         videoAudioSource.volume = 1.0f * AudioManager.Instance.GetSoundEffectsVolume();
         videoAudioSource.pitch = 1.0f;
@@ -148,7 +149,8 @@ public class ParadaObrigatoria : MonoBehaviour
     
     private void EnableQuiz()
     {
-        AudioManager.Instance.IsPlayingVideo = false;
+        if (AudioManager.Instance)
+            AudioManager.Instance.IsPlayingVideo = false;
 
         _randomQuestion = Random.Range(0, _mandatoryStopTopic.questions.Count);
         questionText.text = _mandatoryStopTopic.questions[_randomQuestion].pergunta;
