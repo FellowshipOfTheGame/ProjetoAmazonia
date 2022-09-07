@@ -43,14 +43,6 @@ public class Peca : MonoBehaviour
 
     private void FixedUpdate()
     {
-        /*
-        print($"Indice correto: {indiceCorreto.ToString()}");
-        print($"Indice atual: {indiceAtual.ToString()}");
-        print($"Rotacao: {Mathf.Abs(transform.rotation.eulerAngles.z).ToString()}");
-        string pecaName = gameObject.name;
-        int pecaIndex = pecaName[pecaName.Length - 1] - '0';
-        print($"PECA INDEX CERTO REAL: {pecaIndex.ToString()}");*/
-        
         if (indiceCorreto == indiceAtual &&
             Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f)
         {

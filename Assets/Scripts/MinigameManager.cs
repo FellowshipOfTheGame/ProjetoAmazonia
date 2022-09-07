@@ -38,6 +38,7 @@ public class MinigameManager : MonoBehaviour
         _paradaObrigatoria = FindObjectOfType<ParadaObrigatoria>(true);
         _perdaTurno = FindObjectOfType<PerdaTurno>(true);
         _curiosidades = FindObjectOfType<Curiosidades>(true);
+        Input.multiTouchEnabled = false;
     }
 
     public void StartCurrentMinigame()
