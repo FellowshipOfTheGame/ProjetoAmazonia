@@ -120,9 +120,13 @@ public class AudioManager : MonoBehaviour
         }
 
         _backgroundMusicSource.Stop();
-        StopCoroutine(_backgroundMusicHandler);
+        if(_backgroundMusicHandler != null) 
+        {
+            StopCoroutine(_backgroundMusicHandler);
+        }
 
-        if(this.backgroundMusic != null) {
+        if(this.backgroundMusic != null) 
+        {
             _backgroundMusicHandler = StartCoroutine(HandleBackgroundMusic());
         }
     }

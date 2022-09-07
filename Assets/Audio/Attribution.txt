@@ -11,4 +11,5 @@ prototipo_amazonico_musica Jayro Boy
 prototipo_amazonico_2 Jayro Boy
 prototipo_amazonico_2_transition Jayro Boy (edited)
 gameplayloop_amazonico Jayro Boy
+menu_amazonico Jayro Boy
 jungle_ambience: https://freesound.org/people/kajoo/sounds/628939/ [628939__kajoo__sound-of-jungle] (edited)

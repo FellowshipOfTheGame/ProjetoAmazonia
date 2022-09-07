@@ -40,6 +40,8 @@ public class GameManager : MonoBehaviour
     private PainelResultado _painelResultado;
     [SerializeField] private static EntityRenderer[] _renderer;
 
+    [SerializeField] private BGMData gameplayBGM;
+
     void Awake(){
         
         cameraMove = FindObjectOfType<CameraMove>();
@@ -60,6 +62,7 @@ public class GameManager : MonoBehaviour
         
         StartCoroutine(ShowDice());
 
+        AudioManager.Instance.SetBackgroundMusic(gameplayBGM);
     }
 
    
