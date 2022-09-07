@@ -101,7 +101,6 @@ MonoBehaviour:
   maxTime: 10
   eventAnimations:
   - ABRIR BOCA SONO
-  - NADANDO
   - IDLE OLHANDO CAMERA
 --- !u!1 &2964674057656600223
 GameObject:
@@ -121,7 +120,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2964674057656600222
 RectTransform:
   m_ObjectHideFlags: 0
@@ -679,7 +678,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 763952130173916133, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 763952130173916133, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -687,7 +686,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2585361511622023568, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2585361511622023568, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -695,7 +694,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4122230162257899161, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4122230162257899161, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -703,7 +702,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4292263577848869404, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4292263577848869404, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -711,7 +710,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4518569350866857974, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4518569350866857974, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -723,7 +722,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6056191336360836491, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6056191336360836491, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -787,7 +786,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7662714726385183438, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7662714726385183438, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -795,7 +794,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7817920411364661637, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7817920411364661637, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -803,7 +802,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8345305269002403206, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8345305269002403206, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
@@ -811,7 +810,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8861271374527300726, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8861271374527300726, guid: bf17d62867666624e9db4a6589ac9f0b, type: 3}
       propertyPath: m_SortingOrder
