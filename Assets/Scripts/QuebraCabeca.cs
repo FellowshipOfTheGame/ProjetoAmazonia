@@ -14,10 +14,9 @@ public class QuebraCabeca : MonoBehaviour
     [SerializeField] private AudioClip somQuebraCabecaCorreto;
     [SerializeField] private AudioClip somQuebraCabecaErrado;
     [SerializeField] private float volumeQuebraCabecaFinal = 1.0f;
-
-
-    public static bool ganhou;
     
+    public static bool ganhou;
+
     private Peca[] _pecas;
     private GameObject[] _pecasGameObjects;
     private Image[] _pecasImages;
@@ -29,7 +28,7 @@ public class QuebraCabeca : MonoBehaviour
     [SerializeField] GameObject decoration;
 
     private int _numeroDeCasasAndar;
-    public static int _pecasCorretas;
+    private int _pecasCorretas;
     private int _player;
     private float _tempoRestante;
     private bool _pararTempo;
@@ -136,7 +135,7 @@ public class QuebraCabeca : MonoBehaviour
         
         if (win)
         {
-            Debug.Log($"Jogador { _player.ToString() } ganhou!", this);
+            //Debug.Log($"Jogador { _player.ToString() } ganhou!", this);
             _resultados.SetText(quebraCabecaMinigame.GetWinMessage(_player + 1));
             
             if (AudioManager.Instance)
@@ -144,8 +143,8 @@ public class QuebraCabeca : MonoBehaviour
         }
         else
         {
-            Debug.Log("Jogador perdeu", this);
-            Debug.Log(quebraCabecaMinigame.GetLoseMessage());
+            //Debug.Log("Jogador perdeu", this);
+            //Debug.Log(quebraCabecaMinigame.GetLoseMessage());
             _resultados.SetText(quebraCabecaMinigame.GetLoseMessage());
             
             if (AudioManager.Instance)
@@ -267,7 +266,7 @@ public class QuebraCabeca : MonoBehaviour
         List<RaycastResult> raycasts = new List<RaycastResult>();
         currentEventSystem.RaycastAll(pointerEventData, raycasts);
         
-        print($"Antes: { raycasts.Count.ToString() }");
+        //print($"Antes: { raycasts.Count.ToString() }");
         
         for (int i = 0; i < raycasts.Count; i++)
         {
@@ -278,7 +277,7 @@ public class QuebraCabeca : MonoBehaviour
             }
         }
 
-        print($"Depois: { raycasts.Count.ToString() }");
+        //print($"Depois: { raycasts.Count.ToString() }");
 
         return raycasts.Count > 1 ? raycasts[1].gameObject.transform.GetSiblingIndex() : -1;
     }

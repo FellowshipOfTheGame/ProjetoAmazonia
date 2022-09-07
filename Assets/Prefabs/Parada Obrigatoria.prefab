@@ -1017,24 +1017,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &3494058972109805134
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3214739134728799554}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  animator: {fileID: 0}
-  minTime: 5
-  maxTime: 10
-  eventAnimations:
-  - ABRIR ASAS CERTO
-  - IDLE OLHAR PARA CAMERA
 --- !u!1 &3494058970641645515
 GameObject:
   m_ObjectHideFlags: 0
@@ -1592,7 +1574,7 @@ VideoPlayer:
   m_TargetMaterialRenderer: {fileID: 0}
   m_TargetMaterialProperty: _MainTex
   m_RenderMode: 2
-  m_AspectRatio: 0
+  m_AspectRatio: 2
   m_DataSource: 1
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
@@ -3017,3 +2999,21 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2922826825510444305, guid: 80c7857608c25e34a92670850097dc85, type: 3}
   m_PrefabInstance: {fileID: 1472883437215530113}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3494058972109805134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3214739134728799554}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  minTime: 5
+  maxTime: 10
+  eventAnimations:
+  - ABRIR ASAS CERTO
+  - IDLE OLHAR PARA CAMERA

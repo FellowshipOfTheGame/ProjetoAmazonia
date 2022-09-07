@@ -44,7 +44,12 @@ public class ParadaObrigatoria : MonoBehaviour
         _gameManager = FindObjectOfType<GameManager>();
         _resultados = FindObjectOfType<Resultados>(true);
         _videoPlayer = GetComponentInChildren<VideoPlayer>();
-        _videoPlayer.aspectRatio = VideoAspectRatio.NoScaling;
+        
+        if (Application.platform == RuntimePlatform.WebGLPlayer)
+        {
+            _videoPlayer.aspectRatio = VideoAspectRatio.NoScaling;
+        }
+        
         answerQuizButton.onClick.AddListener(AnswerQuizButtonClick);
         AwakeQuiz();
     }
