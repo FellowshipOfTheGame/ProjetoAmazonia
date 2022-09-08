@@ -478,6 +478,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sorte ou Reves
       objectReference: {fileID: 0}
+    - target: {fileID: 6367744318504795197, guid: a1d78ec17998f1248a5363fbea4a3f87, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6367744318504795198, guid: a1d78ec17998f1248a5363fbea4a3f87, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

@@ -444,7 +444,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4124237553823697274, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 331.08002
+      value: 331.08008
       objectReference: {fileID: 0}
     - target: {fileID: 8468817683261757491, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -453,6 +453,10 @@ PrefabInstance:
     - target: {fileID: 8468817683407068938, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
       propertyPath: m_Name
       value: Tela de Resultados
+      objectReference: {fileID: 0}
+    - target: {fileID: 8468817683407068938, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8468817683407068939, guid: 9599fefc7d1a64d4ab9256da6367a45c, type: 3}
       propertyPath: m_Pivot.x
