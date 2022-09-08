@@ -8,6 +8,8 @@ public class AnimalAnimation : MonoBehaviour
 
 
     [SerializeField] string[] eventAnimations;
+    
+    private int lastAnimation;
 
     private void Awake() 
     {
@@ -22,16 +24,22 @@ public class AnimalAnimation : MonoBehaviour
 
     private IEnumerator PlayEventAnimation()
     {
-        if (eventAnimations.Length == 0)
-            yield break;
+        while (true)
+        {
+            if (eventAnimations.Length == 0)
+                yield break;
 
-        float waitTime = Random.Range(minTime, maxTime);
-        yield return new WaitForSeconds(waitTime);
+            float waitTime = Random.Range(minTime, maxTime);
+            yield return new WaitForSeconds(waitTime);
 
-        int animation = Random.Range(0, eventAnimations.Length);
-        animator.Play(eventAnimations[animation]);
-
-        StartCoroutine(PlayEventAnimation());
+            int animation = Random.Range(0, eventAnimations.Length);
+            
+            if (animation == lastAnimation)
+                animation = (animation + 1) % eventAnimations.Length;
+            
+            animator.Play(eventAnimations[animation]);
+            lastAnimation = animation;
+        }
     }
 
 
@@ -39,5 +47,4 @@ public class AnimalAnimation : MonoBehaviour
     {
         StopAllCoroutines();    
     }
-
 }

@@ -542,22 +542,6 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 584495213}
     m_Modifications:
-    - target: {fileID: 7967009515858982146, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009515858982146, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009515858982146, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009515858982146, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 7967009516311879584, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -645,38 +629,6 @@ PrefabInstance:
     - target: {fileID: 7967009516311879591, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
       propertyPath: m_Name
       value: Pedagio da Onca Quiz
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516639035627, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516639035627, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516639035627, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516639035627, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516686894908, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516686894908, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516686894908, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7967009516686894908, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 60eb25c182e8e8749b738f7814cb6fed, type: 3}

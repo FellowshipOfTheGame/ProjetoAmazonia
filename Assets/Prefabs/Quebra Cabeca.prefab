@@ -1,22 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &6060226255321437518
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1496485363300067854}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  animator: {fileID: 7268278053778335745}
-  minTime: 5
-  maxTime: 10
-  eventAnimations:
-  - IDLE OLHAR CAMERA
 --- !u!1 &2526173803625317916
 GameObject:
   m_ObjectHideFlags: 0
@@ -111,6 +94,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803625317890
 MonoBehaviour:
@@ -267,6 +251,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803870565593
 MonoBehaviour:
@@ -524,6 +509,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803888416444
 MonoBehaviour:
@@ -680,6 +666,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173803894851147
 MonoBehaviour:
@@ -905,6 +892,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804067858524
 MonoBehaviour:
@@ -1061,6 +1049,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804448076642
 MonoBehaviour:
@@ -1217,6 +1206,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804535980391
 MonoBehaviour:
@@ -1373,6 +1363,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804643004916
 MonoBehaviour:
@@ -1663,6 +1654,7 @@ MonoBehaviour:
   somRodarPeca: {fileID: 8300000, guid: 81157a8b01b1a514b8f4e84dfb52f529, type: 3}
   volumeRodarPeca: 0.2
   indiceAtual: 0
+  indiceCorreto: 0
   posicaoCorreta: 0
 --- !u!114 &2526173804950459686
 MonoBehaviour:
@@ -2295,3 +2287,21 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 2657453496268872611, guid: ba00b72a99cdf9b4b9c00e1e4b8d2b80, type: 3}
   m_PrefabInstance: {fileID: 4629479971297981346}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6060226255321437518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1496485363300067854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 166bc0493d4579743b37c1c193e0b630, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animator: {fileID: 7268278053778335745}
+  minTime: 5
+  maxTime: 10
+  eventAnimations:
+  - IDLE OLHAR CAMERA
+  - IDLE APONTANDO
