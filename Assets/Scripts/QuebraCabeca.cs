@@ -34,7 +34,7 @@ public class QuebraCabeca : MonoBehaviour
     private bool _pararTempo;
     private bool _showResults;
 
-    void Awake()
+    private void Awake()
     {
         _pecas = FindObjectsOfType<Peca>();
         _dado = FindObjectOfType<Dado>(true);
@@ -77,19 +77,12 @@ public class QuebraCabeca : MonoBehaviour
 
         for (int i = 0 ; i < _pecas.Length; i++)
         {
-            //_pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[_pecas.Length - i -1];
             _pecasImages[i].sprite = quebraCabecaMinigame.selectedLivingBeing.puzzlePhotoPieces[i];
             _pecas[i].indiceCorreto = i;
             _pecas[i].indiceAtual = i;
         }
 
         _tempoRestante = quebraCabecaMinigame.timeLimitInSeconds;
-        /*
-        foreach (Peca peca in _pecas)
-        {
-            var pecaTransform = peca.transform;
-            //peca.indiceCorreto = GetSiblingIndex(pecaTransform, pecaTransform.parent);//peca.transform.GetSiblingIndex();
-        }*/
 
         FisherYatesShuffle(_pecasGameObjects);
 
@@ -101,20 +94,6 @@ public class QuebraCabeca : MonoBehaviour
 
     private void FixedUpdate()
     {
-        /*
-        foreach (var peca in _pecas)
-        {
-            if (peca.indiceCorreto == peca.indiceAtual &&
-                Mathf.Abs(peca.gameObject.transform.rotation.eulerAngles.z) <= 0.01f)
-            {
-                peca.posicaoCorreta = true;
-            }
-            else
-            {
-                peca.posicaoCorreta = false;
-            }   
-        }*/
-        
         VerificarAcerto();
 
         if (_tempoRestante > 0)
@@ -196,7 +175,6 @@ public class QuebraCabeca : MonoBehaviour
                 _pecasCorretas++;
         }
         
-        //print($"Pecas corretas: {_pecasCorretas.ToString()}");
         if (_pecasCorretas != _pecas.Length) return;
 
         _pararTempo = true;
@@ -216,10 +194,13 @@ public class QuebraCabeca : MonoBehaviour
             tempoParaMostrar = 0f;
         }
 
-        float minutos = Mathf.FloorToInt(tempoParaMostrar / 60);
-        float segundos = Mathf.CeilToInt(tempoParaMostrar % 60);
+        int minutos = Mathf.CeilToInt(tempoParaMostrar);
+        int segundos = Mathf.CeilToInt(tempoParaMostrar);
+        minutos /= 60;
+        segundos %= 60;
+        
         // Se for usar milisegundos, trocar a linha acima para Mathf.FloorToInt()
-        //float milisegundos = tempoParaMostrar % 1 * 1000;
+        //int milisegundos = tempoParaMostrar % 1 * 1000;
 
         //timerText.text = string.Format("{0:00}:{1:00}:{2:000}", minutos, segundos, milisegundos);
         timerText.text = string.Format("{0:00}:{1:00}", minutos, segundos);
@@ -228,25 +209,18 @@ public class QuebraCabeca : MonoBehaviour
     private void FisherYatesShuffle(GameObject[] array)
     {
         int tamanho = array.Length;
-        int randomRotationIndex;
-        float[] rotations = { 90f, 180f, -90f };
 
         for (int i = 0; i < tamanho - 1; i++)
         {
             int r = i + Random.Range(0, tamanho - i);
-            randomRotationIndex = Random.Range(0, rotations.Length);
-            
+
             Transform transformI = _pecasGameObjects[i].transform;
             
             array[r].transform.SetSiblingIndex(i);
             transformI.SetSiblingIndex(r);
-            _pecasRectTransforms[i].rotation = Quaternion.Euler(0f, 0f, rotations[randomRotationIndex]);
             _pecas[i].indiceAtual = r;
             _pecas[r].indiceAtual = i;
         }
-
-        randomRotationIndex = Random.Range(0, rotations.Length);
-        _pecasRectTransforms[tamanho - 1].rotation = Quaternion.Euler(0f, 0f, rotations[randomRotationIndex]);
     }
 
     private void Swap(int indexA, int indexB)
@@ -265,9 +239,7 @@ public class QuebraCabeca : MonoBehaviour
         PointerEventData pointerEventData = new PointerEventData(currentEventSystem) { position = pecaPosition };
         List<RaycastResult> raycasts = new List<RaycastResult>();
         currentEventSystem.RaycastAll(pointerEventData, raycasts);
-        
-        //print($"Antes: { raycasts.Count.ToString() }");
-        
+
         for (int i = 0; i < raycasts.Count; i++)
         {
             if (raycasts[i].gameObject.layer != LayerMask.NameToLayer("Peca"))
@@ -276,8 +248,6 @@ public class QuebraCabeca : MonoBehaviour
                 i--;
             }
         }
-
-        //print($"Depois: { raycasts.Count.ToString() }");
 
         return raycasts.Count > 1 ? raycasts[1].gameObject.transform.GetSiblingIndex() : -1;
     }
