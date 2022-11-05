@@ -43,24 +43,13 @@ public class Peca : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (indiceCorreto == indiceAtual &&
-            Mathf.Abs(transform.rotation.eulerAngles.z) <= 0.01f)
-        {
-            posicaoCorreta = true;
-        }
-        else
-        {
-            posicaoCorreta = false;
-        }
+        posicaoCorreta = indiceCorreto == indiceAtual;
     }
 
     public void ClickDown()
     {
         if (_isDragging) return;
         if (QuebraCabeca.ganhou) return;
-
-        //print(transform.GetSiblingIndex());
-        _pecaRectTransform.Rotate(0f, 0f, 90f);
 
         if (AudioManager.Instance)
             AudioManager.Instance.PlaySoundEffect(somRodarPeca, volumeRodarPeca);
@@ -75,7 +64,6 @@ public class Peca : MonoBehaviour
             _isDragging = true;
             indiceAtual = transform.GetSiblingIndex();
             _gridLayoutGroup.enabled = false;
-            //print($"variavel indice click drag {_indice}");
             transform.SetSiblingIndex(8);
         }
         _mousePos = new Vector3(Input.mousePosition.x, Input.mousePosition.y, 0f);
@@ -86,8 +74,6 @@ public class Peca : MonoBehaviour
             objPosition.z = 0f;
             _pecaRectTransform.position = objPosition;
         }
-
-        //OnChanged?.Invoke(this);
     }
 
     public void EndDrag()
@@ -97,11 +83,7 @@ public class Peca : MonoBehaviour
         if (OnRelease != null)
         {
             transform.SetSiblingIndex(indiceAtual);
-            //print($"variavel indice end drag {_indice}");
-            //print($"endereco de origem: {transform.GetSiblingIndex().ToString() }");
             int indexDestiny = OnRelease.Invoke(_mousePos);
-                    
-            //print($"endereco de destino: { indexDestiny.ToString() }");
 
             if (indexDestiny != -1)
             {
