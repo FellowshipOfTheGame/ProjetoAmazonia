@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: QuebraCabecaMinigame
   m_EditorClassIdentifier: 
   livingBeings: {fileID: 11400000, guid: 43f779480e14e884689a0fbc11d8afd2, type: 2}
-  timeLimitInSeconds: 60
+  timeLimitInSeconds: 90
   stepsToAdvance: 2
   winMessage: "Parab\xE9ns, jogador {0}, voc\xEA montou o quebra-cabe\xE7a de {1}!!
     Avance {2} casas."
